@@ -1,0 +1,39 @@
+{
+  "SUIManager 获取背包索引": {
+    "prefix": "suigetboxindex",
+    "body": [
+      "global.SUIManager:GetITEMBOXIndexByMakeIndex(${1:makeindex})"
+    ],
+    "description": "获取背包索引"
+  },
+  "SUIManager 请求物品信息": {
+    "prefix": "suireqiteminfo",
+    "body": [
+      "global.SUIManager:RequestItemShowInfo(${1:itemid})"
+    ],
+    "description": "请求物品信息"
+  },
+  "SUIManager 请求取出物品": {
+    "prefix": "suiitemboxputout",
+    "body": [
+      "local data = {",
+      "    index = ${1:index}, -- 背包索引",
+      "    npcid = ${2:npcid}, -- NPCID",
+      "}",
+      "global.SUIManager:RequestITEMBOXPutout(data)"
+    ],
+    "description": "请求取出物品"
+  },
+  "SUIManager 请求存入物品": {
+    "prefix": "suiitemboxputin",
+    "body": [
+      "local data = {",
+      "    makeindex = ${1:makeindex}, -- 物品索引",
+      "    index = ${2:index}, -- 背包索引",
+      "    npcid = ${3:npcid}, -- NPCID",
+      "}",
+      "global.SUIManager:RequestITEMBOXPutin(data)"
+    ],
+    "description": "请求存入物品"
+  }
+}

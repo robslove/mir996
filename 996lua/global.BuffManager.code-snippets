@@ -1,0 +1,160 @@
+{
+  "BuffManager 添加Buff": {
+    "prefix": "bfaddbuff",
+    "body": [
+      "local data = {",
+      "    actorID = ${1:actorID},",
+      "    buffID = ${2:buffID},",
+      "    param = ${3:param},",
+      "    ol = ${4:ol},",
+      "    isInit = ${5:isInit},",
+      "    replaceId = ${6:replaceId},",
+      "}",
+      "global.BuffManager:AddBuff(data)"
+    ],
+    "description": "添加Buff"
+  },
+  "BuffManager 更新Buff": {
+    "prefix": "bfupdatebuff",
+    "body": [
+      "local data = {",
+      "    actorID = ${1:actorID},",
+      "    buffID = ${2:buffID},",
+      "    param = ${3:param},",
+      "    ol = ${4:ol},",
+      "}",
+      "global.BuffManager:UpdateBuff(data)"
+    ],
+    "description": "更新Buff"
+  },
+  "BuffManager 移除Buff": {
+    "prefix": "bfmvbuff",
+    "body": [
+      "local data = {",
+      "    actorID = ${1:actorID},",
+      "    buffID = ${2:buffID},",
+      "}",
+      "global.BuffManager:RmvBuff(data)"
+    ],
+    "description": "移除Buff"
+  },
+  "BuffManager 清理指定角色的Buff": {
+    "prefix": "bfcleanupbyactor",
+    "body": [
+      "global.BuffManager:CleanupByActorID(${1:actorID})"
+    ],
+    "description": "清理指定角色的Buff"
+  },
+  "BuffManager 清理所有Buff": {
+    "prefix": "bfcleanup",
+    "body": [
+      "global.BuffManager:Cleanup()"
+    ],
+    "description": "清理所有Buff"
+  },
+  "BuffManager 根据UID获取Buff数据": {
+    "prefix": "bfgetdata",
+    "body": [
+      "global.BuffManager:GetDataByUID(${1:uid})"
+    ],
+    "description": "根据UID获取Buff数据"
+  },
+  "BuffManager 根据UID获取Buff数量": {
+    "prefix": "bfgetcount",
+    "body": [
+      "global.BuffManager:GetCountByUID(${1:uid})"
+    ],
+    "description": "根据UID获取Buff数量"
+  },
+  "BuffManager 获取指定角色的Buff列表": {
+    "prefix": "bfgetitems",
+    "body": [
+      "global.BuffManager:GetItemsByActorID(${1:actorID}, ${2:isAddEmpty})"
+    ],
+    "description": "获取指定角色的Buff列表"
+  },
+  "BuffManager 获取指定角色的指定Buff": {
+    "prefix": "bfgetitem",
+    "body": [
+      "global.BuffManager:GetItem(${1:actorID}, ${2:buffID})"
+    ],
+    "description": "获取指定角色的指定Buff"
+  },
+  "BuffManager 检查角色是否有Buff": {
+    "prefix": "bfisempty",
+    "body": [
+      "global.BuffManager:IsEmpty(${1:actorID})"
+    ],
+    "description": "检查角色是否有Buff"
+  },
+  "BuffManager 更新Buff方向": {
+    "prefix": "bfupdatedir",
+    "body": [
+      "global.BuffManager:UpdateBuffSfxDir(${1:actorID})"
+    ],
+    "description": "更新Buff方向"
+  },
+  "BuffManager 设置Buff位置": {
+    "prefix": "bfsetposition",
+    "body": [
+      "global.BuffManager:setPosition(${1:actorID}, ${2:x}, ${3:y})"
+    ],
+    "description": "设置Buff位置"
+  },
+  "BuffManager 是否中毒": {
+    "prefix": "bfispoisoning",
+    "body": [
+      "global.BuffManager:IsPoisoning(${1:actorID})"
+    ],
+    "description": "是否中毒"
+  },
+  "BuffManager 是否中红毒": {
+    "prefix": "bfispoisoningred",
+    "body": [
+      "global.BuffManager:IsPoisoningRed(${1:actorID})"
+    ],
+    "description": "是否中红毒"
+  },
+  "BuffManager 是否中绿毒": {
+    "prefix": "bfispoisoninggreen",
+    "body": [
+      "global.BuffManager:IsPoisoningGreen(${1:actorID})"
+    ],
+    "description": "是否中绿毒"
+  },
+  "BuffManager 是否麻痹": {
+    "prefix": "bfisfreezed",
+    "body": [
+      "global.BuffManager:IsFreezed(${1:actorID})"
+    ],
+    "description": "是否麻痹"
+  },
+  "BuffManager 是否有护盾": {
+    "prefix": "bfisshield",
+    "body": [
+      "global.BuffManager:IsHaveShield(${1:actorID})"
+    ],
+    "description": "是否有护盾"
+  },
+  "BuffManager 是否有天使盾": {
+    "prefix": "bfisangelshield",
+    "body": [
+      "global.BuffManager:IsHaveAngelShield(${1:actorID})"
+    ],
+    "description": "是否有天使盾"
+  },
+  "BuffManager 是否有幽灵盾": {
+    "prefix": "bfisghostshield",
+    "body": [
+      "global.BuffManager:IsHaveGhostShield(${1:actorID})"
+    ],
+    "description": "是否有幽灵盾"
+  },
+  "BuffManager 是否在变色Buff": {
+    "prefix": "bfisincolorbuff",
+    "body": [
+      "global.BuffManager:IsInColorBuff(${1:actorID})"
+    ],
+    "description": "是否在变色Buff"
+  }
+}

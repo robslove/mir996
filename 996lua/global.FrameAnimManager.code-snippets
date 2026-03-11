@@ -1,0 +1,135 @@
+{
+  "FrameAnimManager 检查是否支持ETC2压缩格式": {
+    "prefix": "famchecketc2",
+    "body": [
+      "global.FrameAnimManager:CheckETC2()"
+    ],
+    "description": "检查是否支持ETC2压缩格式"
+  },
+  "FrameAnimManager 检查序列动画是否未使用": {
+    "prefix": "famchecksequanim",
+    "body": [
+      "global.FrameAnimManager:CheckSequAnimUnused(${1:anim})"
+    ],
+    "description": "检查序列动画是否未使用"
+  },
+  "FrameAnimManager 设置动画混合模式": {
+    "prefix": "famsetblend",
+    "body": [
+      "global.FrameAnimManager:setBlendFunc(${1:anim}, ${2:blendType})"
+    ],
+    "description": "设置动画混合模式"
+  },
+  "FrameAnimManager 创建技能特效动画": {
+    "prefix": "famcreateskilleff",
+    "body": [
+      "global.FrameAnimManager:CreateSkillEffAnim(${1:skillID}, ${2:dir}, ${3:extCB}, ${4:immediate})"
+    ],
+    "description": "创建技能特效动画"
+  },
+  "FrameAnimManager 创建SFX特效动画": {
+    "prefix": "famcreatesfx",
+    "body": [
+      "global.FrameAnimManager:CreateSFXAnim(${1:sfxID}, ${2:dir}, ${3:extCB}, ${4:immediate})"
+    ],
+    "description": "创建SFX特效动画"
+  },
+  "FrameAnimManager 移除序列动画": {
+    "prefix": "famremovesequanim",
+    "body": [
+      "global.FrameAnimManager:RemoveSequAnim(${1:anim})"
+    ],
+    "description": "移除序列动画"
+  },
+  "FrameAnimManager 获取加载计数": {
+    "prefix": "famgetloadingcount",
+    "body": [
+      "global.FrameAnimManager:GetLoadingCount()"
+    ],
+    "description": "获取加载计数"
+  },
+  "FrameAnimManager 卸载过期动画数据": {
+    "prefix": "famunloadexpired",
+    "body": [
+      "global.FrameAnimManager:unloadExpiredAnimData()"
+    ],
+    "description": "卸载过期动画数据"
+  },
+  "FrameAnimManager 卸载未使用的动画数据": {
+    "prefix": "famunloadunused",
+    "body": [
+      "global.FrameAnimManager:unloadUnusedAnimData()"
+    ],
+    "description": "卸载未使用的动画数据"
+  },
+  "FrameAnimManager 按类型和ID卸载未使用的动画数据": {
+    "prefix": "famunloadunusedbytype",
+    "body": [
+      "global.FrameAnimManager:unloadUnusedAnimDataByTypeID(${1:sfxType}, ${2:sfxID})"
+    ],
+    "description": "按类型和ID卸载未使用的动画数据"
+  },
+  "FrameAnimManager 卸载所有未使用的动画数据": {
+    "prefix": "famunloadallunused",
+    "body": [
+      "global.FrameAnimManager:unloadAllUnusedAnimData()"
+    ],
+    "description": "卸载所有未使用的动画数据"
+  },
+  "FrameAnimManager 卸载动画数据描述": {
+    "prefix": "famunloaddesc",
+    "body": [
+      "global.FrameAnimManager:unloadAnimDataDesc(${1:animDataDesc})"
+    ],
+    "description": "卸载动画数据描述"
+  },
+  "FrameAnimManager 获取动画临时ID": {
+    "prefix": "famgettempid",
+    "body": [
+      "global.FrameAnimManager:GetAnimTemporaryID(${1:animType}, ${2:sex})"
+    ],
+    "description": "获取动画临时ID"
+  },
+  "FrameAnimManager 获取动画配置": {
+    "prefix": "famgetconfig",
+    "body": [
+      "global.FrameAnimManager:GetAnimConfig(${1:animID}, ${2:animType})"
+    ],
+    "description": "获取动画配置"
+  },
+  "FrameAnimManager 获取动画总时长": {
+    "prefix": "famgetduration",
+    "body": [
+      "global.FrameAnimManager:GetAnimTotalDuration(${1:rawAnimID}, ${2:animType}, ${3:action}, ${4:sex})"
+    ],
+    "description": "获取动画总时长"
+  },
+  "FrameAnimManager 检查动画是否已加载": {
+    "prefix": "famisloaded",
+    "body": [
+      "global.FrameAnimManager:IsLoaded(${1:animType}, ${2:rawAnimID}, ${3:sex})"
+    ],
+    "description": "检查动画是否已加载"
+  },
+  "FrameAnimManager 检查动画是否被引用": {
+    "prefix": "famisreferenced",
+    "body": [
+      "global.FrameAnimManager:IsReferenced(${1:animType}, ${2:rawAnimID}, ${3:sex})"
+    ],
+    "description": "检查动画是否被引用"
+  },
+  "FrameAnimManager 获取全局流逝时间": {
+    "prefix": "famgetelapsed",
+    "body": [
+      "global.FrameAnimManager:getGlobalElapsed()"
+    ],
+    "description": "获取全局流逝时间"
+  },
+  "FrameAnimManager 获取空动画帧向量": {
+    "prefix": "famgetemptyframe",
+    "body": [
+      "global.FrameAnimManager:getAnimFrameVecEmpty()"
+    ],
+    "description": "获取空动画帧向量"
+  }
+}

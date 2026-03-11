@@ -1,0 +1,5 @@
+# 重新配置为 Release 模式
+cmake .. -DCMAKE_BUILD_TYPE=Release
+
+# 编译
+cmake --build .

@@ -1,0 +1,21 @@
+globals = {
+    "GUI",
+    "LUA_EVENT_TALKTONPC",
+    "LUA_EVENT_LEAVE_WORLD",
+    "ssrConstCfg",
+    "SL",
+    "ssrEventCfg",
+    "ssrRTextCfg",
+    "ssrGameEvent",
+    "ssrNetMsgCfg",
+    "ssrMessage",
+    "ssrDataPlayer",
+    "ssrObjCfg",
+    "ssrDescCfg",
+    "ssrUIManager",
+    "LUA_EVENT_CLOSEWIN",
+    "LUA_EVENT_RICHTEXT_OPEN_URL",
+    "global",
+    "cc",
+    "class", "schedule"
+}

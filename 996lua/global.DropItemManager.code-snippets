@@ -1,0 +1,37 @@
+{
+  "DropItemManager 查找掉落物品": {
+    "prefix": "dimfinddropitem",
+    "body": [
+      "global.DropItemManager:FindDropItem(${1:id})"
+    ],
+    "description": "查找掉落物品"
+  },
+  "DropItemManager 查找当前视野中的掉落物品": {
+    "prefix": "dimfinddropiteminview",
+    "body": [
+      "global.DropItemManager:FindDropItemInCurrViewField(${1:range}, ${2:sortNearToFarFromPlayer}, ${3:ownerID})"
+    ],
+    "description": "查找当前视野中的掉落物品"
+  },
+  "DropItemManager 查找当前视野中的掉落物品ID列表": {
+    "prefix": "dimfinddropidinview",
+    "body": [
+      "global.DropItemManager:FindDropIDInCurrViewField(${1:range}, ${2:sortNearToFarFromPlayer}, ${3:ownerID})"
+    ],
+    "description": "查找当前视野中的掉落物品ID列表"
+  },
+  "DropItemManager 查找当前视野中的所有掉落物品": {
+    "prefix": "dimfinddropiteminviewall",
+    "body": [
+      "global.DropItemManager:FindDropItemInCurrViewFieldAll()"
+    ],
+    "description": "查找当前视野中的所有掉落物品"
+  },
+  "DropItemManager 查找指定地图坐标的所有掉落物品": {
+    "prefix": "dimfinddropiteminmapxy",
+    "body": [
+      "global.DropItemManager:FindDropItemAllInMapXY(${1:X}, ${2:Y})"
+    ],
+    "description": "查找指定地图坐标的所有掉落物品"
+  }
+}

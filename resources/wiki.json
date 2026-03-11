@@ -1,0 +1,98 @@
+{
+    "wiki1": [
+        {
+            "name": "Lua 5.3 参考手册",
+            "type": "webview",
+            "url": "http://cloudwu.github.io/lua53doc/contents.html#index"
+        },
+        {
+            "name": "颜色编号",
+            "type": "command",
+            "command": "MirTuring.openColorsPanel"
+        },
+        {
+            "name": "996box",
+            "type": "browser",
+            "url": "https://www.996box.com"
+        },
+        {
+            "name": "996m2",
+            "type": "browser",
+            "url": "https://www.996m2.com/"
+        },
+        {
+            "name": "996官方文档",
+            "type": "browser",
+            "url": "https://engine-doc.996m2.com/"
+        },
+        {
+            "name": "装备位与StdMode映射",
+            "type": "browser",
+            "url": "https://engine-doc.996m2.com/web/#/91/51214"
+        },
+        {
+            "name": "地图编号",
+            "type": "browser",
+            "url": "https://engine-doc.996m2.com/web/#/91/51243"
+        },
+        {
+            "name": "NPC编号",
+            "type": "browser",
+            "url": "https://engine-doc.996m2.com/web/#/91/51245"
+        },
+        {
+            "name": "怪物编号",
+            "type": "browser",
+            "url": "https://engine-doc.996m2.com/web/#/91/51246"
+        },
+        {
+            "name": "996M2新三端",
+            "type": "browser",
+            "items": [
+                {
+                    "name": "新三端-客户端",
+                    "type": "browser",
+                    "url": "https://engine-doc.996m2.com/web/#/181/116318"
+                },
+                {
+                    "name": "新三端-服务端",
+                    "type": "browser",
+                    "url": "https://engine-doc.996m2.com/web/#/185/121972"
+                },
+                {
+                    "name": "开发文档",
+                    "type": "browser",
+                    "url": "https://engine-doc.996m2.com/web/#/34/3679"
+                },
+                {
+                    "name": "学习教程",
+                    "type": "browser",
+                    "url": "https://bbs.996m2.com/forum-36-1.html"
+                },
+                {
+                    "name": "技术答疑",
+                    "type": "browser",
+                    "url": "https://bbs.996m2.com/forum-2-1.html"
+                },
+                {
+                    "name": "版本专区",
+                    "type": "browser",
+                    "url": "https://bbs.996m2.com/forum-48-1.html"
+                },
+                {
+                    "name": "素材专区",
+                    "type": "browser",
+                    "url": "https://bbs.996m2.com/forum-43-1.html"
+                }
+            ]
+        }
+    ],
+    "wiki2": [
+        {
+            "name": "Readme",
+            "type": "markdown",
+            "iconPath": "readme.svg",
+            "url": "markdown://README.md"
+        }
+    ]
+}

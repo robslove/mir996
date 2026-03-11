@@ -1,0 +1,86 @@
+{
+  "ActorEffectManager 添加角色特效": {
+    "prefix": "aemaddeffect",
+    "body": [
+      "local effect = {",
+      "    actorID = ${1:actorID},",
+      "    sfxID   = ${2:sfxID},",
+      "    frame   = ${3:0},        -- default 0",
+      "    speed   = ${4:1},        -- 播放速度",
+      "    count   = ${5:0},        -- 播放次数",
+      "    front   = ${6:true},     -- 是否在前面",
+      "    offsetX = ${7:offsetX},  -- X偏移",
+      "    offsetY = ${8:offsetY},  -- Y偏移",
+      "}",
+      "global.ActorEffectManager:AddEffect(effect)"
+    ],
+    "description": "添加角色特效"
+  },
+  "ActorEffectManager 删除角色特效": {
+    "prefix": "aemrveffect",
+    "body": [
+      "local effect = {",
+      "    actorID = ${1:actorID},",
+      "    sfxID   = ${2:sfxID},",
+      "}",
+      "global.ActorEffectManager:RmvEffect(effect)"
+    ],
+    "description": "删除角色特效"
+  },
+  "ActorEffectManager 检查角色特效是否失效": {
+    "prefix": "aemcheckinvalid",
+    "body": [
+      "global.ActorEffectManager:CheckInvalid(${1:effect})"
+    ],
+    "description": "检查角色特效是否失效"
+  },
+  "ActorEffectManager 清理所有角色特效": {
+    "prefix": "aemcleanup",
+    "body": [
+      "global.ActorEffectManager:Cleanup()"
+    ],
+    "description": "清理所有角色特效"
+  },
+  "ActorEffectManager 清理指定角色特效": {
+    "prefix": "aemcleanupbyactor",
+    "body": [
+      "global.ActorEffectManager:CleanupByActorID(${1:actorID})"
+    ],
+    "description": "清理指定角色特效"
+  },
+  "ActorEffectManager 获取角色特效列表": {
+    "prefix": "aemgetitems",
+    "body": [
+      "global.ActorEffectManager:GetItemsByActorID(${1:actorID})"
+    ],
+    "description": "获取角色特效列表"
+  },
+  "ActorEffectManager 检查角色是否有特效": {
+    "prefix": "aemisempty",
+    "body": [
+      "global.ActorEffectManager:IsEmpty(${1:actorID})"
+    ],
+    "description": "检查角色是否有特效"
+  },
+  "ActorEffectManager 切换角色特效的可见性": {
+    "prefix": "aemrefreshvisible",
+    "body": [
+      "global.ActorEffectManager:RefreshActorEffectVisible(${1:actorID}, ${2:visible})"
+    ],
+    "description": "切换角色特效的可见性"
+  },
+  "ActorEffectManager 角色转向后跟随刷新特效方向": {
+    "prefix": "aemupdatedir",
+    "body": [
+      "global.ActorEffectManager:UpdateEffectDir(${1:actor}, ${2:actorID})"
+    ],
+    "description": "角色转向后跟随刷新特效方向"
+  },
+  "ActorEffectManager 设置角色特效位置": {
+    "prefix": "aemsetposition",
+    "body": [
+      "global.ActorEffectManager:setPosition(${1:actorID}, ${2:x}, ${3:y})"
+    ],
+    "description": "设置角色特效位置"
+  }
+}

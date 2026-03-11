@@ -1,0 +1,43 @@
+// Place your settings in this file to overwrite default and user settings.
+{
+	"files.exclude": {
+		"out": false // set this to true to hide the "out" folder with the compiled JS files
+	},
+	"search.exclude": {
+		"out": true // set this to false to include "out" folder in search results
+	},
+	// Turn off tsc task auto detection since we have the necessary tasks as npm scripts
+	"typescript.tsc.autoDetect": "off",
+	"files.autoGuessEncoding": true,
+	"files.candidateGuessEncodings": [
+		"utf8",
+		"gb2312"
+	],
+	"[lua]": {
+		"editor.formatOnSave": true,
+		"editor.defaultFormatter": "996lua.mir996"
+	},
+	"Lua.hint.enable": false,
+	"Lua.hover.enable": false,
+	"Lua.diagnostics.globals": [
+		"GUI",
+		"LUA_EVENT_TALKTONPC",
+		"LUA_EVENT_LEAVE_WORLD",
+		"ssrConstCfg",
+		"SL",
+		"ssrEventCfg",
+		"ssrRTextCfg",
+		"ssrGameEvent",
+		"ssrNetMsgCfg",
+		"ssrMessage",
+		"ssrDataPlayer",
+		"ssrObjCfg",
+		"ssrDescCfg",
+		"ssrUIManager",
+		"LUA_EVENT_CLOSEWIN",
+		"LUA_EVENT_RICHTEXT_OPEN_URL",
+		"global",
+		"cc"
+	],
+	"Lua.diagnostics.enable": false
+}

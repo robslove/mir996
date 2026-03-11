@@ -1,0 +1,135 @@
+{
+  "MMO 操作模式 Windows": {
+    "prefix": "mmowinmode",
+    "body": [
+      "global.MMO.OPERATING_MODE_WINDOWS"
+    ],
+    "description": "Windows操作模式"
+  },
+  "MMO 操作模式 Mobile": {
+    "prefix": "mmomobilemode",
+    "body": [
+      "global.MMO.OPERATING_MODE_MOBILE"
+    ],
+    "description": "手机操作模式"
+  },
+  "MMO 性别男": {
+    "prefix": "mmosexm",
+    "body": [
+      "global.MMO.ACTOR_PLAYER_SEX_M"
+    ],
+    "description": "性别男"
+  },
+  "MMO 性别女": {
+    "prefix": "mmosexf",
+    "body": [
+      "global.MMO.ACTOR_PLAYER_SEX_F"
+    ],
+    "description": "性别女"
+  },
+  "MMO 职业战士": {
+    "prefix": "mmsjobfighter",
+    "body": [
+      "global.MMO.ACTOR_PLAYER_JOB_FIGHTER"
+    ],
+    "description": "职业战士"
+  },
+  "MMO 职业法师": {
+    "prefix": "mmsjobwizard",
+    "body": [
+      "global.MMO.ACTOR_PLAYER_JOB_WIZZARD"
+    ],
+    "description": "职业法师"
+  },
+  "MMO 职业道士": {
+    "prefix": "mmsojobtaoist",
+    "body": [
+      "global.MMO.ACTOR_PLAYER_JOB_TAOIST"
+    ],
+    "description": "职业道士"
+  },
+  "MMO 角色": {
+    "prefix": "mmactorplayer",
+    "body": [
+      "global.MMO.ACTOR_PLAYER"
+    ],
+    "description": "角色"
+  },
+  "MMO 怪物": {
+    "prefix": "mmactormonster",
+    "body": [
+      "global.MMO.ACTOR_MONSTER"
+    ],
+    "description": "怪物"
+  },
+  "MMO BOSS": {
+    "prefix": "mmactorboss",
+    "body": [
+      "global.MMO.ACTOR_BOSS"
+    ],
+    "description": "BOSS"
+  },
+  "MMO NPC": {
+    "prefix": "mmactornpc",
+    "body": [
+      "global.MMO.ACTOR_NPC"
+    ],
+    "description": "NPC"
+  },
+  "MMO 掉落物": {
+    "prefix": "mmactordropitem",
+    "body": [
+      "global.MMO.ACTOR_DROPITEM"
+    ],
+    "description": "掉落物"
+  },
+  "MMO 特效": {
+    "prefix": "mmactorseffect",
+    "body": [
+      "global.MMO.ACTOR_SEFFECT"
+    ],
+    "description": "特效"
+  },
+  "MMO 采集物": {
+    "prefix": "mmactorcollection",
+    "body": [
+      "global.MMO.ACTOR_COLLECTION"
+    ],
+    "description": "采集物"
+  },
+  "MMO 英雄": {
+    "prefix": "mmactorhero",
+    "body": [
+      "global.MMO.ACTOR_HERO"
+    ],
+    "description": "英雄"
+  },
+  "MMO 火墙": {
+    "prefix": "mmefffire",
+    "body": [
+      "global.MMO.EFFECT_TYPE_FIRE"
+    ],
+    "description": "火墙"
+  },
+  "MMO 土、矿": {
+    "prefix": "mmeffmining",
+    "body": [
+      "global.MMO.EFFECT_TYPE_MINING_HIT"
+    ],
+    "description": "土、矿"
+  },
+  "MMO 传送门": {
+    "prefix": "mmeffportal",
+    "body": [
+      "global.MMO.EFFECT_TYPE_PORTAL"
+    ],
+    "description": "传送门"
+  },
+  "MMO 安全区": {
+    "prefix": "mmeffsafe",
+    "body": [
+      "global.MMO.EFFECT_TYPE_SAFE"
+    ],
+    "description": "安全区"
+  }
+}

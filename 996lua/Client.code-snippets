@@ -1,0 +1,6717 @@
+{
+	"GUI 创建窗口控件":{
+		"prefix":"guicreatewin",
+		"description":"创建窗口控件",
+		"body":["GUI:Win_Create(ID,X,Y,W,H,Main,Last,NV,EscC,IsRev,NpcID,Rpos,Type)"]
+	},
+	"GUI 创建容器控件":{
+		"prefix":"guicreatelayout",
+		"description":"创建容器控件",
+		"body":["GUI:Layout_Create(Parent,ID,X,Y,W,H,isClip)"]
+	},
+	"GUI 创建图片控件":{
+		"prefix":"guicreateimage",
+		"description":"创建图片控件",
+		"body":["GUI:Image_Create(Parent,ID,X,Y,nimg)"]
+	},
+	"GUI 创建按钮控件":{
+		"prefix":"guicreatebutton",
+		"description":"创建按钮控件",
+		"body":["GUI:Button_Create(Parent, ID, x, y, nimg)"]
+	},
+	"GUI 创建文本控件":{
+		"prefix":"guicreatetext",
+		"description":"创建文本控件",
+		"body":["GUI:Text_Create(Parent, ID, x, y, fontSize, fontColor, str)"]
+	},
+	"GUI 创建Bmp文本":{
+		"prefix":"guibmptext_create",
+		"description":"创建Bmp文本",
+		"body":["GUI:BmpText_Create(parent, ID, x, y, fontColor, str, fontPath)"]
+	},
+	"GUI 创建艺术字文本":{
+		"prefix":"guitextatlas_create",
+		"description":"创建艺术字文本",
+		"body":["GUI:TextAtlas_Create(parent, ID, x, y, stringValue, charMapFile, itemWidth, itemHeight, startCharMap, sheet)"]
+	},
+	"GUI 创建富文本":{
+		"prefix":"gui_create",
+		"description":"创建富文本",
+		"body":["GUI:RichText_Create(parent, ID, x, y, str, width, fontSize, fontColor, vspace, hyperlinkCB, defaultFontFace)"]
+	},
+	"GUI 创建原始富文本":{
+		"prefix":"guirichtextfcolor_create",
+		"description":"创建原始富文本",
+		"body":["GUI:RichTextFCOLOR_Create(parent, ID, x, y, str, width, fontSize, color, vspace, hyperlinkCB, fontPath, outlineParam)"]
+	},
+	"GUI 创建自定义组合富文本":{
+		"prefix":"guirichtextcombine_create",
+		"description":"创建自定义组合富文本",
+		"body":["GUI:RichTextCombine_Create(parent, ID, x, y, width, vspace)"]
+	},
+	"GUI 创建自定义组合富文本cell":{
+		"prefix":"guirichtextcombinecell_create",
+		"description":"创建自定义组合富文本cell",
+		"body":["GUI:RichTextCombineCell_Create(parent, ID, x, y, type, param)"]
+	},
+	"GUI 创建滚动文本":{
+		"prefix":"guiscrolltext_create",
+		"description":"创建滚动文本",
+		"body":["GUI:ScrollText_Create(parent, ID, x, y, width, fontSize, fontColor, str, scrollTime, fontPath)"]
+	},
+	"GUI 创建节点":{
+		"prefix":"guinode_create",
+		"description":"创建节点",
+		"body":["GUI:Node_Create(parent, ID, x, y)"]
+	},
+	"GUI 创建Widget":{
+		"prefix":"guiwidget_create",
+		"description":"创建Widget",
+		"body":["GUI:Widget_Create(parent, ID, x, y, width, height)"]
+	},
+	"GUI 创建物品框":{
+		"prefix":"guiitemshow_create",
+		"description":"创建物品框",
+		"body":["GUI:ItemShow_Create(parent, ID, x, y, setData)"]
+	},
+	"GUI 创建物品放入框":{
+		"prefix":"guiitembox_create",
+		"description":"创建物品放入框",
+		"body":["GUI:ItemBox_Create(parent, ID, x, y, img, boxindex, stdmode)"]
+	},
+	"GUI 创建复选框":{
+		"prefix":"guicheckbox_create",
+		"description":"创建复选框",
+		"body":["GUI:CheckBox_Create(parent, ID, x, y, nimg, pimg)"]
+	},
+	"GUI 创建输入框":{
+		"prefix":"guitextinput_create",
+		"description":"创建输入框",
+		"body":["GUI:TextInput_Create(parent, ID, x, y, width, height, fontSize)"]
+	},
+	"GUI 创建滚动条":{
+		"prefix":"guislider_create",
+		"description":"创建滚动条",
+		"body":["GUI:Slider_Create(parent, ID, x, y, barimg, pbarimg, nimg)"]
+	},
+	"GUI 创建圆形进度条":{
+		"prefix":"guiprogresstimer_create",
+		"description":"创建圆形进度条",
+		"body":["GUI:ProgressTimer_Create(parent, ID, x, y, img)"]
+	},
+	"GUI 创建进度条":{
+		"prefix":"guiloadingbar_create",
+		"description":"创建进度条",
+		"body":["GUI:LoadingBar_Create(parent, ID, x, y, nimg, direction)"]
+	},
+	"GUI 创建特效":{
+		"prefix":"guieffect_create",
+		"description":"创建特效",
+		"body":["GUI:Effect_Create(parent, ID, x, y, effecttype, effectid, sex, act, dir, speed)"]
+	},
+	"GUI 创建人物模型":{
+		"prefix":"guiuimodel_create",
+		"description":"创建人物模型",
+		"body":["GUI:UIModel_Create(parent, ID, x, y, sex, feature, scale, useStaticScale, job, ext_param)"]
+	},
+	"GUI 创建层容器":{
+		"prefix":"guicreatelayout",
+		"description":"创建层容器",
+		"body":["GUI:Layout_Create(parent, ID, x, y, width, height, isClip)"]
+	},
+	"GUI 创建列表容器":{
+		"prefix":"guitableview_create",
+		"description":"创建列表容器",
+		"body":["GUI:TableView_Create(parent, ID, x, y, width, height, direction, cellWid, cellHei, num)"]
+	},
+	"GUI 创建滚动容器":{
+		"prefix":"guiw_create",
+		"description":"创建滚动容器",
+		"body":["GUI:ScrollView_Create(parent, ID, x, y, width, height, direction)"]
+	},
+	"GUI 创建翻页容器":{
+		"prefix":"guipageview_create",
+		"description":"创建翻页容器",
+		"body":["GUI:PageView_Create(parent, ID, x, y, width, height, direction)"]
+	},
+	"GUI 创建滚动容器子节点":{
+		"prefix":"guiquickcell_create",
+		"description":"创建滚动容器子节点",
+		"body":["GUI:QuickCell_Create(parent, ID, x, y, w, h, createCB)"]
+	},
+	"GUI 创建序列帧动画":{
+		"prefix":"guiframes_create",
+		"description":"创建序列帧动画",
+		"body":["GUI:Frames_Create(parent, ID, x, y, prefix, suffix, beginframe, finishframe, ext)"]
+	},
+	"GUI 创建粒子特效":{
+		"prefix":"guiparticleeffect_create",
+		"description":"创建粒子特效",
+		"body":["GUI:ParticleEffect_Create(parent, ID, x, y, res)"]
+	},
+	"GUI 创建Spine动画":{
+		"prefix":"guispineanim_create",
+		"description":"创建Spine动画",
+		"body":["GUI:SpineAnim_Create(parent, ID, x, y, jsonPath, atlasPath, trackIndex, name, loop)"]
+	},
+	"GUI 创建拖拽容器":{
+		"prefix":"guimovewidget_create",
+		"description":"创建拖拽容器",
+		"body":["GUI:MoveWidget_Create(parent, ID, x, y, width, height, from, ext)"]
+	},
+	"GUI 创建刮图":{
+		"prefix":"guiscrapepic_create",
+		"description":"创建刮图",
+		"body":["GUI:ScrapePic_Create(parent, ID, x, y, showImg, maskImg, clearHei, moveTime, beginTime, callback)"]
+	},
+	"GUI 创建旋转容器":{
+		"prefix":"guirotateview_create",
+		"description":"创建旋转容器",
+		"body":["GUI:RotateView_Create(parent, ID, x, y, width, scrollGap, param)"]
+	},
+	"GUI 创建装备框":{
+		"prefix":"guiequipshow_create",
+		"description":"创建装备框",
+		"body":["GUI:EquipShow_Create(parent, ID, x, y, pos, isHero, data)"]
+	},
+	"GUI 获取界面控件":{
+		"prefix":"guigetwindow",
+		"description":"获取界面控件",
+		"body":["GUI:GetWindow(parent, ID)"]
+	},
+	"GUI 获取控件自定义参数":{
+		"prefix":"guicreatewin",
+		"description":"获取控件自定义参数",
+		"body":["GUI:Win_GetParam(widget)"]
+	},
+	"GUI 获取按钮文字":{
+		"prefix":"guicreatebutton",
+		"description":"获取按钮文字",
+		"body":["GUI:Button_getTitleText(widget)"]
+	},
+	"GUI 获取文本":{
+		"prefix":"guicreatetext",
+		"description":"获取文本",
+		"body":["GUI:Text_getString(widget)"]
+	},
+	"GUI 获取艺术字文本":{
+		"prefix":"guitextatlas_getstring",
+		"description":"获取艺术字文本",
+		"body":["GUI:TextAtlas_getString(widget)"]
+	},
+	"GUI 获取滚动文本内容":{
+		"prefix":"guiscrolltext_getstring",
+		"description":"获取滚动文本内容",
+		"body":["GUI:ScrollText_getString(widget)"]
+	},
+	"SL 获取对应ID放置框的物品数据":{
+		"prefix":"guiitembox_getitemdata",
+		"description":"获取对应ID放置框的物品数据",
+		"body":["GUI:ItemBox_GetItemData(widget, boxindex)"]
+	},
+	"SL 获取复选框是否选中":{
+		"prefix":"guicheckbox_isselected",
+		"description":"获取复选框是否选中",
+		"body":["GUI:CheckBox_isSelected(widget)"]
+	},
+	"GUI 获取输入框文本":{
+		"prefix":"guitextinput_getstring",
+		"description":"获取输入框文本",
+		"body":["GUI:TextInput_getString(widget)"]
+	},
+	"GUI 获得滚动条进度":{
+		"prefix":"guislider_getpercent",
+		"description":"获得滚动条进度",
+		"body":["GUI:Slider_getPercent(widget)"]
+	},
+	"SL 获取圆形进度条百分比":{
+		"prefix":"guiprogresstimer_getpercentage",
+		"description":"获取圆形进度条百分比",
+		"body":["GUI:ProgressTimer_getPercentage(widget)"]
+	},
+	"SL 获取进度条进度":{
+		"prefix":"guiloadingbar_getpercent",
+		"description":"获取进度条进度",
+		"body":["GUI:LoadingBar_getPercent(widget)"]
+	},
+	"SL 获取进度条颜色":{
+		"prefix":"guiloadingbar_getcolor",
+		"description":"获取进度条颜色",
+		"body":["GUI:LoadingBar_getColor(widget)"]
+	},
+	"GUI 获取层背景图片文件路径":{
+		"prefix":"guicreatelayout",
+		"description":"获取层背景图片文件路径",
+		"body":["GUI:Layout_getBackGroundImageFile(widget)"]
+	},
+	"GUI 获取列表容器间隔":{
+		"prefix":"gui_getitemsmargin",
+		"description":"获取列表容器间隔",
+		"body":["GUI:ListView_getItemsMargin(widget)"]
+	},
+	"GUI 获取列表容器最顶部可见范围子节点":{
+		"prefix":"gui_gettopmostitemincurrentview",
+		"description":"获取列表容器最顶部可见范围子节点",
+		"body":["GUI:ListView_getTopmostItemInCurrentView(widget)"]
+	},
+	"GUI 获取列表容器最底部部可见范围子节点":{
+		"prefix":"gui_getbottommostitemincurrentview",
+		"description":"获取列表容器最底部部可见范围子节点",
+		"body":["GUI:ListView_getBottommostItemInCurrentView(widget)"]
+	},
+	"GUI 获取子节点序列号":{
+		"prefix":"gui_getitemindex",
+		"description":"获取子节点序列号",
+		"body":["GUI:ListView_getItemIndex(widget, value)"]
+	},
+	"GUI 通过子节点序列号获取子节点对象":{
+		"prefix":"gui_getitembyindex",
+		"description":"通过子节点序列号获取子节点对象",
+		"body":["GUI:ListView_getItemByIndex(widget, value)"]
+	},
+	"GUI 获取列表容器所有子节点对象":{
+		"prefix":"gui_getitems",
+		"description":"获取列表容器所有子节点对象",
+		"body":["GUI:ListView_getItems(widget)"]
+	},
+	"GUI 获取列表容器所有子节点数量":{
+		"prefix":"gui_getitemcount",
+		"description":"获取列表容器所有子节点数量",
+		"body":["GUI:ListView_getItemCount(widget)"]
+	},
+	"GUI 获取列表容器滚动范围大小":{
+		"prefix":"gui_getinnercontainersize",
+		"description":"获取列表容器滚动范围大小",
+		"body":["GUI:ListView_getInnerContainerSize(widget)"]
+	},
+	"GUI 获取列表容器内部滚动区域坐标":{
+		"prefix":"gui_getinnercontainerposition",
+		"description":"获取列表容器内部滚动区域坐标",
+		"body":["GUI:ListView_getInnerContainerPosition(widget)"]
+	},
+	"GUI 获取滚动容器滚动范围大小":{
+		"prefix":"guiw_getinnercontainersize",
+		"description":"获取滚动容器滚动范围大小",
+		"body":["GUI:ScrollView_getInnerContainerSize(widget)"]
+	},
+	"GUI 获取容器内部滚动区域坐标":{
+		"prefix":"guiw_getinnercontainerposition",
+		"description":"获取容器内部滚动区域坐标",
+		"body":["GUI:ScrollView_getInnerContainerPosition(widget)"]
+	},
+	"SL 获取当前子页面序列号":{
+		"prefix":"guipageview_getcurrentpageindex",
+		"description":"获取当前子页面序列号",
+		"body":["GUI:PageView_getCurrentPageIndex(widget)"]
+	},
+	"GUI 获取翻页容器子页面":{
+		"prefix":"guipageview_getitems",
+		"description":"获取翻页容器子页面",
+		"body":["GUI:PageView_getItems(widget)"]
+	},
+	"GUI 获取翻页容器子页面数量":{
+		"prefix":"guipageview_getitemcount",
+		"description":"获取翻页容器子页面数量",
+		"body":["GUI:PageView_getItemCount(widget)"]
+	},
+	"SL 通过标记获取动作内容":{
+		"prefix":"guigetactionbytag",
+		"description":"通过标记获取动作内容",
+		"body":["GUI:getActionByTag(widget, tag)"]
+	},
+	"GUI 获取列表容器内部区域偏移位置":{
+		"prefix":"guitableview_getcontentoffset",
+		"description":"获取列表容器内部区域偏移位置",
+		"body":["GUI:TableView_getContentOffset(widget)"]
+	},
+	"GUI 获取容器cell的下标/序列号":{
+		"prefix":"guitableviewcell_getidx",
+		"description":"获取容器cell的下标/序列号",
+		"body":["GUI:TableViewCell_getIdx(cell)"]
+	},
+	"GUI 获取对应下标item添加的子节点":{
+		"prefix":"guirotateview_getchildbyindex",
+		"description":"获取对应下标item添加的子节点",
+		"body":["GUI:RotateView_getChildByIndex(widget, index)"]
+	},
+	"SL 获取对应下标item":{
+		"prefix":"guirotateview_getitembyindex",
+		"description":"获取对应下标item",
+		"body":["GUI:RotateView_getItemByIndex(widget, index)"]
+	},
+	"GUI 获取父节点的快捷子控件组":{
+		"prefix":"guiui_delegate",
+		"description":"获取父节点的快捷子控件组",
+		"body":["GUI:ui_delegate(parent)"]
+	},
+	"GUI 屏蔽自动修复坐标为整数":{
+		"prefix":"guidisablefixposition",
+		"description":"屏蔽自动修复坐标为整数",
+		"body":["GUI:DisableFixPosition()"]
+	},
+	"GUI 获取当前打开界面挂接点":{
+		"prefix":"guiattach_parent",
+		"description":"获取当前打开界面挂接点",
+		"body":["GUI:Attach_Parent()"]
+	},
+	"GUI 获取主界面左上挂接点":{
+		"prefix":"guiattach_lefttop",
+		"description":"获取主界面左上挂接点",
+		"body":["GUI:Attach_LeftTop()"]
+	},
+	"GUI 获取主界面右上挂接点":{
+		"prefix":"guiattach_righttop",
+		"description":"获取主界面右上挂接点",
+		"body":["GUI:Attach_RightTop()"]
+	},
+	"GUI 获取主界面左下挂接点":{
+		"prefix":"guiattach_leftbottom",
+		"description":"获取主界面左下挂接点",
+		"body":["GUI:Attach_LeftBottom()"]
+	},
+	"GUI 获取主界面右下挂接点":{
+		"prefix":"guiattach_rightbottom",
+		"description":"获取主界面右下挂接点",
+		"body":["GUI:Attach_RightBottom()"]
+	},
+	"SL 获取最上层UI挂接点":{
+		"prefix":"guiattach_uitop",
+		"description":"获取最上层UI挂接点",
+		"body":["GUI:Attach_UITop()"]
+	},
+	"SL 获取上层场景挂接点":{
+		"prefix":"guiattach_scenef",
+		"description":"获取上层场景挂接点",
+		"body":["GUI:Attach_SceneF()"]
+	},
+	"SL 获取下层场景挂接点":{
+		"prefix":"guiattach_sceneb",
+		"description":"获取下层场景挂接点",
+		"body":["GUI:Attach_SceneB()"]
+	},
+	"GUI 获取主界面最底层左上挂接点":{
+		"prefix":"guiattach_lefttop_b",
+		"description":"获取主界面最底层左上挂接点",
+		"body":["GUI:Attach_LeftTop_B()"]
+	},
+	"GUI 获取主界面最底层右上挂接点":{
+		"prefix":"guiattach_righttop_b",
+		"description":"获取主界面最底层右上挂接点",
+		"body":["GUI:Attach_RightTop_B()"]
+	},
+	"GUI 获取主界面最底层左下挂接点":{
+		"prefix":"guiattach_parent",
+		"description":"获取主界面最底层左下挂接点",
+		"body":["GUI:Attach_Parent()"]
+	},
+	"GUI 获取主界面最底层右下挂接点":{
+		"prefix":"guiattach_rightbottom_b",
+		"description":"获取主界面最底层右下挂接点",
+		"body":["GUI:Attach_RightBottom_B()"]
+	},
+	"GUI 获取主界面最顶层左上挂接点":{
+		"prefix":"guiattach_lefttop_t",
+		"description":"获取主界面最顶层左上挂接点",
+		"body":["GUI:Attach_LeftTop_T()"]
+	},
+	"GUI 获取主界面最顶层右上挂接点":{
+		"prefix":"guiattach_righttop_t",
+		"description":"获取主界面最顶层右上挂接点",
+		"body":["GUI:Attach_RightTop_T()"]
+	},
+	"GUI 获取主界面最顶层左下挂接点":{
+		"prefix":"guiattach_leftbottom_t",
+		"description":"获取主界面最顶层左下挂接点",
+		"body":["GUI:Attach_LeftBottom_T()"]
+	},
+	"GUI 获取主界面最顶层右下挂接点":{
+		"prefix":"guiattach_rightbottom_t",
+		"description":"获取主界面最顶层右下挂接点",
+		"body":["GUI:Attach_RightBottom_T()"]
+	},
+	"GUI 获取自带父节点 [挂接点ID: 101-111]":{
+		"prefix":"guicreatewin",
+		"description":"获取自带父节点 [挂接点ID: 101-111]",
+		"body":["GUI:Win_FindParent(ID)"]
+	},
+	"SL 获取坐标":{
+		"prefix":"guigetposition",
+		"description":"获取坐标",
+		"body":["GUI:getPosition(widget)"]
+	},
+	"SL 获取横坐标":{
+		"prefix":"guigetpositionx",
+		"description":"获取横坐标",
+		"body":["GUI:getPositionX(widget)"]
+	},
+	"SL 获取纵坐标":{
+		"prefix":"guigetpositiony",
+		"description":"获取纵坐标",
+		"body":["GUI:getPositionY(widget)"]
+	},
+	"GUI 获取控件锚点":{
+		"prefix":"guigetanchorpoint",
+		"description":"获取控件锚点",
+		"body":["GUI:getAnchorPoint(widget)"]
+	},
+	"GUI 获取控件尺寸大小(纹理大小 不考虑缩放)":{
+		"prefix":"guigetcontentsize",
+		"description":"获取控件尺寸大小(纹理大小 不考虑缩放)",
+		"body":["GUI:getContentSize(widget)"]
+	},
+	"GUI 获取控件尺寸大小(考虑缩放的真实大小)":{
+		"prefix":"guigetboundingbox",
+		"description":"获取控件尺寸大小(考虑缩放的真实大小)",
+		"body":["GUI:getBoundingBox(widget)"]
+	},
+	"GUI 获取控件标签":{
+		"prefix":"guigettag",
+		"description":"获取控件标签",
+		"body":["GUI:getTag(widget)"]
+	},
+	"GUI 获取控件旋转角度":{
+		"prefix":"getrotation",
+		"description":"获取控件旋转角度",
+		"body":["getRotation(widget)"]
+	},
+	"GUI 获取控件是否显示状态":{
+		"prefix":"guigetvisible",
+		"description":"获取控件是否显示状态",
+		"body":["GUI:getVisible(widget)"]
+	},
+	"GUI 获取控件Y轴方向缩放比例":{
+		"prefix":"guigetscaley",
+		"description":"获取控件Y轴方向缩放比例",
+		"body":["GUI:getScaleY(widget)"]
+	},
+	"SL 获取是否水平翻转":{
+		"prefix":"guigetflippedx",
+		"description":"获取是否水平翻转",
+		"body":["GUI:getFlippedX(widget)"]
+	},
+	"SL 获取是否垂直翻转":{
+		"prefix":"guigetflippedy",
+		"description":"获取是否垂直翻转",
+		"body":["GUI:getFlippedY(widget)"]
+	},
+	"GUI 获得控件世界坐标":{
+		"prefix":"guigetworldposition",
+		"description":"获得控件世界坐标",
+		"body":["GUI:getWorldPosition(widget)"]
+	},
+	"GUI 获取控件是否可以触摸":{
+		"prefix":"guigettouchenabled",
+		"description":"获取控件是否可以触摸",
+		"body":["GUI:getTouchEnabled(widget)"]
+	},
+	"GUI 获取父节点":{
+		"prefix":"guigetparent",
+		"description":"获取父节点",
+		"body":["GUI:getParent(widget)"]
+	},
+	"GUI 获取控件所有子节点":{
+		"prefix":"guigetchildren",
+		"description":"获取控件所有子节点",
+		"body":["GUI:getChildren(widget)"]
+	},
+	"GUI 获取控件名字":{
+		"prefix":"guigetname",
+		"description":"获取控件名字",
+		"body":["GUI:getName(widget)"]
+	},
+	"GUI 通过控件名字获取子节点":{
+		"prefix":"guigetchildbyname",
+		"description":"通过控件名字获取子节点",
+		"body":["GUI:getChildByName(widget, name)"]
+	},
+	"GUI 通过控件标记获取子节点":{
+		"prefix":"guigetchildbytag",
+		"description":"通过控件标记获取子节点",
+		"body":["GUI:getChildByTag(widget, tag)"]
+	},
+	"GUI 获取控件触摸开始时位置":{
+		"prefix":"guigettouchbeganposition",
+		"description":"获取控件触摸开始时位置",
+		"body":["GUI:getTouchBeganPosition(widget)"]
+	},
+	"GUI 获取控件触摸移动时位置":{
+		"prefix":"guigettouchmoveposition",
+		"description":"获取控件触摸移动时位置",
+		"body":["GUI:getTouchMovePosition(widget)"]
+	},
+	"GUI 获取控件触摸结束时位置":{
+		"prefix":"guigettouchendposition",
+		"description":"获取控件触摸结束时位置",
+		"body":["GUI:getTouchEndPosition(widget)"]
+	},
+	"GUI 获取控件是否触摸吞噬":{
+		"prefix":"guigetswallowtouches",
+		"description":"获取控件是否触摸吞噬",
+		"body":["GUI:getSwallowTouches(widget)"]
+	},
+	"GUI 检查触摸位置是否被父节点裁剪":{
+		"prefix":"guiisclippingparentcontainspoint",
+		"description":"检查触摸位置是否被父节点裁剪",
+		"body":["GUI:isClippingParentContainsPoint(widget, position)"]
+	},
+	"GUI 设置控件自定义参数":{
+		"prefix":"guicreatewin",
+		"description":"设置控件自定义参数",
+		"body":["GUI:Win_SetParam(widget, param)"]
+	},
+	"GUI 设置界面拖拽":{
+		"prefix":"guicreatewin",
+		"description":"设置界面拖拽",
+		"body":["GUI:Win_SetDrag(widget, dragLayer)"]
+	},
+	"GUI 设置主界面隐藏":{
+		"prefix":"guicreatewin",
+		"description":"设置主界面隐藏",
+		"body":["GUI:Win_SetMainHide(widget, value)"]
+	},
+	"GUI 设置界面绑定NPC":{
+		"prefix":"guicreatewin",
+		"description":"设置界面绑定NPC",
+		"body":["GUI:Win_BindNPC(widget, npcID)"]
+	},
+	"GUI 设置界面浮起":{
+		"prefix":"guicreatewin",
+		"description":"设置界面浮起",
+		"body":["GUI:Win_SetZPanel(widget, zPanel)"]
+	},
+	"GUI 设置界面绑定事件":{
+		"prefix":"guicreatewin",
+		"description":"设置界面绑定事件",
+		"body":["GUI:Win_BindLuaEvent(widget, eventID, eventTag)"]
+	},
+	"GUI 设置界面内鼠标右键吞噬":{
+		"prefix":"guicreatewin",
+		"description":"设置界面内鼠标右键吞噬",
+		"body":["GUI:Win_SetSwallowRightMouseTouch(widget, state)"]
+	},
+	"GUI 设置图片九宫格":{
+		"prefix":"guicreateimage",
+		"description":"设置图片九宫格",
+		"body":["GUI:Image_setScale9Slice(widget, scale9l, scale9r, scale9t, scale9b)"]
+	},
+	"GUI 设置图片是否变灰":{
+		"prefix":"guicreateimage",
+		"description":"设置图片是否变灰",
+		"body":["GUI:Image_setGrey(widget, isGrey)"]
+	},
+	"GUI 设置按钮状态图片":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮状态图片",
+		"body":["GUI:Button_loadTextures(widget, Normalfilepath, Pressedfilepath, Disabledfilepath, TextureType)"]
+	},
+	"GUI 设置正常状态图片":{
+		"prefix":"guicreatebutton",
+		"description":"设置正常状态图片",
+		"body":["GUI:Button_loadTextureNormal(widget, filepath)"]
+	},
+	"GUI 设置按下状态图片":{
+		"prefix":"guicreatebutton",
+		"description":"设置按下状态图片",
+		"body":["GUI:Button_loadTexturePressed(widget, filepath)"]
+	},
+	"GUI 设置禁用状态图片":{
+		"prefix":"guicreatebutton",
+		"description":"设置禁用状态图片",
+		"body":["GUI:Button_loadTextureDisabled(widget, filepath)"]
+	},
+	"GUI 设置按钮文字":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮文字",
+		"body":["GUI:Button_setTitleText(widget, value)"]
+	},
+	"GUI 设置按钮文字颜色":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮文字颜色",
+		"body":["GUI:Button_setTitleColor(widget, value)"]
+	},
+	"GUI 设置按钮文字大小":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮文字大小",
+		"body":["GUI:Button_setTitleFontSize(widget, value)"]
+	},
+	"GUI 设置按钮文字样式":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮文字样式",
+		"body":["GUI:Button_setTitleFontName(widget, value)"]
+	},
+	"GUI 设置按钮文本最大宽度":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮文本最大宽度",
+		"body":["GUI:Button_setMaxLineWidth(widget, value)"]
+	},
+	"GUI 设置按钮文本加描边":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮文本加描边",
+		"body":["GUI:Button_titleEnableOutline(widget, color, outline)"]
+	},
+	"GUI 取消按钮文本描边":{
+		"prefix":"guicreatebutton",
+		"description":"取消按钮文本描边",
+		"body":["GUI:Button_titleDisableOutLine(widget)"]
+	},
+	"GUI 设置按钮是否禁用(可触摸)":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮是否禁用(可触摸)",
+		"body":["GUI:Button_setBright(widget, value)"]
+	},
+	"GUI 设置按钮是否禁用(不可触摸)":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮是否禁用(不可触摸)",
+		"body":["GUI:Button_setBrightEx(widget, value)"]
+	},
+	"GUI 设置按钮当前状态":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮当前状态",
+		"body":["GUI:Button_setBrightStyle(widget, value)"]
+	},
+	"GUI 设置按钮是否灰态":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮是否灰态",
+		"body":["GUI:Button_setGrey(widget, value)"]
+	},
+	"GUI 设置按钮九宫格":{
+		"prefix":"guicreatebutton",
+		"description":"设置按钮九宫格",
+		"body":["GUI:Button_setScale9Slice(widget, scale9l, scale9r, scale9t, scale9b)"]
+	},
+	"GUI 设置文本":{
+		"prefix":"guicreatetext",
+		"description":"设置文本",
+		"body":["GUI:Text_setString(widget, value)"]
+	},
+	"GUI 设置文本颜色":{
+		"prefix":"guicreatetext",
+		"description":"设置文本颜色",
+		"body":["GUI:Text_setTextColor(widget, value)"]
+	},
+	"SL 设置字体大小":{
+		"prefix":"guicreatetext",
+		"description":"设置字体大小",
+		"body":["GUI:Text_setFontSize(widget, value)"]
+	},
+	"SL 设置字体路径":{
+		"prefix":"guicreatetext",
+		"description":"设置字体路径",
+		"body":["GUI:Text_setFontName(widget, value)"]
+	},
+	"SL 设置字体描边":{
+		"prefix":"guicreatetext",
+		"description":"设置字体描边",
+		"body":["GUI:Text_enableOutline(widget, color, size)"]
+	},
+	"SL 设置是否启用下划线":{
+		"prefix":"guicreatetext",
+		"description":"设置是否启用下划线",
+		"body":["GUI:Text_enableUnderline(widget)"]
+	},
+	"GUI 设置文本最大行宽":{
+		"prefix":"guicreatetext",
+		"description":"设置文本最大行宽",
+		"body":["GUI:Text_setMaxLineWidth(widget, value)"]
+	},
+	"GUI 设置文本垂直对齐":{
+		"prefix":"guicreatetext",
+		"description":"设置文本垂直对齐",
+		"body":["GUI:Text_setTextVerticalAlignment(widget, value)"]
+	},
+	"GUI 设置文本水平对齐":{
+		"prefix":"guicreatetext",
+		"description":"设置文本水平对齐",
+		"body":["GUI:Text_setTextHorizontalAlignment(widget, value)"]
+	},
+	"GUI 设置文本尺寸":{
+		"prefix":"guicreatetext",
+		"description":"设置文本尺寸",
+		"body":["GUI:Text_setTextAreaSize(widget, value)"]
+	},
+	"GUI 设置倒计时文本":{
+		"prefix":"textcountdown",
+		"description":"设置倒计时文本",
+		"body":["Text_COUNTDOWN(widget, time, callback)"]
+	},
+	"SL 设置艺术字配置":{
+		"prefix":"guitextatlas_setproperty",
+		"description":"设置艺术字配置",
+		"body":["GUI:TextAtlas_setProperty(widget, stringValue, charMapFile, itemWidth, itemHeight, startCharMap, sheet)"]
+	},
+	"GUI 设置艺术字文本":{
+		"prefix":"guitextatlas_setstring",
+		"description":"设置艺术字文本",
+		"body":["GUI:TextAtlas_setString(widget, value)"]
+	},
+	"GUI 设置富文本背景颜色":{
+		"prefix":"gui_setbackgroundcolor",
+		"description":"设置富文本背景颜色",
+		"body":["GUI:RichText_setBackgroundColor(widget, color)"]
+	},
+	"GUI 设置滚动文本内容":{
+		"prefix":"guiscrolltext_setstring",
+		"description":"设置滚动文本内容",
+		"body":["GUI:ScrollText_setString(widget, value)"]
+	},
+	"GUI 设置滚动文本描边":{
+		"prefix":"guiscrolltext_enableoutline",
+		"description":"设置滚动文本描边",
+		"body":["GUI:ScrollText_enableOutline(widget, color, size)"]
+	},
+	"GUI 设置滚动文本水平对齐":{
+		"prefix":"guiscrolltext_sethorizontalalignment",
+		"description":"设置滚动文本水平对齐",
+		"body":["GUI:ScrollText_setHorizontalAlignment(widget, value)"]
+	},
+	"GUI 设置滚动文本颜色":{
+		"prefix":"guiscrolltext_settextcolor",
+		"description":"设置滚动文本颜色",
+		"body":["GUI:ScrollText_setTextColor(widget, value)"]
+	},
+	"SL 设置物品框单击事件":{
+		"prefix":"guiitemshow_addreplaceclickevent",
+		"description":"设置物品框单击事件",
+		"body":["GUI:ItemShow_addReplaceClickEvent(widget, eventCB)"]
+	},
+	"SL 设置物品框双击事件":{
+		"prefix":"guiitemshow_adddoubleevent",
+		"description":"设置物品框双击事件",
+		"body":["GUI:ItemShow_addDoubleEvent(widget, eventCB)"]
+	},
+	"SL 设置物品框长按事件":{
+		"prefix":"guiitemshow_addpressevent",
+		"description":"设置物品框长按事件",
+		"body":["GUI:ItemShow_addPressEvent(widget, eventCB)"]
+	},
+	"SL 设置物品框是否置灰":{
+		"prefix":"guiitemshow_seticongrey",
+		"description":"设置物品框是否置灰",
+		"body":["GUI:ItemShow_setIconGrey(widget, value)"]
+	},
+	"SL 设置物品框是否选中":{
+		"prefix":"guiitemshow_setitemshowchoosestate",
+		"description":"设置物品框是否选中",
+		"body":["GUI:ItemShow_setItemShowChooseState(widget, value)"]
+	},
+	"SL 设置物品框是否拖动":{
+		"prefix":"guiitemshow_setmoveeable",
+		"description":"设置物品框是否拖动",
+		"body":["GUI:ItemShow_setMoveEable(widget, value)"]
+	},
+	"GUI 更新物品框内容":{
+		"prefix":"guiitemshow_updateitem",
+		"description":"更新物品框内容",
+		"body":["GUI:ItemShow_updateItem(widget, itemData)"]
+	},
+	"SL 设置物品框是否触摸吞噬":{
+		"prefix":"guiitemshow_setitemtouchswallow",
+		"description":"设置物品框是否触摸吞噬",
+		"body":["GUI:ItemShow_setItemTouchSwallow(widget, bool)"]
+	},
+	"GUI 设置复选框默认状态背景图片":{
+		"prefix":"guicheckbox_loadtexturebackground",
+		"description":"设置复选框默认状态背景图片",
+		"body":["GUI:CheckBox_loadTextureBackGround(widget, value)"]
+	},
+	"GUI 设置复选框选中状态背景图片":{
+		"prefix":"guicheckbox_loadtexturefrontcross",
+		"description":"设置复选框选中状态背景图片",
+		"body":["GUI:CheckBox_loadTextureFrontCross(widget, value)"]
+	},
+	"GUI 设置复选框禁用状态背景图片":{
+		"prefix":"guicheckbox_loadtexturefrontcrossdisabled",
+		"description":"设置复选框禁用状态背景图片",
+		"body":["GUI:CheckBox_loadTextureFrontCrossDisabled(widget, value)"]
+	},
+	"SL 设置复选框选中或取消":{
+		"prefix":"guicheckbox_setselected",
+		"description":"设置复选框选中或取消",
+		"body":["GUI:CheckBox_setSelected(widget, value)"]
+	},
+	"SL 设置输入框字体颜色":{
+		"prefix":"guitextinput_setfontcolor",
+		"description":"设置输入框字体颜色",
+		"body":["GUI:TextInput_setFontColor(widget, value)"]
+	},
+	"SL 设置输入框字体":{
+		"prefix":"guitextinput_setfont",
+		"description":"设置输入框字体",
+		"body":["GUI:TextInput_setFont(widget, value, value2)"]
+	},
+	"SL 设置输入框字体大小":{
+		"prefix":"guitextinput_setfontsize",
+		"description":"设置输入框字体大小",
+		"body":["GUI:TextInput_setFontSize(widget, value)"]
+	},
+	"GUI 设置输入框占位文本字体":{
+		"prefix":"guitextinput_setplaceholderfont",
+		"description":"设置输入框占位文本字体",
+		"body":["GUI:TextInput_setPlaceholderFont(widget, value, value2)"]
+	},
+	"GUI 设置输入框占位文本字体颜色":{
+		"prefix":"guitextinput_setplaceholderfontcolor",
+		"description":"设置输入框占位文本字体颜色",
+		"body":["GUI:TextInput_setPlaceholderFontColor(widget, value)"]
+	},
+	"GUI 设置输入框占位文本字体大小":{
+		"prefix":"guitextinput_setplaceholderfontsize",
+		"description":"设置输入框占位文本字体大小",
+		"body":["GUI:TextInput_setPlaceholderFontSize(widget, value)"]
+	},
+	"GUI 设置输入框占位文本":{
+		"prefix":"guitextinput_setplaceholder",
+		"description":"设置输入框占位文本",
+		"body":["GUI:TextInput_setPlaceHolder(widget, value)"]
+	},
+	"GUI 设置输入框文本":{
+		"prefix":"guitextinput_setstring",
+		"description":"设置输入框文本",
+		"body":["GUI:TextInput_setString(widget, value)"]
+	},
+	"SL 设置输入框行宽":{
+		"prefix":"guitextinput_setmaxlength",
+		"description":"设置输入框行宽",
+		"body":["GUI:TextInput_setMaxLength(widget, value)"]
+	},
+	"SL 设置输入框水平对齐":{
+		"prefix":"guitextinput_settexthorizontalalignment",
+		"description":"设置输入框水平对齐",
+		"body":["GUI:TextInput_setTextHorizontalAlignment(widget, value)"]
+	},
+	"GUI 设置输入框文本类型":{
+		"prefix":"guitextinput_setinputflag",
+		"description":"设置输入框文本类型",
+		"body":["GUI:TextInput_setInputFlag(widget, value)"]
+	},
+	"SL 设置输入框键盘编辑类型":{
+		"prefix":"guitextinput_setinputmode",
+		"description":"设置输入框键盘编辑类型",
+		"body":["GUI:TextInput_setInputMode(widget, value)"]
+	},
+	"SL 设置输入框弹出式键盘返回类型":{
+		"prefix":"guitextinput_setreturntype",
+		"description":"设置输入框弹出式键盘返回类型",
+		"body":["GUI:TextInput_setReturnType(widget, value)"]
+	},
+	"SL 设置输入框监听事件":{
+		"prefix":"guitextinput_addonevent",
+		"description":"设置输入框监听事件",
+		"body":["GUI:TextInput_addOnEvent(widget, eventCB)"]
+	},
+	"SL 设置滚动条背景图":{
+		"prefix":"guislider_loadbartexture",
+		"description":"设置滚动条背景图",
+		"body":["GUI:Slider_loadBarTexture(widget, value)"]
+	},
+	"GUI 设置滚动条图片":{
+		"prefix":"guislider_loadprogressbartexture",
+		"description":"设置滚动条图片",
+		"body":["GUI:Slider_loadProgressBarTexture(widget, value)"]
+	},
+	"GUI 设置滚动条拖动块普通图片":{
+		"prefix":"guislider_loadslidballtexturenormal",
+		"description":"设置滚动条拖动块普通图片",
+		"body":["GUI:Slider_loadSlidBallTextureNormal(widget, value)"]
+	},
+	"SL 设置滚动条进度":{
+		"prefix":"guislider_setpercent",
+		"description":"设置滚动条进度",
+		"body":["GUI:Slider_setPercent(widget, value)"]
+	},
+	"SL 设置滚动条最大进度值":{
+		"prefix":"guislider_setmaxpercent",
+		"description":"设置滚动条最大进度值",
+		"body":["GUI:Slider_setMaxPercent(widget, value)"]
+	},
+	"SL 设置滚动条触摸事件":{
+		"prefix":"guislider_addonevent",
+		"description":"设置滚动条触摸事件",
+		"body":["GUI:Slider_addOnEvent(widget, value)"]
+	},
+	"SL 设置圆形进度条百分比":{
+		"prefix":"guiprogresstimer_setpercentage",
+		"description":"设置圆形进度条百分比",
+		"body":["GUI:ProgressTimer_setPercentage(widget, value)"]
+	},
+	"SL 设置圆形进度条方向":{
+		"prefix":"guiprogresstimer_setreversedirection",
+		"description":"设置圆形进度条方向",
+		"body":["GUI:ProgressTimer_setReverseDirection(widget, value)"]
+	},
+	"SL 设置圆形进度条动作和回调函数":{
+		"prefix":"guiprogresstimer_progressto",
+		"description":"设置圆形进度条动作和回调函数",
+		"body":["GUI:ProgressTimer_progressTo(widget, time, to, completeCB, tag)"]
+	},
+	"SL 设置圆形进度条背景图":{
+		"prefix":"guiprogresstimer_changeimg",
+		"description":"设置圆形进度条背景图",
+		"body":["GUI:ProgressTimer_ChangeImg(widget, img)"]
+	},
+	"GUI 设置进度条图片":{
+		"prefix":"guiloadingbar_loadtexture",
+		"description":"设置进度条图片",
+		"body":["GUI:LoadingBar_loadTexture(widget, value)"]
+	},
+	"SL 设置进度条方向":{
+		"prefix":"guiloadingbar_setdirection",
+		"description":"设置进度条方向",
+		"body":["GUI:LoadingBar_setDirection(widget, value)"]
+	},
+	"SL 设置进度条进度":{
+		"prefix":"guiloadingbar_setpercent",
+		"description":"设置进度条进度",
+		"body":["GUI:LoadingBar_setPercent(widget, value)"]
+	},
+	"SL 设置进度条颜色":{
+		"prefix":"guiloadingbar_setcolor",
+		"description":"设置进度条颜色",
+		"body":["GUI:LoadingBar_setColor(widget, value)"]
+	},
+	"GUI 设置特效播放完自动移除":{
+		"prefix":"guieffect_setautoremoveonfinish",
+		"description":"设置特效播放完自动移除",
+		"body":["GUI:Effect_setAutoRemoveOnFinish(widget)"]
+	},
+	"GUI 界面弹窗特效1":{
+		"prefix":"guitimeline_window1",
+		"description":"界面弹窗特效1",
+		"body":["GUI:Timeline_Window1(widget, timelineCB)"]
+	},
+	"GUI 界面弹窗特效2":{
+		"prefix":"guitimeline_window2",
+		"description":"界面弹窗特效2",
+		"body":["GUI:Timeline_Window2(widget, timelineCB)"]
+	},
+	"GUI 界面弹窗特效3":{
+		"prefix":"guitimeline_window3",
+		"description":"界面弹窗特效3",
+		"body":["GUI:Timeline_Window3(widget, timelineCB)"]
+	},
+	"GUI 界面弹窗特效4":{
+		"prefix":"guitimeline_window4",
+		"description":"界面弹窗特效4",
+		"body":["GUI:Timeline_Window4(widget, timelineCB)"]
+	},
+	"GUI 界面弹窗特效5":{
+		"prefix":"guitimeline_window5",
+		"description":"界面弹窗特效5",
+		"body":["GUI:Timeline_Window5(widget, timelineCB)"]
+	},
+	"GUI 界面弹窗特效6":{
+		"prefix":"guitimeline_window6",
+		"description":"界面弹窗特效6",
+		"body":["GUI:Timeline_Window6(widget, timelineCB)"]
+	},
+	"SL 设置动画标记":{
+		"prefix":"guitimeline_settag",
+		"description":"设置动画标记",
+		"body":["GUI:Timeline_SetTag(action, tag)"]
+	},
+	"GUI 停止所有动画":{
+		"prefix":"guitimeline_stopall",
+		"description":"停止所有动画",
+		"body":["GUI:Timeline_StopAll(widget)"]
+	},
+	"GUI 通过标记停止动画":{
+		"prefix":"guitimeline_stopbytag",
+		"description":"通过标记停止动画",
+		"body":["GUI:Timeline_StopByTag(widget, tag)"]
+	},
+	"GUI 动画淡出效果":{
+		"prefix":"guitimeline_fadeout",
+		"description":"动画淡出效果",
+		"body":["GUI:Timeline_FadeOut(widget, time, timelineCB)"]
+	},
+	"GUI 动画淡入效果":{
+		"prefix":"guitimeline_fadein",
+		"description":"动画淡入效果",
+		"body":["GUI:Timeline_FadeIn(widget, time, timelineCB)"]
+	},
+	"GUI 动画修改透明度到某个值":{
+		"prefix":"guitimeline_fadeto",
+		"description":"动画修改透明度到某个值",
+		"body":["GUI:Timeline_FadeTo(widget, value, time, timelineCB)"]
+	},
+	"GUI 动画放大缩小":{
+		"prefix":"guitimeline_scaleto",
+		"description":"动画放大缩小",
+		"body":["GUI:Timeline_ScaleTo(widget, value, time, timelineCB)"]
+	},
+	"GUI 动画放大缩小（当前大小的某个比例）":{
+		"prefix":"guitimeline_scaleby",
+		"description":"动画放大缩小（当前大小的某个比例）",
+		"body":["GUI:Timeline_ScaleBy(widget, value, time, timelineCB)"]
+	},
+	"GUI 动画旋转":{
+		"prefix":"guitimeline_rotateto",
+		"description":"动画旋转",
+		"body":["GUI:Timeline_RotateTo(widget, value, time, timelineCB)"]
+	},
+	"GUI 动画旋转（从原来角度 旋转到 某个角度）":{
+		"prefix":"guitimeline_rotateby",
+		"description":"动画旋转（从原来角度 旋转到 某个角度）",
+		"body":["GUI:Timeline_RotateBy(widget, scale9l, scale9r, scale9t, scale9b)"]
+	},
+	"GUI 动画移动（绝对位置）":{
+		"prefix":"guitimeline_moveto",
+		"description":"动画移动（绝对位置）",
+		"body":["GUI:Timeline_MoveTo(widget, value, time, timelineCB)"]
+	},
+	"GUI 动画移动（相对位置）":{
+		"prefix":"guitimeline_moveto",
+		"description":"动画移动（相对位置）",
+		"body":["GUI:Timeline_MoveTo(widget, value, time, timelineCB)"]
+	},
+	"GUI 动画闪烁":{
+		"prefix":"guitimeline_blink",
+		"description":"动画闪烁",
+		"body":["GUI:Timeline_Blink(widget, value, time, timelineCB)"]
+	},
+	"GUI 动画震动":{
+		"prefix":"guitimeline_shake",
+		"description":"动画震动",
+		"body":["GUI:Timeline_Shake(widget, time, x, y, timelineCB)"]
+	},
+	"GUI 动画疯狂抖动":{
+		"prefix":"guitimeline_waggle",
+		"description":"动画疯狂抖动",
+		"body":["GUI:Timeline_Waggle(widget, time, angle)"]
+	},
+	"GUI 动画延迟播放":{
+		"prefix":"guitimeline_delaytime",
+		"description":"动画延迟播放",
+		"body":["GUI:Timeline_DelayTime(widget, time, timelineCB)"]
+	},
+	"GUI 动画回调方法":{
+		"prefix":"guitimeline_callfunc",
+		"description":"动画回调方法",
+		"body":["GUI:Timeline_CallFunc(widget, time, timelineCB)"]
+	},
+	"GUI 动画延迟显示":{
+		"prefix":"guitimeline_show",
+		"description":"动画延迟显示",
+		"body":["GUI:Timeline_Show(widget, time)"]
+	},
+	"GUI 动画延迟隐藏":{
+		"prefix":"guitimeline_hide",
+		"description":"动画延迟隐藏",
+		"body":["GUI:Timeline_Hide(widget, time)"]
+	},
+	"GUI 缓动动画（由慢到快）":{
+		"prefix":"guitimeline_easesinein_moveto",
+		"description":"缓动动画（由慢到快）",
+		"body":["GUI:Timeline_EaseSineIn_MoveTo(widget, value, time, callback)"]
+	},
+	"GUI 缓动动画（由快到慢）":{
+		"prefix":"guitimeline_easesineout_moveto",
+		"description":"缓动动画（由快到慢）",
+		"body":["GUI:Timeline_EaseSineOut_MoveTo(widget, value, time, callback)"]
+	},
+	"GUI 数字滚动动画":{
+		"prefix":"guitimeline_digitchange",
+		"description":"数字滚动动画",
+		"body":["GUI:Timeline_DigitChange(widget, cur, target, interval)"]
+	},
+	"SL 设置层背景颜色":{
+		"prefix":"guicreatelayout",
+		"description":"设置层背景颜色",
+		"body":["GUI:Layout_setBackGroundColor(widget, value)"]
+	},
+	"SL 设置层背景颜色类型":{
+		"prefix":"guicreatelayout",
+		"description":"设置层背景颜色类型",
+		"body":["GUI:Layout_setBackGroundColorType(widget, value)"]
+	},
+	"SL 设置层背景颜色不透明度":{
+		"prefix":"guicreatelayout",
+		"description":"设置层背景颜色不透明度",
+		"body":["GUI:Layout_setBackGroundColorOpacity(widget, value)"]
+	},
+	"SL 设置层背景是否裁切":{
+		"prefix":"guicreatelayout",
+		"description":"设置层背景是否裁切",
+		"body":["GUI:Layout_setClippingEnabled(widget, value)"]
+	},
+	"GUI 设置层背景图片":{
+		"prefix":"guicreatelayout",
+		"description":"设置层背景图片",
+		"body":["GUI:Layout_setBackGroundImage(widget, value)"]
+	},
+	"GUI 设置层背景图片九宫格":{
+		"prefix":"guicreatelayout",
+		"description":"设置层背景图片九宫格",
+		"body":["GUI:Layout_setBackGroundImageScale9Slice(widget, scale9l, scale9r, scale9t, scale9b)"]
+	},
+	"GUI 移除层背景图片设置":{
+		"prefix":"guicreatelayout",
+		"description":"移除层背景图片设置",
+		"body":["GUI:Layout_removeBackGroundImage(widget)"]
+	},
+	"GUI 设置列表容器对齐方式":{
+		"prefix":"gui_setgravity",
+		"description":"设置列表容器对齐方式",
+		"body":["GUI:ListView_setGravity(widget, value)"]
+	},
+	"GUI 设置列表容器滑动方向":{
+		"prefix":"gui_setdirection",
+		"description":"设置列表容器滑动方向",
+		"body":["GUI:ListView_setDirection(widget, value)"]
+	},
+	"GUI 设置列表容器间隔":{
+		"prefix":"gui_setitemsmargin",
+		"description":"设置列表容器间隔",
+		"body":["GUI:ListView_setItemsMargin(widget, value)"]
+	},
+	"GUI 设置列表容器是否有裁切":{
+		"prefix":"gui_setclippingenabled",
+		"description":"设置列表容器是否有裁切",
+		"body":["GUI:ListView_setClippingEnabled(widget, value)"]
+	},
+	"GUI 设置列表容器背景颜色":{
+		"prefix":"guitableview_setbackgroundcolor",
+		"description":"设置列表容器背景颜色",
+		"body":["GUI:TableView_setBackGroundColor(widget, value)"]
+	},
+	"GUI 设置列表容器背景颜色类型":{
+		"prefix":"gui_setbackgroundcolortype",
+		"description":"设置列表容器背景颜色类型",
+		"body":["GUI:ListView_setBackGroundColorType(widget, value)"]
+	},
+	"GUI 设置列表容器背景透明度":{
+		"prefix":"gui_setbackgroundcoloropacity",
+		"description":"设置列表容器背景透明度",
+		"body":["GUI:ListView_setBackGroundColorOpacity(widget, value)"]
+	},
+	"GUI 设置列表容器背景图片":{
+		"prefix":"gui_setbackgroundimage",
+		"description":"设置列表容器背景图片",
+		"body":["GUI:ListView_setBackGroundImage(widget, value)"]
+	},
+	"GUI 设置列表容器背景图片九宫格":{
+		"prefix":"gui_setbackgroundimagescale9slice",
+		"description":"设置列表容器背景图片九宫格",
+		"body":["GUI:ListView_setBackGroundImageScale9Slice(widget, scale9l, scale9r, scale9t, scale9b)"]
+	},
+	"GUI 设置列表容器滚动事件":{
+		"prefix":"gui_addonscrollevent",
+		"description":"设置列表容器滚动事件",
+		"body":["GUI:ListView_addOnScrollEvent(widget, eventCB)"]
+	},
+	"GUI 设置列表容器滚动到某百分比位置(垂直方向)":{
+		"prefix":"gui_scrolltopercentvertical",
+		"description":"设置列表容器滚动到某百分比位置(垂直方向)",
+		"body":["GUI:ListView_scrollToPercentVertical(widget, percent, time, bool)"]
+	},
+	"GUI 设置列表容器滚动到某百分比位置(水平方向)":{
+		"prefix":"gui_scrolltopercenthorizontal",
+		"description":"设置列表容器滚动到某百分比位置(水平方向)",
+		"body":["GUI:ListView_scrollToPercentHorizontal(widget, percent, time, bool)"]
+	},
+	"GUI 添加鼠标滚轮滑动列表容器事件":{
+		"prefix":"gui_addmousescrollpercent",
+		"description":"添加鼠标滚轮滑动列表容器事件",
+		"body":["GUI:ListView_addMouseScrollPercent(widget)"]
+	},
+	"GUI 设置滚动容器滚动范围大小":{
+		"prefix":"guiw_setinnercontainersize",
+		"description":"设置滚动容器滚动范围大小",
+		"body":["GUI:ScrollView_setInnerContainerSize(widget, value1, value2)"]
+	},
+	"GUI 设置滚动容器滚动方向":{
+		"prefix":"guiw_setdirection",
+		"description":"设置滚动容器滚动方向",
+		"body":["GUI:ScrollView_setDirection(widget, value)"]
+	},
+	"GUI 设置滚动容器是否有回弹":{
+		"prefix":"guiw_setbounceenabled",
+		"description":"设置滚动容器是否有回弹",
+		"body":["GUI:ScrollView_setBounceEnabled(widget, value)"]
+	},
+	"GUI 设置滚动容器是否有裁切":{
+		"prefix":"guiw_setclippingenabled",
+		"description":"设置滚动容器是否有裁切",
+		"body":["GUI:ScrollView_setClippingEnabled(widget, value)"]
+	},
+	"GUI 设置滚动容器背景颜色":{
+		"prefix":"guiw_setbackgroundcolor",
+		"description":"设置滚动容器背景颜色",
+		"body":["GUI:ScrollView_setBackGroundColor(widget, value)"]
+	},
+	"GUI 设置滚动容器背景颜色类型":{
+		"prefix":"guiw_setbackgroundcolortype",
+		"description":"设置滚动容器背景颜色类型",
+		"body":["GUI:ScrollView_setBackGroundColorType(widget, value)"]
+	},
+	"GUI 设置滚动容器背景透明度":{
+		"prefix":"guiw_setbackgroundopacity",
+		"description":"设置滚动容器背景透明度",
+		"body":["GUI:ScrollView_setBackGroundOpacity(widget, value)"]
+	},
+	"GUI 设置滚动容器背景图片":{
+		"prefix":"guiw_setbackgroundimage",
+		"description":"设置滚动容器背景图片",
+		"body":["GUI:ScrollView_setBackGroundImage(widget, value)"]
+	},
+	"GUI 设置滚动器背景图片九宫格":{
+		"prefix":"guiw_setbackgroundimagescale9slice",
+		"description":"设置滚动器背景图片九宫格",
+		"body":["GUI:ScrollView_setBackGroundImageScale9Slice(widget, scale9l, scale9r, scale9t, scale9b)"]
+	},
+	"GUI 移除滚动容器背景图片设置":{
+		"prefix":"guiw_removebackgroundimage",
+		"description":"移除滚动容器背景图片设置",
+		"body":["GUI:ScrollView_removeBackGroundImage(widget)"]
+	},
+	"GUI 设置滚动容器滚动事件":{
+		"prefix":"guiw_addonscrollevent",
+		"description":"设置滚动容器滚动事件",
+		"body":["GUI:ScrollView_addOnScrollEvent(widget, eventCB)"]
+	},
+	"GUI 滚动容器加载子节点":{
+		"prefix":"guiw_addchild",
+		"description":"滚动容器加载子节点",
+		"body":["GUI:ScrollView_addChild(widget, value)"]
+	},
+	"GUI 滚动容器删除所有子节点":{
+		"prefix":"guiw_removeallchildren",
+		"description":"滚动容器删除所有子节点",
+		"body":["GUI:ScrollView_removeAllChildren(widget)"]
+	},
+	"GUI 滚动容器衰减滚动（顶部）":{
+		"prefix":"guiw_scrolltotop",
+		"description":"滚动容器衰减滚动（顶部）",
+		"body":["GUI:ScrollView_scrollToTop(widget, time, boolvalue)"]
+	},
+	"GUI 滚动容器衰减滚动（底部）":{
+		"prefix":"guiw_scrolltobottom",
+		"description":"滚动容器衰减滚动（底部）",
+		"body":["GUI:ScrollView_scrollToBottom(widget, time, boolvalue)"]
+	},
+	"GUI 滚动容器衰减滚动（顶左）":{
+		"prefix":"guiw_scrolltotopleft",
+		"description":"滚动容器衰减滚动（顶左）",
+		"body":["GUI:ScrollView_scrollToTopLeft(widget, time, boolvalue)"]
+	},
+	"GUI 滚动容器衰减滚动（右边）":{
+		"prefix":"guiw_scrolltoright",
+		"description":"滚动容器衰减滚动（右边）",
+		"body":["GUI:ScrollView_scrollToRight(widget, time, boolvalue)"]
+	},
+	"GUI 滚动容器衰减滚动（左边）":{
+		"prefix":"guiw_scrolltoleft",
+		"description":"滚动容器衰减滚动（左边）",
+		"body":["GUI:ScrollView_scrollToLeft(widget, time, boolvalue)"]
+	},
+	"GUI 滚动容器衰减滚动（垂直方向滚动）":{
+		"prefix":"guiw_scrolltopercentvertical",
+		"description":"滚动容器衰减滚动（垂直方向滚动）",
+		"body":["GUI:ScrollView_scrollToPercentVertical(widget, percent, time, bool)"]
+	},
+	"GUI 滚动容器衰减滚动（水平方向滚动）":{
+		"prefix":"guiw_scrolltopercenthorizontal",
+		"description":"滚动容器衰减滚动（水平方向滚动）",
+		"body":["GUI:ScrollView_scrollToPercentHorizontal(widget, percent, time, bool)"]
+	},
+	"GUI 滚动容器添加滚动条":{
+		"prefix":"guisetscrollviewverticalbar",
+		"description":"滚动容器添加滚动条",
+		"body":["GUI:SetScrollViewVerticalBar(widget, value)"]
+	},
+	"GUI 设置翻页容器是否有裁切":{
+		"prefix":"guipageview_setclippingenabled",
+		"description":"设置翻页容器是否有裁切",
+		"body":["GUI:PageView_setClippingEnabled(widget, value)"]
+	},
+	"GUI 设置翻页容器背景颜色":{
+		"prefix":"guipageview_setbackgroundcolor",
+		"description":"设置翻页容器背景颜色",
+		"body":["GUI:PageView_setBackGroundColor(widget, value)"]
+	},
+	"GUI 设置翻页容器背景颜色类型":{
+		"prefix":"guipageview_setbackgroundcolortype",
+		"description":"设置翻页容器背景颜色类型",
+		"body":["GUI:PageView_setBackGroundColorType(widget, value)"]
+	},
+	"GUI 设置翻页容器背景透明度":{
+		"prefix":"guipageview_setbackgroundcoloropacity",
+		"description":"设置翻页容器背景透明度",
+		"body":["GUI:PageView_setBackGroundColorOpacity(widget, value)"]
+	},
+	"GUI 设置翻页容器滚动到子页面":{
+		"prefix":"guipageview_scrolltoitem",
+		"description":"设置翻页容器滚动到子页面",
+		"body":["GUI:PageView_scrollToItem(widget, index)"]
+	},
+	"GUI 设置翻页容器当前子页序列号":{
+		"prefix":"guipageview_setcurrentpageindex",
+		"description":"设置翻页容器当前子页序列号",
+		"body":["GUI:PageView_setCurrentPageIndex(widget, index)"]
+	},
+	"GUI 移动动作":{
+		"prefix":"guiactionmoveto",
+		"description":"移动动作",
+		"body":["GUI:ActionMoveTo(time, x, y)"]
+	},
+	"GUI 移动动作（相对位置）":{
+		"prefix":"guiactionmoveby",
+		"description":"移动动作（相对位置）",
+		"body":["GUI:ActionMoveBy(time, x, y)"]
+	},
+	"GUI 缩放动作":{
+		"prefix":"guiactionscaleto",
+		"description":"缩放动作",
+		"body":["GUI:ActionScaleTo(time, ratio, ...)"]
+	},
+	"GUI 缩放动作（原有基础上缩放）":{
+		"prefix":"guiactionscaleby",
+		"description":"缩放动作（原有基础上缩放）",
+		"body":["GUI:ActionScaleBy(time, ratio, ...)"]
+	},
+	"GUI 旋转动作":{
+		"prefix":"guiactionrotateto",
+		"description":"旋转动作",
+		"body":["GUI:ActionRotateTo(time, angle)"]
+	},
+	"GUI 旋转动作（原有基础上旋转）":{
+		"prefix":"guiactionrotateby",
+		"description":"旋转动作（原有基础上旋转）",
+		"body":["GUI:ActionRotateBy(time, angle)"]
+	},
+	"GUI 淡入动作":{
+		"prefix":"guiactionfadein",
+		"description":"淡入动作",
+		"body":["GUI:ActionFadeIn(time)"]
+	},
+	"GUI 淡出动作":{
+		"prefix":"guiactionfadeout",
+		"description":"淡出动作",
+		"body":["GUI:ActionFadeOut(time)"]
+	},
+	"GUI 闪烁动作":{
+		"prefix":"guiactionblink",
+		"description":"闪烁动作",
+		"body":["GUI:ActionBlink(time, num)"]
+	},
+	"GUI 动画回调函数":{
+		"prefix":"guicallfunc",
+		"description":"动画回调函数",
+		"body":["GUI:CallFunc(callback)"]
+	},
+	"GUI 动作延迟":{
+		"prefix":"guidelaytime",
+		"description":"动作延迟",
+		"body":["GUI:DelayTime(time)"]
+	},
+	"SL 设置粒子持续时间":{
+		"prefix":"guiparticleeffect_setduration",
+		"description":"设置粒子持续时间",
+		"body":["GUI:ParticleEffect_setDuration(widget, value)"]
+	},
+	"SL 设置总粒子数量":{
+		"prefix":"guiparticleeffect_settotalparticles",
+		"description":"设置总粒子数量",
+		"body":["GUI:ParticleEffect_setTotalParticles(widget, value)"]
+	},
+	"GUI 新增拖拽类型和拖拽事件":{
+		"prefix":"guiaddmovewidgettypeevent",
+		"description":"新增拖拽类型和拖拽事件",
+		"body":["GUI:AddMoveWidgetTypeEvent(fromType, toType, fromToEvent, toFromEvent)"]
+	},
+	"SL 设置子cell创建方法":{
+		"prefix":"guitableview_setcellcreateevent",
+		"description":"设置子cell创建方法",
+		"body":["GUI:TableView_setCellCreateEvent(widget, func)"]
+	},
+	"GUI 设置列表容器滚动方向":{
+		"prefix":"guitableview_setdirection",
+		"description":"设置列表容器滚动方向",
+		"body":["GUI:TableView_setDirection(widget, value)"]
+	},
+	"GUI 设置列表容器内部区域偏移位置":{
+		"prefix":"guitableview_setcontentoffset",
+		"description":"设置列表容器内部区域偏移位置",
+		"body":["GUI:TableView_setContentOffset(widget, x, y)"]
+	},
+	"GUI 添加列表容器点击cell事件":{
+		"prefix":"guitableview_addontouchedcellevent",
+		"description":"添加列表容器点击cell事件",
+		"body":["GUI:TableView_addOnTouchedCellEvent(widget, func)"]
+	},
+	"GUI 列表容器滚动到某cell位置":{
+		"prefix":"guitableview_scrolltocell",
+		"description":"列表容器滚动到某cell位置",
+		"body":["GUI:TableView_scrollToCell(widget, index)"]
+	},
+	"GUI 添加容器滚动回调":{
+		"prefix":"guitableview_addonscrollevent",
+		"description":"添加容器滚动回调",
+		"body":["GUI:TableView_addOnScrollEvent(widget, func)"]
+	},
+	"GUI 设置容器cell个数":{
+		"prefix":"guitableview_settableviewcellsnumhandler",
+		"description":"设置容器cell个数",
+		"body":["GUI:TableView_setTableViewCellsNumHandler(widget, func)"]
+	},
+	"SL 设置装备框显示自动刷新":{
+		"prefix":"guiequipshow_setautoupdate",
+		"description":"设置装备框显示自动刷新",
+		"body":["GUI:EquipShow_setAutoUpdate(widget)"]
+	},
+	"SL 设置坐标":{
+		"prefix":"guisetposition",
+		"description":"设置坐标",
+		"body":["GUI:setPosition(widget, x, y)"]
+	},
+	"SL 设置横坐标":{
+		"prefix":"guisetpositionx",
+		"description":"设置横坐标",
+		"body":["GUI:setPositionX(widget, value)"]
+	},
+	"SL 设置纵坐标":{
+		"prefix":"guisetpositiony",
+		"description":"设置纵坐标",
+		"body":["GUI:setPositionY(widget, value)"]
+	},
+	"GUI 设置控件锚点":{
+		"prefix":"guisetanchorpoint",
+		"description":"设置控件锚点",
+		"body":["GUI:setAnchorPoint(widget, x, y)"]
+	},
+	"GUI 设置控件尺寸大小":{
+		"prefix":"guisetcontentsize",
+		"description":"设置控件尺寸大小",
+		"body":["GUI:setContentSize(widget, sizeW, sizeH)"]
+	},
+	"SL 设置忽略设置的自定义尺寸大小":{
+		"prefix":"guisetignorecontentadaptwithsize",
+		"description":"设置忽略设置的自定义尺寸大小",
+		"body":["GUI:setIgnoreContentAdaptWithSize(widget, value)"]
+	},
+	"GUI 设置控件标签":{
+		"prefix":"guisettag",
+		"description":"设置控件标签",
+		"body":["GUI:setTag(widget, value)"]
+	},
+	"GUI 设置控件名字":{
+		"prefix":"guisetname",
+		"description":"设置控件名字",
+		"body":["GUI:setName(widget, value)"]
+	},
+	"GUI 设置控件置灰":{
+		"prefix":"guisetgrey",
+		"description":"设置控件置灰",
+		"body":["GUI:setGrey(widget, isGrey)"]
+	},
+	"GUI 设置控件旋转角度":{
+		"prefix":"guisetrotation",
+		"description":"设置控件旋转角度",
+		"body":["GUI:setRotation(widget, value)"]
+	},
+	"GUI 设置控件X轴倾斜角度":{
+		"prefix":"guisetrotationskewx",
+		"description":"设置控件X轴倾斜角度",
+		"body":["GUI:setRotationSkewX(widget, value)"]
+	},
+	"GUI 设置控件Y轴倾斜角度":{
+		"prefix":"guisetrotationskewy",
+		"description":"设置控件Y轴倾斜角度",
+		"body":["GUI:setRotationSkewY(widget, value)"]
+	},
+	"GUI 设置控件可见性":{
+		"prefix":"guisetvisible",
+		"description":"设置控件可见性",
+		"body":["GUI:setVisible(widget, value)"]
+	},
+	"GUI 设置控件不透明度":{
+		"prefix":"guisetopacity",
+		"description":"设置控件不透明度",
+		"body":["GUI:setOpacity(widget, value)"]
+	},
+	"GUI 获取控件不透明度":{
+		"prefix":"guigetopacity",
+		"description":"获取控件不透明度",
+		"body":["GUI:getOpacity(widget)"]
+	},
+	"GUI 设置控件缩放":{
+		"prefix":"guisetscale",
+		"description":"设置控件缩放",
+		"body":["GUI:setScale(widget, value)"]
+	},
+	"GUI 获取控件缩放比例":{
+		"prefix":"guigetscale",
+		"description":"获取控件缩放比例",
+		"body":["GUI:getScale(widget)"]
+	},
+	"GUI 设置控件X轴方向缩放":{
+		"prefix":"guisetscalex",
+		"description":"设置控件X轴方向缩放",
+		"body":["GUI:setScaleX(widget, value)"]
+	},
+	"GUI 获取控件X轴方向缩放比例":{
+		"prefix":"guigetscalex",
+		"description":"获取控件X轴方向缩放比例",
+		"body":["GUI:getScaleX(widget)"]
+	},
+	"GUI 设置控件Y轴方向缩放":{
+		"prefix":"guisetscaley",
+		"description":"设置控件Y轴方向缩放",
+		"body":["GUI:setScaleY(widget, value)"]
+	},
+	"SL 设置水平X轴方向翻转":{
+		"prefix":"guisetflippedx",
+		"description":"设置水平X轴方向翻转",
+		"body":["GUI:setFlippedX(widget, value)"]
+	},
+	"GUI 垂直Y轴方向翻转":{
+		"prefix":"guisetflippedy",
+		"description":"垂直Y轴方向翻转",
+		"body":["GUI:setFlippedY(widget, value)"]
+	},
+	"GUI 设置控件渲染层级":{
+		"prefix":"guisetlocalzorder",
+		"description":"设置控件渲染层级",
+		"body":["GUI:setLocalZOrder(widget, value)"]
+	},
+	"GUI 设置控件是否跟随父控件变化透明度":{
+		"prefix":"guisetcascadeopacityenabled",
+		"description":"设置控件是否跟随父控件变化透明度",
+		"body":["GUI:setCascadeOpacityEnabled(widget, value)"]
+	},
+	"GUI 设置控件的所有子控件是否跟随变化透明度":{
+		"prefix":"guisetchildrencascadeopacityenabled",
+		"description":"设置控件的所有子控件是否跟随变化透明度",
+		"body":["GUI:setChildrenCascadeOpacityEnabled(widget, value)"]
+	},
+	"GUI 设置控件是否可以触摸":{
+		"prefix":"guisettouchenabled",
+		"description":"设置控件是否可以触摸",
+		"body":["GUI:setTouchEnabled(widget, value)"]
+	},
+	"SL 设置延迟可触摸":{
+		"prefix":"guidelaytouchenabled",
+		"description":"设置延迟可触摸",
+		"body":["GUI:delayTouchEnabled(widget, delay)"]
+	},
+	"GUI 设置控件是否可以鼠标触摸":{
+		"prefix":"guisetmouseenabled",
+		"description":"设置控件是否可以鼠标触摸",
+		"body":["GUI:setMouseEnabled(widget, value)"]
+	},
+	"GUI 设置控件是否触摸吞噬":{
+		"prefix":"guisetswallowtouches",
+		"description":"设置控件是否触摸吞噬",
+		"body":["GUI:setSwallowTouches(widget, value)"]
+	},
+	"GUI 设置控件吞噬鼠标按键事件 [检查自身触摸吞噬时]":{
+		"prefix":"guisetmouserswallowtouches",
+		"description":"设置控件吞噬鼠标按键事件 [检查自身触摸吞噬时]",
+		"body":["GUI:setMouseRSwallowTouches(widget)"]
+	},
+	"GUI 设置控件点击事件":{
+		"prefix":"guiaddonclickevent",
+		"description":"设置控件点击事件",
+		"body":["GUI:addOnClickEvent(widget, func)"]
+	},
+	"GUI 设置控件触摸事件":{
+		"prefix":"guiaddontouchevent",
+		"description":"设置控件触摸事件",
+		"body":["GUI:addOnTouchEvent(widget, func)"]
+	},
+	"GUI 设置控件长按触发事件":{
+		"prefix":"guiaddonlongtouchevent",
+		"description":"设置控件长按触发事件",
+		"body":["GUI:addOnLongTouchEvent(widget, func)"]
+	},
+	"GUI 设置控件鼠标进入/移出事件":{
+		"prefix":"guiaddmousemoveevent",
+		"description":"设置控件鼠标进入/移出事件",
+		"body":["GUI:addMouseMoveEvent(widget, param)"]
+	},
+	"GUI 设置鼠标按钮事件":{
+		"prefix":"guiaddmousebuttonevent",
+		"description":"设置鼠标按钮事件",
+		"body":["GUI:addMouseButtonEvent(widget, param)"]
+	},
+	"GUI 设置鼠标经过控件显示文本":{
+		"prefix":"guiaddmouseovertips",
+		"description":"设置鼠标经过控件显示文本",
+		"body":["GUI:addMouseOverTips(widget, str, pos, anr, param)"]
+	},
+	"GUI 键盘监听事件":{
+		"prefix":"guiaddkeyboardevent",
+		"description":"键盘监听事件",
+		"body":["GUI:addKeyboardEvent(codeKeys, pressedCB, releaseCB, checkFullSort)"]
+	},
+	"SL 移除键盘监听":{
+		"prefix":"guiremovekeyboardevent",
+		"description":"移除键盘监听",
+		"body":["GUI:removeKeyboardEvent(codeKeys)"]
+	},
+	"GUI 通过对象关闭界面":{
+		"prefix":"guicreatewin",
+		"description":"通过对象关闭界面",
+		"body":["GUI:Win_Close(widget)"]
+	},
+	"GUI 通过ID关闭界面":{
+		"prefix":"guicreatewin",
+		"description":"通过ID关闭界面",
+		"body":["GUI:Win_CloseByID(ID)"]
+	},
+	"GUI 通过NPCID关闭界面":{
+		"prefix":"guicreatewin",
+		"description":"通过NPCID关闭界面",
+		"body":["GUI:Win_CloseByNPCID(NPCID)"]
+	},
+	"GUI 通过键盘的Esc键关闭界面":{
+		"prefix":"guicreatewin",
+		"description":"通过键盘的Esc键关闭界面",
+		"body":["GUI:Win_SetESCClose(widget, value)"]
+	},
+	"GUI 关闭所有界面":{
+		"prefix":"guicreatewin",
+		"description":"关闭所有界面",
+		"body":["GUI:Win_CloseAll()"]
+	},
+	"GUI 判断对象是否为空":{
+		"prefix":"guicreatewin",
+		"description":"判断对象是否为空",
+		"body":["GUI:Win_IsNull(widget)"]
+	},
+	"GUI 判断对象是否不为空":{
+		"prefix":"guicreatewin",
+		"description":"判断对象是否不为空",
+		"body":["GUI:Win_IsNotNull(widget)"]
+	},
+	"GUI 加载纹理图片":{
+		"prefix":"guicreateimage",
+		"description":"加载纹理图片",
+		"body":["GUI:Image_loadTexture(widget, filepath)"]
+	},
+	"GUI 禁用文本特效":{
+		"prefix":"guicreatetext",
+		"description":"禁用文本特效",
+		"body":["GUI:Text_disableEffect(widget, value)"]
+	},
+	"GUI 禁用文本普通特效":{
+		"prefix":"guicreatetext",
+		"description":"禁用文本普通特效",
+		"body":["GUI:Text_disableNormal(widget)"]
+	},
+	"GUI 禁用文本描边特效":{
+		"prefix":"guicreatetext",
+		"description":"禁用文本描边特效",
+		"body":["GUI:Text_disableOutLine(widget)"]
+	},
+	"GUI 禁用文本阴影特效":{
+		"prefix":"guicreatetext",
+		"description":"禁用文本阴影特效",
+		"body":["GUI:Text_disableShadow(widget)"]
+	},
+	"GUI 禁用文本发光特效":{
+		"prefix":"guicreatetext",
+		"description":"禁用文本发光特效",
+		"body":["GUI:Text_disableGlow(widget)"]
+	},
+	"GUI 添加自定义富文本cell":{
+		"prefix":"guirichtextcombine_pushbackelements",
+		"description":"添加自定义富文本cell",
+		"body":["GUI:RichTextCombine_pushBackElements(widget, elements)"]
+	},
+	"GUI 添加cell完毕格式化富文本":{
+		"prefix":"guirichtextcombine_format",
+		"description":"添加cell完毕格式化富文本",
+		"body":["GUI:RichTextCombine_format(widget)"]
+	},
+	"GUI 添加富文本url点击触发事件":{
+		"prefix":"gui_setopenurlevent",
+		"description":"添加富文本url点击触发事件",
+		"body":["GUI:RichText_setOpenUrlEvent(widget, handle)"]
+	},
+	"GUI 调用GUILayout/Item.lua中的函数":{
+		"prefix":"guiitemshow_onrunfunc",
+		"description":"调用GUILayout/Item.lua中的函数",
+		"body":["GUI:ItemShow_OnRunFunc(widget, funcname, ...)"]
+	},
+	"GUI 清空对应ID放置框的传入数据":{
+		"prefix":"guiitembox_removeboxdata",
+		"description":"清空对应ID放置框的传入数据",
+		"body":["GUI:ItemBox_RemoveBoxData(widget, boxindex)"]
+	},
+	"GUI 更新对应ID放置框的物品数据":{
+		"prefix":"guiitembox_updateboxdata",
+		"description":"更新对应ID放置框的物品数据",
+		"body":["GUI:ItemBox_UpdateBoxData(widget, boxindex,itemData)"]
+	},
+	"SL 关闭输入框输入":{
+		"prefix":"guitextinput_closeinput",
+		"description":"关闭输入框输入",
+		"body":["GUI:TextInput_closeInput(widget)"]
+	},
+	"GUI 特效播放":{
+		"prefix":"guieffect_play",
+		"description":"特效播放",
+		"body":["GUI:Effect_play(widget, act, dir, isLoop, speed, isSequence)"]
+	},
+	"GUI 特效停止":{
+		"prefix":"guieffect_stop",
+		"description":"特效停止",
+		"body":["GUI:Effect_stop(widget, frameIndex, act, dir)"]
+	},
+	"GUI 特效播放完成事件":{
+		"prefix":"guieffect_addoncompleteevent",
+		"description":"特效播放完成事件",
+		"body":["GUI:Effect_addOnCompleteEvent(widget, value)"]
+	},
+	"GUI 移除列表容器背景图片设置":{
+		"prefix":"gui_removebackgroundimage",
+		"description":"移除列表容器背景图片设置",
+		"body":["GUI:ListView_removeBackGroundImage(widget)"]
+	},
+	"GUI 列表容器加载子节点":{
+		"prefix":"gui_pushbackcustomitem",
+		"description":"列表容器加载子节点",
+		"body":["GUI:ListView_pushBackCustomItem(widget, value)"]
+	},
+	"GUI 列表容器加载子节点（序列号）":{
+		"prefix":"gui_insertcustomitem",
+		"description":"列表容器加载子节点（序列号）",
+		"body":["GUI:ListView_insertCustomItem(widget, value, value2)"]
+	},
+	"GUI 列表容器删除所有子节点":{
+		"prefix":"gui_removeallitems",
+		"description":"列表容器删除所有子节点",
+		"body":["GUI:ListView_removeAllItems(widget)"]
+	},
+	"GUI 通过序列号删除列表容器子节点":{
+		"prefix":"gui_removeitembyindex",
+		"description":"通过序列号删除列表容器子节点",
+		"body":["GUI:ListView_removeItemByIndex(widget, index)"]
+	},
+	"GUI 列表容器删除子节点":{
+		"prefix":"gui_removechild",
+		"description":"列表容器删除子节点",
+		"body":["GUI:ListView_removeChild(widget, item)"]
+	},
+	"GUI 跳转到列表容器序列号节点位置":{
+		"prefix":"gui_jumptoitem",
+		"description":"跳转到列表容器序列号节点位置",
+		"body":["GUI:ListView_jumpToItem(widget, value)"]
+	},
+	"GUI 某一时间内滑动到列表容器顶部":{
+		"prefix":"gui_scrolltotop",
+		"description":"某一时间内滑动到列表容器顶部",
+		"body":["GUI:ListView_scrollToTop(widget,time, boolvalue)"]
+	},
+	"GUI 某一时间内滑动到列表容器底部":{
+		"prefix":"gui_scrolltobottom",
+		"description":"某一时间内滑动到列表容器底部",
+		"body":["GUI:ListView_scrollToBottom(widget,time, boolvalue)"]
+	},
+	"GUI 列表容器刷新":{
+		"prefix":"gui_dolayout",
+		"description":"列表容器刷新",
+		"body":["GUI:ListView_doLayout(widget)"]
+	},
+	"GUI 列表容器可见区域绘制":{
+		"prefix":"gui_paintitems",
+		"description":"列表容器可见区域绘制",
+		"body":["GUI:ListView_paintItems(widget)"]
+	},
+	"GUI 列表容器可见区域自动绘制":{
+		"prefix":"gui_autopaintitems",
+		"description":"列表容器可见区域自动绘制",
+		"body":["GUI:ListView_autoPaintItems(widget)"]
+	},
+	"GUI 翻页容器加载子页面":{
+		"prefix":"guipageview_addpage",
+		"description":"翻页容器加载子页面",
+		"body":["GUI:PageView_addPage(widget, value)"]
+	},
+	"GUI 翻页容器加监听事件":{
+		"prefix":"guipageview_addonevent",
+		"description":"翻页容器加监听事件",
+		"body":["GUI:PageView_addOnEvent(widget, eventCB)"]
+	},
+	"GUI 刷新展示QuickCell":{
+		"prefix":"guiquickcell_refresh",
+		"description":"刷新展示QuickCell",
+		"body":["GUI:QuickCell_Refresh(widget)"]
+	},
+	"GUI 强制退出/ 清理内容QuickCell":{
+		"prefix":"guiquickcell_exit",
+		"description":"强制退出/ 清理内容QuickCell",
+		"body":["GUI:QuickCell_Exit(widget)"]
+	},
+	"GUI 播放动作":{
+		"prefix":"guirunaction",
+		"description":"播放动作",
+		"body":["GUI:runAction(widget, value)"]
+	},
+	"GUI 停止所有动作":{
+		"prefix":"guistopallactions",
+		"description":"停止所有动作",
+		"body":["GUI:stopAllActions(widget)"]
+	},
+	"GUI 通过标记停止动作":{
+		"prefix":"guistopactionbytag",
+		"description":"通过标记停止动作",
+		"body":["GUI:stopActionByTag(widget, tag)"]
+	},
+	"GUI 动作显示":{
+		"prefix":"guiactionshow",
+		"description":"动作显示",
+		"body":["GUI:ActionShow()"]
+	},
+	"GUI 动作隐藏":{
+		"prefix":"guiactionhide",
+		"description":"动作隐藏",
+		"body":["GUI:ActionHide()"]
+	},
+	"SL 移除自身":{
+		"prefix":"guiactionremoveself",
+		"description":"移除自身",
+		"body":["GUI:ActionRemoveSelf()"]
+	},
+	"GUI 播放顺序":{
+		"prefix":"guiactionsequence",
+		"description":"播放顺序",
+		"body":["GUI:ActionSequence(action, ...)"]
+	},
+	"GUI 多个动作同时播放":{
+		"prefix":"guiactionspawn",
+		"description":"多个动作同时播放",
+		"body":["GUI:ActionSpawn(action, ...)"]
+	},
+	"GUI 循环播放":{
+		"prefix":"guiactionrepeat",
+		"description":"循环播放",
+		"body":["GUI:ActionRepeat(action, time)"]
+	},
+	"GUI 一直循环播放":{
+		"prefix":"guiactionrepeatforever",
+		"description":"一直循环播放",
+		"body":["GUI:ActionRepeatForever(action)"]
+	},
+	"GUI 复合动作（加速度向右，反方向缓慢移动）":{
+		"prefix":"guiactioneasebackin",
+		"description":"复合动作（加速度向右，反方向缓慢移动）",
+		"body":["GUI:ActionEaseBackIn(action)"]
+	},
+	"GUI 复合动作（快速移动到结束，然后缓慢返回到结束）":{
+		"prefix":"guiactioneasebackout",
+		"description":"复合动作（快速移动到结束，然后缓慢返回到结束）",
+		"body":["GUI:ActionEaseBackOut(action)"]
+	},
+	"GUI 指数缓冲动作（缓慢开始, 加速结束）":{
+		"prefix":"guiactioneaseexponentialin",
+		"description":"指数缓冲动作（缓慢开始, 加速结束）",
+		"body":["GUI:ActionEaseExponentialIn(action)"]
+	},
+	"GUI 指数缓冲动作（加速开始, 缓慢结束）":{
+		"prefix":"guiactioneaseexponentialout",
+		"description":"指数缓冲动作（加速开始, 缓慢结束）",
+		"body":["GUI:ActionEaseExponentialOut(action)"]
+	},
+	"GUI 指数缓冲动作（动作缓慢开始和终止）":{
+		"prefix":"guiactioneaseexponentialinout",
+		"description":"指数缓冲动作（动作缓慢开始和终止）",
+		"body":["GUI:ActionEaseExponentialInOut(action)"]
+	},
+	"GUI 加载容器所有列表数据":{
+		"prefix":"guitableview_reloaddata",
+		"description":"加载容器所有列表数据",
+		"body":["GUI:TableView_reloadData(widget)"]
+	},
+	"GUI 添加容器鼠标滚动事件":{
+		"prefix":"guitableview_addmousescrollevent",
+		"description":"添加容器鼠标滚动事件",
+		"body":["GUI:TableView_addMouseScrollEvent(widget, func)"]
+	},
+	"GUI 添加子节点到旋转容器对应下标item":{
+		"prefix":"guirotateview_addchild",
+		"description":"添加子节点到旋转容器对应下标item",
+		"body":["GUI:RotateView_addChild(widget, value, index)"]
+	},
+	"GUI 加载UI文件":{
+		"prefix":"guiloadexport",
+		"description":"加载UI文件",
+		"body":["GUI:LoadExport(parent, filename)"]
+	},
+	"GUI 对应控件的节点坐标转换为世界坐标":{
+		"prefix":"guiconverttoworldspace",
+		"description":"对应控件的节点坐标转换为世界坐标",
+		"body":["GUI:convertToWorldSpace(widget, x, y)"]
+	},
+	"GUI 世界坐标转换为对应控件的节点坐标":{
+		"prefix":"guiconverttonodespace",
+		"description":"世界坐标转换为对应控件的节点坐标",
+		"body":["GUI:convertToNodeSpace(widget, x, y)"]
+	},
+	"GUI 加载子控件":{
+		"prefix":"guiaddchild",
+		"description":"加载子控件",
+		"body":["GUI:addChild(widget, child)"]
+	},
+	"GUI 移除传入控件的所有子节点":{
+		"prefix":"guiremoveallchildren",
+		"description":"移除传入控件的所有子节点",
+		"body":["GUI:removeAllChildren(widget)"]
+	},
+	"GUI 将传入控件从父节点上移除":{
+		"prefix":"guiremovefromparent",
+		"description":"将传入控件从父节点上移除",
+		"body":["GUI:removeFromParent(widget)"]
+	},
+	"GUI 通过名字删除传入控件的对应子节点":{
+		"prefix":"guiremovechildbyname",
+		"description":"通过名字删除传入控件的对应子节点",
+		"body":["GUI:removeChildByName(widget, name)"]
+	},
+	"GUI 开启定时器":{
+		"prefix":"guischedule",
+		"description":"开启定时器",
+		"body":["GUI:schedule(widget, callback, delay)"]
+	},
+	"GUI 停止定时器":{
+		"prefix":"guiunschedule",
+		"description":"停止定时器",
+		"body":["GUI:unSchedule(widget)"]
+	},
+	"GUI 显示文本Tips":{
+		"prefix":"guishowworldtips",
+		"description":"显示文本Tips",
+		"body":["GUI:ShowWorldTips(tips, worldPos, anchorPoint)"]
+	},
+	"GUI 关闭文本Tips":{
+		"prefix":"guihideworldtips",
+		"description":"关闭文本Tips",
+		"body":["GUI:HideWorldTips()"]
+	},
+	"GUI 自适应布局":{
+		"prefix":"guiuseruilayout",
+		"description":"自适应布局",
+		"body":["GUI:UserUILayout(pNode, param)"]
+	},
+	"SL 设置当前邮件ID":{
+		"prefix":"slsetmetavalue",
+		"description":"设置当前邮件ID",
+		"body":["SL:SetMetaValue(MAIL_CURRENT_ID, param1)"]
+	},
+	"SL 设置当前选中的背包页":{
+		"prefix":"slsetmetavalue",
+		"description":"设置当前选中的背包页",
+		"body":["SL:SetMetaValue(BAG_PAGE_CUR, param1)"]
+	},
+	"SL 切换聊天频道接收状态":{
+		"prefix":"slsetmetavalue",
+		"description":"切换聊天频道接收状态",
+		"body":["SL:SetMetaValue(CHAT_CHANNEL_RECEIVIND, param1,param2)"]
+	},
+	"SL 当前聊天频道":{
+		"prefix":"slsetmetavalue",
+		"description":"当前聊天频道",
+		"body":["SL:SetMetaValue(CUR_CHAT_CHANNEL, param1)"]
+	},
+	"SL 设置的数据":{
+		"prefix":"slsetmetavalue",
+		"description":"设置的数据",
+		"body":["SL:SetMetaValue(SETTING_VALUE, param1,param2)"]
+	},
+	"SL 设置捡物品数据":{
+		"prefix":"slsetmetavalue",
+		"description":"设置捡物品数据",
+		"body":["SL:SetMetaValue(SETTING_PICK_VALUE, param1,param2)"]
+	},
+	"SL 设置捡物品组数据":{
+		"prefix":"slsetmetavalue",
+		"description":"设置捡物品组数据",
+		"body":["SL:SetMetaValue(SETTING_PICK_GROUP_VALUE, param1,param2)"]
+	},
+	"SL 设置排序相关数据":{
+		"prefix":"slsetmetavalue",
+		"description":"设置排序相关数据",
+		"body":["SL:SetMetaValue(SETTING_RANK_DATA, param1,param2)"]
+	},
+	"SL 设置boss提示类型":{
+		"prefix":"slsetmetavalue",
+		"description":"设置boss提示类型",
+		"body":["SL:SetMetaValue(SETTING_BOSS_REMIND_TYPE, param1)"]
+	},
+	"SL 设置boss提示值":{
+		"prefix":"slsetmetavalue",
+		"description":"设置boss提示值",
+		"body":["SL:SetMetaValue(SETTING_BOSS_REMIND_VALUE,param1)"]
+	},
+	"SL 角色面板时装显示开关":{
+		"prefix":"slsetmetavalue",
+		"description":"角色面板时装显示开关",
+		"body":["SL:SetMetaValue(PLAYER_SUPEREQUIP_SHOW,param1)"]
+	},
+	"SL 英雄面板时装显示开关":{
+		"prefix":"slsetmetavalue",
+		"description":"英雄面板时装显示开关",
+		"body":["SL:SetMetaValue(HERO_SUPEREQUIP_SHOW,param1)"]
+	},
+	"SL 设置技能快捷键":{
+		"prefix":"slsetmetavalue",
+		"description":"设置技能快捷键",
+		"body":["SL:SetMetaValue(SKILL_KEY,param1,param2)"]
+	},
+	"SL 英雄设置技能快捷键":{
+		"prefix":"slsetmetavalue",
+		"description":"英雄设置技能快捷键",
+		"body":["SL:SetMetaValue(H.SKILL_KEY,param1,param2)"]
+	},
+	"SL 是否点击英雄守护按钮":{
+		"prefix":"slsetmetavalue",
+		"description":"是否点击英雄守护按钮",
+		"body":["SL:SetMetaValue(HERO_GUARD_ISCLICK,param1)"]
+	},
+	"SL 英雄激活的状态列表":{
+		"prefix":"slsetmetavalue",
+		"description":"英雄激活的状态列表",
+		"body":["SL:SetMetaValue(HERO_ACTIVES_STATES,param1)"]
+	},
+	"SL 合成打开的ID":{
+		"prefix":"slsetmetavalue",
+		"description":"合成打开的ID",
+		"body":["SL:SetMetaValue(COMPOUND_OPEN_ID,param1)"]
+	},
+	"SL 选择目标ID":{
+		"prefix":"slsetmetavalue",
+		"description":"选择目标ID",
+		"body":["SL:SetMetaValue(SELECT_TARGET_ID,param1)"]
+	},
+	"SL PC锁定攻击状态":{
+		"prefix":"slsetmetavalue",
+		"description":"PC锁定攻击状态",
+		"body":["SL:SetMetaValue(ATTACK_STATE,param1)"]
+	},
+	"SL 功能菜单参数设置":{
+		"prefix":"slsetmetavalue",
+		"description":"功能菜单参数设置",
+		"body":["SL:SetMetaValue(FUNCDOCK_PARAM,param1)"]
+	},
+	"SL 设置剪贴板文本":{
+		"prefix":"slsetmetavalue",
+		"description":"设置剪贴板文本",
+		"body":["SL:SetMetaValue(CLIPBOARD_TEXT,param1)"]
+	},
+	"SL 设置 自动拾取-掉落物-飞向的世界坐标":{
+		"prefix":"slsetmetavalue",
+		"description":"设置 自动拾取-掉落物-飞向的世界坐标",
+		"body":["SL:SetMetaValue(DROPITEM_FLY_WORLD_POSITION,param1,param2)"]
+	},
+	"SL 设置快捷栏个数":{
+		"prefix":"slsetmetavalue",
+		"description":"设置快捷栏个数",
+		"body":["SL:SetMetaValue(QUICK_USE_NUM,param1)"]
+	},
+	"SL 特定状况引导事件开始通知":{
+		"prefix":"slsetmetavalue",
+		"description":"特定状况引导事件开始通知",
+		"body":["SL:SetMetaValue(GUIDE_EVENT_BEGAN,param1,param2)"]
+	},
+	"SL 特定状况引导事件结束通知":{
+		"prefix":"slsetmetavalue",
+		"description":"特定状况引导事件结束通知",
+		"body":["SL:SetMetaValue(GUIDE_EVENT_END,param1)"]
+	},
+	"SL 设置人物内功技能开关":{
+		"prefix":"slsetmetavalue",
+		"description":"设置人物内功技能开关",
+		"body":["SL:SetMetaValue(INTERNAL_SKILL_ONOFF,param1,param2,param3)"]
+	},
+	"SL 设置英雄内功技能开关":{
+		"prefix":"slsetmetavalue",
+		"description":"设置英雄内功技能开关",
+		"body":["SL:SetMetaValue(H.INTERNAL_SKILL_ONOFF,param1,param2,param3)"]
+	},
+	"SL 修改PC端屏幕分辨率":{
+		"prefix":"slsetmetavalue",
+		"description":"修改PC端屏幕分辨率",
+		"body":["SL:SetMetaValue(WIN_DEVICE_SIZE,param1,param2)"]
+	},
+	"SL 摆摊设置选中的物品唯一ID":{
+		"prefix":"slsetmetavalue",
+		"description":"摆摊设置选中的物品唯一ID",
+		"body":["SL:SetMetaValue(STALL_SELECT_ID,param1)"]
+	},
+	"SL 填充PC聊天输入框内容":{
+		"prefix":"slonluaevent",
+		"description":"填充PC聊天输入框内容",
+		"body":["SL:onLUAEvent(LUA_EVENT_PC_FILL_CHAT_INPUT,param1)"]
+	},
+	"SL 设置允许组队状态":{
+		"prefix":"slsetmetavalue",
+		"description":"设置允许组队状态",
+		"body":["SL:SetMetaValue(TEAM_STATUS_PERMIT,param1)"]
+	},
+	"SL 设置允许添加状态":{
+		"prefix":"slsetmetavalue",
+		"description":"设置允许添加状态",
+		"body":["SL:SetMetaValue(ADD_STATUS_PERMIT,param1)"]
+	},
+	"SL 设置允许交易状态":{
+		"prefix":"slsetmetavalue",
+		"description":"设置允许交易状态",
+		"body":["SL:SetMetaValue(DEAL_STATUS_PERMIT,param1)"]
+	},
+	"SL 设置允许显示状态":{
+		"prefix":"slsetmetavalue",
+		"description":"设置允许显示状态",
+		"body":["SL:SetMetaValue(SHOW_STATUS_PERMIT,param1)"]
+	},
+	"SL 设置转向方向":{
+		"prefix":"slsetmetavalue",
+		"description":"设置转向方向",
+		"body":["SL:SetMetaValue(TURN_DIR,param1)"]
+	},
+	"SL 设置PC持续攻击目标ID":{
+		"prefix":"slsetmetavalue",
+		"description":"设置PC持续攻击目标ID",
+		"body":["SL:SetMetaValue(SELECT_SHIFT_ATTACK_ID,param1)"]
+	},
+	"SL 设置是否接收该分类掉落信息":{
+		"prefix":"slsetmetavalue",
+		"description":"设置是否接收该分类掉落信息",
+		"body":["SL:SetMetaValue(CHAT_DROP_TYPE_IS_RECEIVE,param1,param2)"]
+	},
+	"SL 添加自动使用弹窗":{
+		"prefix":"slsetmetavalue",
+		"description":"添加自动使用弹窗",
+		"body":["SL:SetMetaValue(AUTOUSE_MAKEINDEX_BY_POS,param1,param2,param3)"]
+	},
+	"SL 打印所有能获取的元变量":{
+		"prefix":"slprintallmetavalue",
+		"description":"打印所有能获取的元变量",
+		"body":["SL:PrintAllMetaValue()"]
+	},
+	"SL 打印所有元变量Key":{
+		"prefix":"slprintmetakey",
+		"description":"打印所有元变量Key",
+		"body":["SL:PrintMetaKey()"]
+	},
+	"SL 屏幕宽":{
+		"prefix":"slgetmetavalue",
+		"description":"屏幕宽",
+		"body":["SL:GetMetaValue(SCREEN_WIDTH)"]
+	},
+	"SL 屏幕高":{
+		"prefix":"slgetmetavalue",
+		"description":"屏幕高",
+		"body":["SL:GetMetaValue(SCREEN_HEIGHT)"]
+	},
+	"SL 是否刘海屏":{
+		"prefix":"slgetmetavalue",
+		"description":"是否刘海屏",
+		"body":["SL:GetMetaValue(NOTCH_PHONE_INFO)"]
+	},
+	"SL 安卓平台":{
+		"prefix":"slgetmetavalue",
+		"description":"安卓平台",
+		"body":["SL:GetMetaValue(PLATFORM_ANDROID)"]
+	},
+	"SL iOS平台":{
+		"prefix":"slgetmetavalue",
+		"description":"iOS平台",
+		"body":["SL:GetMetaValue(PLATFORM_IOS)"]
+	},
+	"SL Windows平台":{
+		"prefix":"slgetmetavalue",
+		"description":"Windows平台",
+		"body":["SL:GetMetaValue(PLATFORM_WINDOWS)"]
+	},
+	"SL 手机平台(包含安卓和iOS)":{
+		"prefix":"slgetmetavalue",
+		"description":"手机平台(包含安卓和iOS)",
+		"body":["SL:GetMetaValue(PLATFORM_MOBILE)"]
+	},
+	"SL PC操作模式":{
+		"prefix":"slgetmetavalue",
+		"description":"PC操作模式",
+		"body":["SL:GetMetaValue(WINPLAYMODE)"]
+	},
+	"SL 是否PC操作模式, 等同WINPLAYMODE":{
+		"prefix":"slgetmetavalue",
+		"description":"是否PC操作模式, 等同WINPLAYMODE",
+		"body":["SL:GetMetaValue(IS_PC_PLAY_MODE)"]
+	},
+	"SL 操作模式(PC=1, 手机=2)":{
+		"prefix":"slgetmetavalue",
+		"description":"操作模式(PC=1, 手机=2)",
+		"body":["SL:GetMetaValue(CURRENT_OPERMODE)"]
+	},
+	"SL 游戏ID":{
+		"prefix":"slgetmetavalue",
+		"description":"游戏ID",
+		"body":["SL:GetMetaValue(GAME_ID)"]
+	},
+	"SL 渠道ID":{
+		"prefix":"slgetmetavalue",
+		"description":"渠道ID",
+		"body":["SL:GetMetaValue(CHANNEL_ID)"]
+	},
+	"SL APK包名":{
+		"prefix":"slgetmetavalue",
+		"description":"APK包名",
+		"body":["SL:GetMetaValue(PACKAGE_NAME)"]
+	},
+	"SL APK版本名":{
+		"prefix":"slgetmetavalue",
+		"description":"APK版本名",
+		"body":["SL:GetMetaValue(VERSION_NAME)"]
+	},
+	"SL APK版本号":{
+		"prefix":"slgetmetavalue",
+		"description":"APK版本号",
+		"body":["SL:GetMetaValue(VERSION_CODE)"]
+	},
+	"SL 原始/本地客户端版本号":{
+		"prefix":"slgetmetavalue",
+		"description":"原始/本地客户端版本号",
+		"body":["SL:GetMetaValue(LOCAL_RES_VERSION)"]
+	},
+	"SL 热更客户端版本号":{
+		"prefix":"slgetmetavalue",
+		"description":"热更客户端版本号",
+		"body":["SL:GetMetaValue(REMOTE_RES_VERSION)"]
+	},
+	"SL GM资源版本号":{
+		"prefix":"slgetmetavalue",
+		"description":"GM资源版本号",
+		"body":["SL:GetMetaValue(REMOTE_GM_RES_VERSION)"]
+	},
+	"SL PC唯一设备ID":{
+		"prefix":"slgetmetavalue",
+		"description":"PC唯一设备ID",
+		"body":["SL:GetMetaValue(DEVICE_UNIQUE_ID)"]
+	},
+	"SL 推广员ID":{
+		"prefix":"slgetmetavalue",
+		"description":"推广员ID",
+		"body":["SL:GetMetaValue(PROMOTE_ID)"]
+	},
+	"SL 游戏帧率":{
+		"prefix":"slgetmetavalue",
+		"description":"游戏帧率",
+		"body":["SL:GetMetaValue(FPS)"]
+	},
+	"SL 网络类型":{
+		"prefix":"slgetmetavalue",
+		"description":"网络类型",
+		"body":["SL:GetMetaValue(NET_TYPE)"]
+	},
+	"SL 手机电量":{
+		"prefix":"slgetmetavalue",
+		"description":"手机电量",
+		"body":["SL:GetMetaValue(BATTERY)"]
+	},
+	"SL 获取cfg_game_data配置":{
+		"prefix":"slgetmetavalue",
+		"description":"获取cfg_game_data配置",
+		"body":["SL:GetMetaValue(GAME_DATA,param)"]
+	},
+	"SL 是否是SDK登录":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是SDK登录",
+		"body":["SL:GetMetaValue(IS_SDK_LOGIN)"]
+	},
+	"SL 是否是996盒子登录":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是996盒子登录",
+		"body":["SL:GetMetaValue(BOX996_LOGIN)"]
+	},
+	"SL 是否是996云真机":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是996云真机",
+		"body":["SL:GetMetaValue(CLOUD996_DEVICE)"]
+	},
+	"SL 获取易盾的反外挂数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取易盾的反外挂数据",
+		"body":["SL:GetMetaValue(YIDUN_DATA)"]
+	},
+	"SL 服务器开关":{
+		"prefix":"slgetmetavalue",
+		"description":"服务器开关",
+		"body":["SL:GetMetaValue(SERVER_OPTION, param)"]
+	},
+	"SL 服务器ID":{
+		"prefix":"slgetmetavalue",
+		"description":"服务器ID",
+		"body":["SL:GetMetaValue(SERVER_ID)"]
+	},
+	"SL 服务器名字":{
+		"prefix":"slgetmetavalue",
+		"description":"服务器名字",
+		"body":["SL:GetMetaValue(SERVER_NAME)"]
+	},
+	"SL 主服务器ID":{
+		"prefix":"slgetmetavalue",
+		"description":"主服务器ID",
+		"body":["SL:GetMetaValue(MAIN_SERVER_ID)"]
+	},
+	"SL 资源版本":{
+		"prefix":"slgetmetavalue",
+		"description":"资源版本",
+		"body":["SL:GetMetaValue(RES_VERSION)"]
+	},
+	"SL 账号ID":{
+		"prefix":"slgetmetavalue",
+		"description":"账号ID",
+		"body":["SL:GetMetaValue(UID)"]
+	},
+	"SL 登录角色信息":{
+		"prefix":"slgetmetavalue",
+		"description":"登录角色信息",
+		"body":["SL:GetMetaValue(LOGIN_DATA)"]
+	},
+	"SL 可恢复角色信息":{
+		"prefix":"slgetmetavalue",
+		"description":"可恢复角色信息",
+		"body":["SL:GetMetaValue(RESTORE_ROLES)"]
+	},
+	"SL 服务端下发的变量值":{
+		"prefix":"slgetmetavalue",
+		"description":"服务端下发的变量值",
+		"body":["SL:GetMetaValue(SERVER_VALUE,param)"]
+	},
+	"SL 获取当前对话NPC的ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前对话NPC的ID",
+		"body":["SL:GetMetaValue(CURRENT_TALK_NPC_ID)"]
+	},
+	"SL 获取当前对话NPC的Index":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前对话NPC的Index",
+		"body":["SL:GetMetaValue(CURRENT_TALK_NPC_TYPEINDEX)"]
+	},
+	"SL 获取当前打开的NPC面板(txt面板)":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前打开的NPC面板(txt面板)",
+		"body":["SL:GetMetaValue(CURRENT_TALK_NPC_LAYER)"]
+	},
+	"SL M2是否禁止说话":{
+		"prefix":"slgetmetavalue",
+		"description":"M2是否禁止说话",
+		"body":["SL:GetMetaValue(M2_FORBID_SAY,param)"]
+	},
+	"SL 地图ID":{
+		"prefix":"slgetmetavalue",
+		"description":"地图ID",
+		"body":["SL:GetMetaValue(MAP_ID)"]
+	},
+	"SL 地图名字":{
+		"prefix":"slgetmetavalue",
+		"description":"地图名字",
+		"body":["SL:GetMetaValue(MAP_NAME)"]
+	},
+	"SL 地图数据ID":{
+		"prefix":"slgetmetavalue",
+		"description":"地图数据ID",
+		"body":["SL:GetMetaValue(MAP_DATA_ID)"]
+	},
+	"SL 小地图ID":{
+		"prefix":"slgetmetavalue",
+		"description":"小地图ID",
+		"body":["SL:GetMetaValue(MINIMAP_ID)"]
+	},
+	"SL 是否是安全区域":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是安全区域",
+		"body":["SL:GetMetaValue(IN_SAFE_AREA)"]
+	},
+	"SL 是否禁止职业和等级":{
+		"prefix":"slgetmetavalue",
+		"description":"是否禁止职业和等级",
+		"body":["SL:GetMetaValue(MAP_FORBID_LEVEL_AND_JOB)"]
+	},
+	"SL 是否禁止说话":{
+		"prefix":"slgetmetavalue",
+		"description":"是否禁止说话",
+		"body":["SL:GetMetaValue(MAP_FORBID_SAY)"]
+	},
+	"SL 是否血量显示百分比":{
+		"prefix":"slgetmetavalue",
+		"description":"是否血量显示百分比",
+		"body":["SL:GetMetaValue(MAP_SHOW_HPPER)"]
+	},
+	"SL 是否禁止查看":{
+		"prefix":"slgetmetavalue",
+		"description":"是否禁止查看",
+		"body":["SL:GetMetaValue(MAP_FORBID_LOOK)"]
+	},
+	"SL 是否禁止释放某技能":{
+		"prefix":"slgetmetavalue",
+		"description":"是否禁止释放某技能",
+		"body":["SL:GetMetaValue(MAP_FORBID_LAUNCH_SKILL)"]
+	},
+	"SL 小地图资源是否有效":{
+		"prefix":"slgetmetavalue",
+		"description":"小地图资源是否有效",
+		"body":["SL:GetMetaValue(MINIMAP_ABLE)"]
+	},
+	"SL 地图map文件是否加载(false表示正在下载中)":{
+		"prefix":"slgetmetavalue",
+		"description":"地图map文件是否加载(false表示正在下载中)",
+		"body":["SL:GetMetaValue(MAP_DATA_LOADED)"]
+	},
+	"SL 地图横向格子数":{
+		"prefix":"slgetmetavalue",
+		"description":"地图横向格子数",
+		"body":["SL:GetMetaValue(MAP_ROWS)"]
+	},
+	"SL 地图纵向格子数":{
+		"prefix":"slgetmetavalue",
+		"description":"地图纵向格子数",
+		"body":["SL:GetMetaValue(MAP_COLS)"]
+	},
+	"SL 获取小地图文件路径":{
+		"prefix":"slgetmetavalue",
+		"description":"获取小地图文件路径",
+		"body":["SL:GetMetaValue(MINIMAP_FILE)"]
+	},
+	"SL 地图获取宽度像素":{
+		"prefix":"slgetmetavalue",
+		"description":"地图获取宽度像素",
+		"body":["SL:GetMetaValue(MAP_SIZE_WIDTH_PIXEL)"]
+	},
+	"SL 地图获取高度像素":{
+		"prefix":"slgetmetavalue",
+		"description":"地图获取高度像素",
+		"body":["SL:GetMetaValue(MAP_SIZE_HEIGHT_PIXEL)"]
+	},
+	"SL 获取地图格子是否是阻挡":{
+		"prefix":"slgetmetavalue",
+		"description":"获取地图格子是否是阻挡",
+		"body":["SL:GetMetaValue(MAP_IS_OBSTACLE, mapX, mapY)"]
+	},
+	"SL 地图计算起点到终点X或者Y 变化最大的差值":{
+		"prefix":"slgetmetavalue",
+		"description":"地图计算起点到终点X或者Y 变化最大的差值",
+		"body":["SL:GetMetaValue(MAP_PATH_SIZE)"]
+	},
+	"SL 地图计算路径坐标":{
+		"prefix":"slgetmetavalue",
+		"description":"地图计算路径坐标",
+		"body":["SL:GetMetaValue(MAP_PATH_POINTS)"]
+	},
+	"SL 地图获取当前路径坐标index":{
+		"prefix":"slgetmetavalue",
+		"description":"地图获取当前路径坐标index",
+		"body":["SL:GetMetaValue(MAP_CURRENT_PATH_INDEX)"]
+	},
+	"SL 地图获取人物坐标":{
+		"prefix":"slgetmetavalue",
+		"description":"地图获取人物坐标",
+		"body":["SL:GetMetaValue(MAP_PLAYER_POS)"]
+	},
+	"SL 地图获取怪物列表位置等信息":{
+		"prefix":"slgetmetavalue",
+		"description":"地图获取怪物列表位置等信息",
+		"body":["SL:GetMetaValue(MAP_GET_MONSTERS)"]
+	},
+	"SL 地图获取传送点列表位置等信息":{
+		"prefix":"slgetmetavalue",
+		"description":"地图获取传送点列表位置等信息",
+		"body":["SL:GetMetaValue(MAP_GET_PORTALS)"]
+	},
+	"SL 获取视野内玩家列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取视野内玩家列表",
+		"body":["SL:GetMetaValue(FIND_IN_VIEW_PLAYER_LIST)"]
+	},
+	"SL 获取视野内怪物列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取视野内怪物列表",
+		"body":["SL:GetMetaValue(FIND_IN_VIEW_MONSTER_LIST,param1,param2)"]
+	},
+	"SL 获取视野内NPC列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取视野内NPC列表",
+		"body":["SL:GetMetaValue(FIND_IN_VIEW_NPC_LIST)"]
+	},
+	"SL 是否在攻城区域":{
+		"prefix":"slgetmetavalue",
+		"description":"是否在攻城区域",
+		"body":["SL:GetMetaValue(IN_SIEGE_AREA)"]
+	},
+	"SL 是否开启英雄":{
+		"prefix":"slgetmetavalue",
+		"description":"是否开启英雄",
+		"body":["SL:GetMetaValue(USEHERO)"]
+	},
+	"SL 是否召唤英雄":{
+		"prefix":"slgetmetavalue",
+		"description":"是否召唤英雄",
+		"body":["SL:GetMetaValue(HERO_IS_ALIVE)"]
+	},
+	"SL 是否激活英雄":{
+		"prefix":"slgetmetavalue",
+		"description":"是否激活英雄",
+		"body":["SL:GetMetaValue(HERO_IS_ACTIVE)"]
+	},
+	"SL 英雄ID":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄ID",
+		"body":["SL:GetMetaValue(HERO_ID)"]
+	},
+	"SL 英雄状态系统能设置的列表":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄状态系统能设置的列表",
+		"body":["SL:GetMetaValue(HERO_STATES_SYS_VALUES)"]
+	},
+	"SL 获取英雄状态":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄状态",
+		"body":["SL:GetMetaValue(HERO_STATE)"]
+	},
+	"SL 获取英雄守护状态":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄守护状态",
+		"body":["SL:GetMetaValue(HERO_GUARDSTATE)"]
+	},
+	"SL 是否点击守护按钮":{
+		"prefix":"slgetmetavalue",
+		"description":"是否点击守护按钮",
+		"body":["SL:GetMetaValue(HERO_GUARD_ISCLICK)"]
+	},
+	"SL 获取货币数量":{
+		"prefix":"slgetmetavalue",
+		"description":"获取货币数量",
+		"body":["SL:GetMetaValue(MONEY, ID)"]
+	},
+	"SL 获取货币数量(包括 等价替换道具的数量)":{
+		"prefix":"slgetmetavalue",
+		"description":"获取货币数量(包括 等价替换道具的数量)",
+		"body":["SL:GetMetaValue(MONEY_ASSOCIATED, id)"]
+	},
+	"SL 获取所有道具信息":{
+		"prefix":"slgetmetavalue",
+		"description":"获取所有道具信息",
+		"body":["SL:GetMetaValue(STD_ITEMS)"]
+	},
+	"SL 根据道具index获取道具信息":{
+		"prefix":"slgetmetavalue",
+		"description":"根据道具index获取道具信息",
+		"body":["SL:GetMetaValue(ITEM_DATA, itemIndex)"]
+	},
+	"SL 根据道具index或者名字获取道具数量":{
+		"prefix":"slgetmetavalue",
+		"description":"根据道具index或者名字获取道具数量",
+		"body":["SL:GetMetaValue(ITEM_COUNT, itemInfo)"]
+	},
+	"SL 根据道具index获取道具名字":{
+		"prefix":"slgetmetavalue",
+		"description":"根据道具index获取道具名字",
+		"body":["SL:GetMetaValue(ITEM_NAME,itemIndex)"]
+	},
+	"SL 根据道具名字获取道具index":{
+		"prefix":"slgetmetavalue",
+		"description":"根据道具名字获取道具index",
+		"body":["SL:GetMetaValue(ITEM_INDEX_BY_NAME,itemName)"]
+	},
+	"SL 获取道具名字颜色":{
+		"prefix":"slgetmetavalue",
+		"description":"获取道具名字颜色",
+		"body":["SL:GetMetaValue(ITEM_NAME_COLOR,itemIndex)"]
+	},
+	"SL 道具名字颜色,”#FFFFFF”格式":{
+		"prefix":"slgetmetavalue",
+		"description":"道具名字颜色,”#FFFFFF”格式",
+		"body":["SL:GetMetaValue(ITEM_NAME_COLOR_VALUE,itemIndex)"]
+	},
+	"SL 道具名字颜色ID, 颜色表ID":{
+		"prefix":"slgetmetavalue",
+		"description":"道具名字颜色ID, 颜色表ID",
+		"body":["SL:GetMetaValue(ITEM_NAME_COLORID,itemIndex)"]
+	},
+	"SL 道具表prompt解析后数据":{
+		"prefix":"slgetmetavalue",
+		"description":"道具表prompt解析后数据",
+		"body":["SL:GetMetaValue(ITEM_PROMPT_DATA)"]
+	},
+	"SL 获取物品自定义属性数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取物品自定义属性数据",
+		"body":["SL:GetMetaValue(ITEM_CUSTOM_ATTR,param1)"]
+	},
+	"SL 物品是否绑定":{
+		"prefix":"slgetmetavalue",
+		"description":"物品是否绑定",
+		"body":["SL:GetMetaValue(ITEM_IS_BIND,itemData)"]
+	},
+	"SL 根据MakeIndex获取装备数据":{
+		"prefix":"slgetmetavalue",
+		"description":"根据MakeIndex获取装备数据",
+		"body":["SL:GetMetaValue(EQUIP_DATA_BY_MAKEINDEX, param1, param2)"]
+	},
+	"SL 根据MakeIndex获取仓库数据":{
+		"prefix":"slgetmetavalue",
+		"description":"根据MakeIndex获取仓库数据",
+		"body":["SL:GetMetaValue(STORAGE_DATA_BY_MAKEINDEX, param1)"]
+	},
+	"SL 根据MakeIndex获取快捷栏数据":{
+		"prefix":"slgetmetavalue",
+		"description":"根据MakeIndex获取快捷栏数据",
+		"body":["SL:GetMetaValue(QUICKUSE_DATA_BY_MAKEINDEX, param1)"]
+	},
+	"SL 根据MakeIndex获取查看他人装备数据":{
+		"prefix":"slgetmetavalue",
+		"description":"根据MakeIndex获取查看他人装备数据",
+		"body":["SL:GetMetaValue(LOOKPLAYER_DATA_BY_MAKEINDEX, param1)"]
+	},
+	"SL 获取背包所有物品数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取背包所有物品数据",
+		"body":["SL:GetMetaValue(H.BAG_DATA)"]
+	},
+	"SL 获取快捷使用数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取快捷使用数据",
+		"body":["SL:GetMetaValue(QUICKUSE_DATA)"]
+	},
+	"SL 检查禁止使用物品buff":{
+		"prefix":"slgetmetavalue",
+		"description":"检查禁止使用物品buff",
+		"body":["SL:GetMetaValue(CHECK_USE_ITEM_BUFF, itemIndex)"]
+	},
+	"SL 物品能否自动使用":{
+		"prefix":"slgetmetavalue",
+		"description":"物品能否自动使用",
+		"body":["SL:GetMetaValue(ITEM_CAN_AUTOUSE, itemData)"]
+	},
+	"SL 技能书能否使用":{
+		"prefix":"slgetmetavalue",
+		"description":"技能书能否使用",
+		"body":["SL:GetMetaValue(SKILLBOOK_CAN_USE, itemName, isHero)"]
+	},
+	"SL 根据MakeIndex获取物品归属":{
+		"prefix":"slgetmetavalue",
+		"description":"根据MakeIndex获取物品归属",
+		"body":["SL:GetMetaValue(ITEM_BELONG_BY_MAKEINDEX, makeIndex)"]
+	},
+	"SL 获取背包物品唯一ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取背包物品唯一ID",
+		"body":["SL:GetMetaValue(BAG_MAKEINDEX_BY_POS, pos,isHero)"]
+	},
+	"SL 物品规则类型枚举":{
+		"prefix":"slgetmetavalue",
+		"description":"物品规则类型枚举",
+		"body":["SL:GetMetaValue(ITEM_ARTICLE_ENUM)"]
+	},
+	"SL 道具框默认缩放":{
+		"prefix":"slgetmetavalue",
+		"description":"道具框默认缩放",
+		"body":["SL:GetMetaValue(ITEM_SCALE)"]
+	},
+	"SL 是否自动挂机中":{
+		"prefix":"slgetmetavalue",
+		"description":"是否自动挂机中",
+		"body":["SL:GetMetaValue(BATTLE_IS_AFK)"]
+	},
+	"SL 开始自动挂机":{
+		"prefix":"slsetmetavalue",
+		"description":"开始自动挂机",
+		"body":["SL:SetMetaValue(BATTLE_AFK_BEGIN)"]
+	},
+	"SL 结束自动挂机":{
+		"prefix":"slsetmetavalue",
+		"description":"结束自动挂机",
+		"body":["SL:SetMetaValue(BATTLE_AFK_END)"]
+	},
+	"SL 是否自动寻路中":{
+		"prefix":"slgetmetavalue",
+		"description":"是否自动寻路中",
+		"body":["SL:GetMetaValue(BATTLE_IS_AUTO_MOVE)"]
+	},
+	"SL 开始自动寻路":{
+		"prefix":"slsetmetavalue",
+		"description":"开始自动寻路",
+		"body":["SL:SetMetaValue(BATTLE_MOVE_BEGIN, mapID, mapX, mapY, target, type)"]
+	},
+	"SL 结束自动寻路":{
+		"prefix":"slsetmetavalue",
+		"description":"结束自动寻路",
+		"body":["SL:SetMetaValue(BATTLE_MOVE_END)"]
+	},
+	"SL 是否自动捡物中":{
+		"prefix":"slgetmetavalue",
+		"description":"是否自动捡物中",
+		"body":["SL:GetMetaValue(BATTLE_IS_AUTO_PICK)"]
+	},
+	"SL 开始自动捡物":{
+		"prefix":"slsetmetavalue",
+		"description":"开始自动捡物",
+		"body":["SL:SetMetaValue(BATTLE_PICK_BEGIN)"]
+	},
+	"SL 结束自动捡物":{
+		"prefix":"slsetmetavalue",
+		"description":"结束自动捡物",
+		"body":["SL:SetMetaValue(BATTLE_PICK_END)"]
+	},
+	"SL 主玩家actorID":{
+		"prefix":"slgetmetavalue",
+		"description":"主玩家actorID",
+		"body":["SL:GetMetaValue(USER_ID)"]
+	},
+	"SL 是否是玩家":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是玩家",
+		"body":["SL:GetMetaValue(ACTOR_IS_PLAYER,actorID)"]
+	},
+	"SL 是否是网络玩家":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是网络玩家",
+		"body":["SL:GetMetaValue(ACTOR_IS_NETPLAYER, actorID)"]
+	},
+	"SL 是否是怪物":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是怪物",
+		"body":["SL:GetMetaValue(ACTOR_IS_MONSTER,actorID)"]
+	},
+	"SL 是否是NPC":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是NPC",
+		"body":["SL:GetMetaValue(ACTOR_IS_NPC, actorID)"]
+	},
+	"SL 是否是英雄":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是英雄",
+		"body":["SL:GetMetaValue(ACTOR_IS_HERO, actorID)"]
+	},
+	"SL 是否是人形怪":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是人形怪",
+		"body":["SL:GetMetaValue(ACTOR_IS_HUMAN, actorID)"]
+	},
+	"SL 获取actor 名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor 名字",
+		"body":["SL:GetMetaValue(ACTOR_NAME, actorID)"]
+	},
+	"SL 获取 actor Hp":{
+		"prefix":"slgetmetavalue",
+		"description":"获取 actor Hp",
+		"body":["SL:GetMetaValue(ACTOR_HP, actorID)"]
+	},
+	"SL 获取actor Max Hp":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor Max Hp",
+		"body":["SL:GetMetaValue(ACTOR_MAXHP, actorID)"]
+	},
+	"SL 获取actor Mp":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor Mp",
+		"body":["SL:GetMetaValue(ACTOR_MP, actorID)"]
+	},
+	"SL 获取actor Max Mp":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor Max Mp",
+		"body":["SL:GetMetaValue(ACTOR_MAXMP, actorID)"]
+	},
+	"SL 获取actor等级":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor等级",
+		"body":["SL:GetMetaValue(ACTOR_LEVEL, actorID)"]
+	},
+	"SL 获取actor职业":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor职业",
+		"body":["SL:GetMetaValue(ACTOR_JOB_ID, actorID)"]
+	},
+	"SL 获取actor性别":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor性别",
+		"body":["SL:GetMetaValue(ACTOR_SEX, actorID)"]
+	},
+	"SL actor是否死亡":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否死亡",
+		"body":["SL:GetMetaValue(ACTOR_IS_DEATH, actorID)"]
+	},
+	"SL 获取actor归属ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor归属ID",
+		"body":["SL:GetMetaValue(ACTOR_OWNER_ID, actorID)"]
+	},
+	"SL 获取actor归属名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor归属名字",
+		"body":["SL:GetMetaValue(ACTOR_OWNER_NAME, actorID)"]
+	},
+	"SL 获取怪物大图标ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取怪物大图标ID",
+		"body":["SL:GetMetaValue(ACTOR_BIGICON_ID, actorID)"]
+	},
+	"SL 选中的目标actorID或者怪物归属者":{
+		"prefix":"slgetmetavalue",
+		"description":"选中的目标actorID或者怪物归属者",
+		"body":["SL:GetMetaValue(SELECT_TARGET_ID, actorID)"]
+	},
+	"SL 检查该目标是否可以攻击":{
+		"prefix":"slgetmetavalue",
+		"description":"检查该目标是否可以攻击",
+		"body":["SL:GetMetaValue(TARGET_ATTACK_ENABLE, actorID)"]
+	},
+	"SL 获取actor组队状态":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor组队状态",
+		"body":["SL:GetMetaValue(ACTOR_TEAM_STATE, actorID)"]
+	},
+	"SL 获取actor行会ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor行会ID",
+		"body":["SL:GetMetaValue(ACTOR_GUILD_ID, actorID)"]
+	},
+	"SL 获取actor行会名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor行会名字",
+		"body":["SL:GetMetaValue(ACTOR_GUILD_NAME, actorID)"]
+	},
+	"SL 获取actor的typeIndex":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor的typeIndex",
+		"body":["SL:GetMetaValue(ACTOR_TYPE_INDEX, actorID)"]
+	},
+	"SL 获取actor方向":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor方向",
+		"body":["SL:GetMetaValue(ACTOR_DIR, actorID)"]
+	},
+	"SL 获取actor地图坐标X":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor地图坐标X",
+		"body":["SL:GetMetaValue(ACTOR_MAP_X, actorID)"]
+	},
+	"SL 获取actor地图坐标Y":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor地图坐标Y",
+		"body":["SL:GetMetaValue(ACTOR_MAP_Y, actorID)"]
+	},
+	"SL 获取actor世界坐标X":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor世界坐标X",
+		"body":["SL:GetMetaValue(ACTOR_POSITION_X, actorID)"]
+	},
+	"SL 获取actor世界坐标Y":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor世界坐标Y",
+		"body":["SL:GetMetaValue(ACTOR_POSITION_Y, actorID)"]
+	},
+	"SL 获取actor主人ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor主人ID",
+		"body":["SL:GetMetaValue(ACTOR_MASTER_ID, actorID)"]
+	},
+	"SL 获取actor是否有主人":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor是否有主人",
+		"body":["SL:GetMetaValue(ACTOR_HAVE_MASTER, actorID)"]
+	},
+	"SL 获取actor阵营ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor阵营ID",
+		"body":["SL:GetMetaValue(ACTOR_FACTION, actorID)"]
+	},
+	"SL 获取actor是否在安全区":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor是否在安全区",
+		"body":["SL:GetMetaValue(ACTOR_IN_SAFE_ZONE, actorID)"]
+	},
+	"SL 获取actor的外观ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor的外观ID",
+		"body":["SL:GetMetaValue(ACTOR_APPR_ID, actorID)"]
+	},
+	"SL 获取actor挂接点":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor挂接点",
+		"body":["SL:GetMetaValue(ACTOR_MOUNT_NODE, actorID)"]
+	},
+	"SL 检查英雄选中的目标是否能锁定":{
+		"prefix":"slgetmetavalue",
+		"description":"检查英雄选中的目标是否能锁定",
+		"body":["SL:GetMetaValue(ACTOR_CAN_LOCK_BY_HERO, actorID)"]
+	},
+	"SL 获取actor红名灰名":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor红名灰名",
+		"body":["SL:GetMetaValue(ACTOR_PKLV, actorID)"]
+	},
+	"SL 获取actor区服ID, 跨服时使用":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor区服ID, 跨服时使用",
+		"body":["SL:GetMetaValue(ACTOR_SERVER_ID, actorID)"]
+	},
+	"SL actor是否在摆摊":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否在摆摊",
+		"body":["SL:GetMetaValue(ACTOR_IS_IN_STALL, actorID)"]
+	},
+	"SL 获取actor摆摊名":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor摆摊名",
+		"body":["SL:GetMetaValue(ACTOR_STALL_NAME, actorID)"]
+	},
+	"SL 获取actor是否是离线状态玩家":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor是否是离线状态玩家",
+		"body":["SL:GetMetaValue(ACTOR_IS_OFFLINE, actorID)"]
+	},
+	"SL actor是否是神秘人":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否是神秘人",
+		"body":["SL:GetMetaValue(ACTOR_IS_MYSTERY_MAN, actorID)"]
+	},
+	"SL 获取actor是否拥有护身":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor是否拥有护身",
+		"body":["SL:GetMetaValue(ACTOR_IS_HUSHEN, actorID)"]
+	},
+	"SL actor是否是主玩家":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否是主玩家",
+		"body":["SL:GetMetaValue(ACTOR_IS_MAINPLAYER, actorID)"]
+	},
+	"SL 获取actor国家ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor国家ID",
+		"body":["SL:GetMetaValue(ACTOR_NATION_ID, actorID)"]
+	},
+	"SL 获取actor坐骑的主驾ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor坐骑的主驾ID",
+		"body":["SL:GetMetaValue(ACTOR_HORSE_MASTER_ID, actorID)"]
+	},
+	"SL 获取actor坐骑的副驾ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor坐骑的副驾ID",
+		"body":["SL:GetMetaValue(ACTOR_HORSE_COPILOT_ID, actorID)"]
+	},
+	"SL actor是否是坐骑的副驾":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否是坐骑的副驾",
+		"body":["SL:GetMetaValue(ACTOR_IS_HORSE_COPILOT, actorID)"]
+	},
+	"SL actor是否是双人坐骑":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否是双人坐骑",
+		"body":["SL:GetMetaValue(ACTOR_IS_DOUBLE_HORSE, actorID)"]
+	},
+	"SL actor是否是连体坐骑":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否是连体坐骑",
+		"body":["SL:GetMetaValue(ACTOR_IS_BODY_HORSE, actorID)"]
+	},
+	"SL 获取actor的足迹特效ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor的足迹特效ID",
+		"body":["SL:GetMetaValue(ACTOR_MOVE_EFFECT, actorID)"]
+	},
+	"SL 获取actor的夫妻ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor的夫妻ID",
+		"body":["SL:GetMetaValue(ACTOR_DEAR_ID, actorID)"]
+	},
+	"SL 获取actor的师徒ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor的师徒ID",
+		"body":["SL:GetMetaValue(ACTOR_MENTOR_ID, actorID)"]
+	},
+	"SL 获取actor是否在附近显示":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor是否在附近显示",
+		"body":["SL:GetMetaValue(ACTOR_NEAR_SHOW, actorID)"]
+	},
+	"SL 获取actor是否在移动状态":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor是否在移动状态",
+		"body":["SL:GetMetaValue(ACTOR_IS_MOVE, actorID)"]
+	},
+	"SL actor是否是骑马状态":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否是骑马状态",
+		"body":["SL:GetMetaValue(ACTOR_IS_HORSEBACK_RADING, actorID)"]
+	},
+	"SL 获取actor(怪物)是否石化状态":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor(怪物)是否石化状态",
+		"body":["SL:GetMetaValue(ACTOR_STOME_MODE, actorID)"]
+	},
+	"SL 获取actor(怪物) race server":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor(怪物) race server",
+		"body":["SL:GetMetaValue(ACTOR_RACE_SERVER, actorID)"]
+	},
+	"SL 获取actor(怪物) race img":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor(怪物) race img",
+		"body":["SL:GetMetaValue(ACTOR_RACE_IMG, actorID)"]
+	},
+	"SL 获取actor(怪物)是否不显示名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor(怪物)是否不显示名字",
+		"body":["SL:GetMetaValue(ACTOR_HIDE_NAME, actorID)"]
+	},
+	"SL 获取actor(怪物)是否不显示血条":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor(怪物)是否不显示血条",
+		"body":["SL:GetMetaValue(ACTOR_HIDE_HP_BAR, actorID)"]
+	},
+	"SL 获取actor(怪物)国家模式是否可被攻击":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor(怪物)国家模式是否可被攻击",
+		"body":["SL:GetMetaValue(ACTOR_NATION_ENEMY_PK, actorID)"]
+	},
+	"SL 获取actor的GM自定义数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor的GM自定义数据",
+		"body":["SL:GetMetaValue(ACTOR_GM_DATA, actorID)"]
+	},
+	"SL actor是否出生":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否出生",
+		"body":["SL:GetMetaValue(ACTOR_IS_BORN, actorID)"]
+	},
+	"SL actor是否钻回洞穴":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否钻回洞穴",
+		"body":["SL:GetMetaValue(ACTOR_IS_CAVE, actorID)"]
+	},
+	"SL actor身上所有buff数据":{
+		"prefix":"slgetmetavalue",
+		"description":"actor身上所有buff数据",
+		"body":["SL:GetMetaValue(ACTOR_BUFF_DATA, actorID)"]
+	},
+	"SL actor是否有某个buff":{
+		"prefix":"slgetmetavalue",
+		"description":"actor是否有某个buff",
+		"body":["SL:GetMetaValue(ACTOR_HAS_ONE_BUFF, actorID,buffID)"]
+	},
+	"SL 获取actor身上某个buff数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取actor身上某个buff数据",
+		"body":["SL:GetMetaValue(ACTOR_BUFF_DATA_BY_ID, actorID,buffID)"]
+	},
+	"SL 获取当前PK模式":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前PK模式",
+		"body":["SL:GetMetaValue(PKMODE)"]
+	},
+	"SL 该PK模式是否可以切换":{
+		"prefix":"slgetmetavalue",
+		"description":"该PK模式是否可以切换",
+		"body":["SL:GetMetaValue(PKMODE_CAN_USE, param)"]
+	},
+	"SL 获取宠物PK模式":{
+		"prefix":"slgetmetavalue",
+		"description":"获取宠物PK模式",
+		"body":["SL:GetMetaValue(PET_PKMODE)"]
+	},
+	"SL 是否有存活的宝宝":{
+		"prefix":"slgetmetavalue",
+		"description":"是否有存活的宝宝",
+		"body":["SL:GetMetaValue(PET_ALIVE)"]
+	},
+	"SL 宠物锁定的目标ID":{
+		"prefix":"slgetmetavalue",
+		"description":"宠物锁定的目标ID",
+		"body":["SL:GetMetaValue(PET_LOCK_ID)"]
+	},
+	"SL 是否处于跨服":{
+		"prefix":"slgetmetavalue",
+		"description":"是否处于跨服",
+		"body":["SL:GetMetaValue(KFSTATE)"]
+	},
+	"SL 当前服务器时间":{
+		"prefix":"slgetmetavalue",
+		"description":"当前服务器时间",
+		"body":["SL:GetMetaValue(SERVER_TIME)"]
+	},
+	"SL 人物当前坐标X":{
+		"prefix":"slgetmetavalue",
+		"description":"人物当前坐标X",
+		"body":["SL:GetMetaValue(X)"]
+	},
+	"SL 人物当前坐标Y":{
+		"prefix":"slgetmetavalue",
+		"description":"人物当前坐标Y",
+		"body":["SL:GetMetaValue(Y)"]
+	},
+	"SL 根据气泡index获取气泡数据":{
+		"prefix":"slgetmetavalue",
+		"description":"根据气泡index获取气泡数据",
+		"body":["SL:GetMetaValue(BUBBLETIPS_INFO, index)"]
+	},
+	"SL 转生属性点":{
+		"prefix":"slgetmetavalue",
+		"description":"转生属性点",
+		"body":["SL:GetMetaValue(BONUSPOINT)"]
+	},
+	"SL 是否是自动拾取状态":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是自动拾取状态",
+		"body":["SL:GetMetaValue(IS_PICK_STATE)"]
+	},
+	"SL PC端Y轴适配":{
+		"prefix":"slgetmetavalue",
+		"description":"PC端Y轴适配",
+		"body":["SL:GetMetaValue(PC_POS_Y)"]
+	},
+	"SL 获取该组界面配置信息":{
+		"prefix":"slgetmetavalue",
+		"description":"获取该组界面配置信息",
+		"body":["SL:GetMetaValue(SCREEN_WIDTH)"]
+	},
+	"SL 黑夜当前状态":{
+		"prefix":"slgetmetavalue",
+		"description":"黑夜当前状态",
+		"body":["SL:GetMetaValue(DARK_STATE)"]
+	},
+	"SL 内观头发偏移配置":{
+		"prefix":"slgetmetavalue",
+		"description":"内观头发偏移配置",
+		"body":["SL:GetMetaValue(UIMODEL_HAIR_OFFSET)"]
+	},
+	"SL 内观装备偏移配置":{
+		"prefix":"slgetmetavalue",
+		"description":"内观装备偏移配置",
+		"body":["SL:GetMetaValue(UIMODEL_EQUIP_OFFSET)"]
+	},
+	"SL 屏幕点击状态":{
+		"prefix":"slgetmetavalue",
+		"description":"屏幕点击状态",
+		"body":["SL:GetMetaValue(TOUCH_STATE)"]
+	},
+	"SL 首饰盒界面是否打开":{
+		"prefix":"slgetmetavalue",
+		"description":"首饰盒界面是否打开",
+		"body":["SL:GetMetaValue(BEST_RING_WIN_ISOPEN,param)"]
+	},
+	"SL 首饰盒开启状态":{
+		"prefix":"slgetmetavalue",
+		"description":"首饰盒开启状态",
+		"body":["SL:GetMetaValue(BEST_RING_OPENSTATE,param)"]
+	},
+	"SL 检查当前类别功能菜单的某种按钮是否显示":{
+		"prefix":"slgetmetavalue",
+		"description":"检查当前类别功能菜单的某种按钮是否显示",
+		"body":["SL:GetMetaValue(CHECK_FUNCBTN_SHOW, dockType, btnType)"]
+	},
+	"SL 鼠标移动位置":{
+		"prefix":"slgetmetavalue",
+		"description":"鼠标移动位置",
+		"body":["SL:GetMetaValue(MOUSE_MOVE_POS)"]
+	},
+	"SL 小地图界面是否打开":{
+		"prefix":"slgetmetavalue",
+		"description":"小地图界面是否打开",
+		"body":["SL:GetMetaValue(CHECK_MINIMAP_OPEN)"]
+	},
+	"SL 交易行开启状态":{
+		"prefix":"slgetmetavalue",
+		"description":"交易行开启状态",
+		"body":["SL:GetMetaValue(TRADINGBANK_OPENSTATUS)"]
+	},
+	"SL 开服时间戳":{
+		"prefix":"slgetmetavalue",
+		"description":"开服时间戳",
+		"body":["SL:GetMetaValue(OPEN_SERVER_TIME)"]
+	},
+	"SL 开服天数":{
+		"prefix":"slgetmetavalue",
+		"description":"开服天数",
+		"body":["SL:GetMetaValue(OPEN_SERVER_DAY)"]
+	},
+	"SL 合服次数":{
+		"prefix":"slgetmetavalue",
+		"description":"合服次数",
+		"body":["SL:GetMetaValue(MERGE_SERVER_COUNT)"]
+	},
+	"SL 合服时间戳":{
+		"prefix":"slgetmetavalue",
+		"description":"合服时间戳",
+		"body":["SL:GetMetaValue(MERGE_SERVER_TIME)"]
+	},
+	"SL 合服天数":{
+		"prefix":"slgetmetavalue",
+		"description":"合服天数",
+		"body":["SL:GetMetaValue(MERGE_SERVER_DAY)"]
+	},
+	"SL 获取buffID的配置表数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取buffID的配置表数据",
+		"body":["SL:GetMetaValue(BUFF_CONFIG, buffID)"]
+	},
+	"SL 允许在附近显示状态":{
+		"prefix":"slgetmetavalue",
+		"description":"允许在附近显示状态",
+		"body":["SL:GetMetaValue(SHOW_STATUS_PERMIT)"]
+	},
+	"SL 获取目标地图坐标到初始地图坐标的方向":{
+		"prefix":"slgetmetavalue",
+		"description":"获取目标地图坐标到初始地图坐标的方向",
+		"body":["SL:GetMetaValue(TARGET_MAPPOS_DIR, srcPos, destPos)"]
+	},
+	"SL 检测红点表对应id是否满足条件":{
+		"prefix":"slgetmetavalue",
+		"description":"检测红点表对应id是否满足条件",
+		"body":["SL:GetMetaValue(CHECK_REDPOINT_ID, id)"]
+	},
+	"SL PC端 CTRL键是否按下":{
+		"prefix":"slgetmetavalue",
+		"description":"PC端 CTRL键是否按下",
+		"body":["SL:GetMetaValue(CTRL_PRESSED)"]
+	},
+	"SL PC端 是否开启NP反外挂":{
+		"prefix":"slgetmetavalue",
+		"description":"PC端 是否开启NP反外挂",
+		"body":["SL:GetMetaValue(PC_NP_STATUS)"]
+	},
+	"SL 获取PC持续攻击目标":{
+		"prefix":"slgetmetavalue",
+		"description":"获取PC持续攻击目标",
+		"body":["SL:GetMetaValue(SELECT_SHIFT_ATTACK_ID)"]
+	},
+	"SL 掉落物是否可拾取":{
+		"prefix":"slgetmetavalue",
+		"description":"掉落物是否可拾取",
+		"body":["SL:GetMetaValue(IS_PICKABLE_DROPITEM, actorID, mainPlayerID)"]
+	},
+	"SL 获取已添加的自动使用弹窗物品唯一ID":{
+		"prefix":"slgetmetavalue",
+		"description":"获取已添加的自动使用弹窗物品唯一ID",
+		"body":["SL:GetMetaValue(AUTOUSE_MAKEINDEX_BY_POS, playerType, equipPos)"]
+	},
+	"SL 是否在引导中":{
+		"prefix":"slgetmetavalue",
+		"description":"是否在引导中",
+		"body":["SL:GetMetaValue(CHECK_IN_GUIDE)"]
+	},
+	"SL PC 按坐标选中actor":{
+		"prefix":"slgetmetavalue",
+		"description":"PC 按坐标选中actor",
+		"body":["SL:GetMetaValue(PICK_ACTORID_BY_POS, posx,posy)"]
+	},
+	"SL 获取聊天表情包":{
+		"prefix":"slgetmetavalue",
+		"description":"获取聊天表情包",
+		"body":["SL:GetMetaValue(CHAT_EMOJI)"]
+	},
+	"SL 获取聊天输入历史记录缓存":{
+		"prefix":"slgetmetavalue",
+		"description":"获取聊天输入历史记录缓存",
+		"body":["SL:GetMetaValue(CHAT_INPUT_CACHE)"]
+	},
+	"SL 获取聊天显示的道具":{
+		"prefix":"slgetmetavalue",
+		"description":"获取聊天显示的道具",
+		"body":["SL:GetMetaValue(CHAT_SHOW_ITEMS)"]
+	},
+	"SL 当前频道是否接受聊天信息":{
+		"prefix":"slgetmetavalue",
+		"description":"当前频道是否接受聊天信息",
+		"body":["SL:GetMetaValue(CHAT_CHANNEL_IS_RECEIVE)"]
+	},
+	"SL 是否接收该分类掉落信息":{
+		"prefix":"slgetmetavalue",
+		"description":"是否接收该分类掉落信息",
+		"body":["SL:GetMetaValue(CHAT_DROP_TYPE_IS_RECEIVE,param)"]
+	},
+	"SL 聊天 Tips使用的字体路径":{
+		"prefix":"slgetmetavalue",
+		"description":"聊天 Tips使用的字体路径",
+		"body":["SL:GetMetaValue(CHATANDTIPS_USE_FONT)"]
+	},
+	"SL 获取当前聊天频道":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前聊天频道",
+		"body":["SL:GetMetaValue(CHAT_CUR_CHAT_CHANNEL)"]
+	},
+	"SL 获取聊天目标":{
+		"prefix":"slgetmetavalue",
+		"description":"获取聊天目标",
+		"body":["SL:GetMetaValue(CHAT_TARGETS)"]
+	},
+	"SL 获取当前聊天CD时间":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前聊天CD时间",
+		"body":["SL:GetMetaValue(CHAT_CUR_CD_TIME)"]
+	},
+	"SL 是否关闭假掉落":{
+		"prefix":"slgetmetavalue",
+		"description":"是否关闭假掉落",
+		"body":["SL:GetMetaValue(CHAT_IS_CLOSE_FAKE_DROP)"]
+	},
+	"SL 附近队伍列表":{
+		"prefix":"slgetmetavalue",
+		"description":"附近队伍列表",
+		"body":["SL:GetMetaValue(TEAM_NEAR)"]
+	},
+	"SL 队伍成员列表":{
+		"prefix":"slgetmetavalue",
+		"description":"队伍成员列表",
+		"body":["SL:GetMetaValue(TEAM_MEMBER_LIST)"]
+	},
+	"SL 当前队伍人数":{
+		"prefix":"slgetmetavalue",
+		"description":"当前队伍人数",
+		"body":["SL:GetMetaValue(TEAM_MEMBER_COUNT)"]
+	},
+	"SL 队伍最大人数":{
+		"prefix":"slgetmetavalue",
+		"description":"队伍最大人数",
+		"body":["SL:GetMetaValue(TEAM_MEMBER_MAX_COUNT)"]
+	},
+	"SL 是否是队伍成员":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是队伍成员",
+		"body":["SL:GetMetaValue(TEAM_IS_MEMBER)"]
+	},
+	"SL 允许组队状态":{
+		"prefix":"slgetmetavalue",
+		"description":"允许组队状态",
+		"body":["SL:GetMetaValue(TEAM_STATUS_PERMIT)"]
+	},
+	"SL 入队申请列表":{
+		"prefix":"slgetmetavalue",
+		"description":"入队申请列表",
+		"body":["SL:GetMetaValue(TEAM_APPLY)"]
+	},
+	"SL func dock enum":{
+		"prefix":"slgetmetavalue",
+		"description":"func dock enum",
+		"body":["SL:GetMetaValue(DOCKTYPE_NENUM)"]
+	},
+	"SL 邮件列表":{
+		"prefix":"slgetmetavalue",
+		"description":"邮件列表",
+		"body":["SL:GetMetaValue(MAIL_LIST)"]
+	},
+	"SL 根据邮件ID获取邮件":{
+		"prefix":"slgetmetavalue",
+		"description":"根据邮件ID获取邮件",
+		"body":["SL:GetMetaValue(MAIL_BY_ID, mailID)"]
+	},
+	"SL 当前邮件ID":{
+		"prefix":"slgetmetavalue",
+		"description":"当前邮件ID",
+		"body":["SL:GetMetaValue(MAIL_BY_ID)"]
+	},
+	"SL 默认最低竞拍价":{
+		"prefix":"slgetmetavalue",
+		"description":"默认最低竞拍价",
+		"body":["SL:GetMetaValue(AUCTION_BIDPRICE_MIN)"]
+	},
+	"SL 默认最高竞拍价":{
+		"prefix":"slgetmetavalue",
+		"description":"默认最高竞拍价",
+		"body":["SL:GetMetaValue(AUCTION_BIDPRICE_MAX)"]
+	},
+	"SL 默认最低一口价":{
+		"prefix":"slgetmetavalue",
+		"description":"默认最低一口价",
+		"body":["SL:GetMetaValue(AUCTION_BUYPRICE_MIN)"]
+	},
+	"SL 默认最高一口价":{
+		"prefix":"slgetmetavalue",
+		"description":"默认最高一口价",
+		"body":["SL:GetMetaValue(AUCTION_BUYPRICE_MAX)"]
+	},
+	"SL 默认货架数量":{
+		"prefix":"slgetmetavalue",
+		"description":"默认货架数量",
+		"body":["SL:GetMetaValue(AUCTION_DEFAULT_SHELF)"]
+	},
+	"SL 上架列表数量":{
+		"prefix":"slgetmetavalue",
+		"description":"上架列表数量",
+		"body":["SL:GetMetaValue(AUCTION_PUT_LIST_CNT)"]
+	},
+	"SL 拍卖行货币":{
+		"prefix":"slgetmetavalue",
+		"description":"拍卖行货币",
+		"body":["SL:GetMetaValue(AUCTION_MONEY)"]
+	},
+	"SL 是否可竞价":{
+		"prefix":"slgetmetavalue",
+		"description":"是否可竞价",
+		"body":["SL:GetMetaValue(AUCTION_CAN_BID, item)"]
+	},
+	"SL 是否可一口价":{
+		"prefix":"slgetmetavalue",
+		"description":"是否可一口价",
+		"body":["SL:GetMetaValue(AUCTION_CAN_BUY,item)"]
+	},
+	"SL 是否有我的竞拍物品":{
+		"prefix":"slgetmetavalue",
+		"description":"是否有我的竞拍物品",
+		"body":["SL:GetMetaValue(AUCTION_HAVE_MY_BIDDING)"]
+	},
+	"SL 拍卖行物品状态":{
+		"prefix":"slgetmetavalue",
+		"description":"拍卖行物品状态",
+		"body":["SL:GetMetaValue(AUCTION_ITEM_STATE,itemData)"]
+	},
+	"SL 获取拍卖行我的展示可寄售道具":{
+		"prefix":"slgetmetavalue",
+		"description":"获取拍卖行我的展示可寄售道具",
+		"body":["SL:GetMetaValue(AUCTION_MY_SHOW_LIST)"]
+	},
+	"SL 最大好友人数":{
+		"prefix":"slgetmetavalue",
+		"description":"最大好友人数",
+		"body":["SL:GetMetaValue(FRIEND_MAX_COUNT)"]
+	},
+	"SL 根据userID获取好友信息":{
+		"prefix":"slgetmetavalue",
+		"description":"根据userID获取好友信息",
+		"body":["SL:GetMetaValue(FRIEND_INFO_BY_UID,userID)"]
+	},
+	"SL 根据userName获取好友信息":{
+		"prefix":"slgetmetavalue",
+		"description":"根据userName获取好友信息",
+		"body":["SL:GetMetaValue(FRIEND_INFO_BY_NAME,userName)"]
+	},
+	"SL 是否是好友":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是好友",
+		"body":["SL:GetMetaValue(SOCIAL_IS_FRIEND)"]
+	},
+	"SL 是否在黑名单":{
+		"prefix":"slgetmetavalue",
+		"description":"是否在黑名单",
+		"body":["SL:GetMetaValue(SOCIAL_IS_BLICKLIST)"]
+	},
+	"SL 获取好友列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取好友列表",
+		"body":["SL:GetMetaValue(FRIEND_LIST)"]
+	},
+	"SL 获取黑名单数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取黑名单数据",
+		"body":["SL:GetMetaValue(FRIEND_BLACKLIST)"]
+	},
+	"SL 好友申请列表":{
+		"prefix":"slgetmetavalue",
+		"description":"好友申请列表",
+		"body":["SL:GetMetaValue(FRIEND_APPLYLIST)"]
+	},
+	"SL 允许添加状态":{
+		"prefix":"slgetmetavalue",
+		"description":"允许添加状态",
+		"body":["SL:GetMetaValue(ADD_STATUS_PERMIT)"]
+	},
+	"SL 行会成员列表":{
+		"prefix":"slgetmetavalue",
+		"description":"行会成员列表",
+		"body":["SL:GetMetaValue(GUILD_MEMBER_LIST)"]
+	},
+	"SL 行会申请列表":{
+		"prefix":"slgetmetavalue",
+		"description":"行会申请列表",
+		"body":["SL:GetMetaValue(GUILD_APPLY_LIST)"]
+	},
+	"SL 行会结盟申请列表":{
+		"prefix":"slgetmetavalue",
+		"description":"行会结盟申请列表",
+		"body":["SL:GetMetaValue(GUILD_ALLY_APPLY_LIST)"]
+	},
+	"SL 获取世界行会列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取世界行会列表",
+		"body":["SL:GetMetaValue(GUILD_WORLD_LIST,page)"]
+	},
+	"SL 获取创建公会消耗信息":{
+		"prefix":"slgetmetavalue",
+		"description":"获取创建公会消耗信息",
+		"body":["SL:GetMetaValue(GUILD_CREATE)"]
+	},
+	"SL 我的行会信息":{
+		"prefix":"slgetmetavalue",
+		"description":"我的行会信息",
+		"body":["SL:GetMetaValue(GUILD_INFO)"]
+	},
+	"SL 获取行会职位名称":{
+		"prefix":"slgetmetavalue",
+		"description":"获取行会职位名称",
+		"body":["SL:GetMetaValue(GUILD_OFFICIAL_NAME_BY_RANK,param)"]
+	},
+	"SL 通过uid获取行会成员信息":{
+		"prefix":"slgetmetavalue",
+		"description":"通过uid获取行会成员信息",
+		"body":["SL:GetMetaValue(GUILD_MEMBER_INFO,targetID)"]
+	},
+	"SL 交易的目标ID":{
+		"prefix":"slgetmetavalue",
+		"description":"交易的目标ID",
+		"body":["SL:GetMetaValue(TRADE_TARGET_ID)"]
+	},
+	"SL 交易的目标名字":{
+		"prefix":"slgetmetavalue",
+		"description":"交易的目标名字",
+		"body":["SL:GetMetaValue(TRADE_TARGET_NAME)"]
+	},
+	"SL 要交易的玩家信息":{
+		"prefix":"slgetmetavalue",
+		"description":"要交易的玩家信息",
+		"body":["SL:GetMetaValue(TRADE_TARGET_DATA)"]
+	},
+	"SL 交易自己锁定状态":{
+		"prefix":"slgetmetavalue",
+		"description":"交易自己锁定状态",
+		"body":["SL:GetMetaValue(TRADE_MY_LOCK_STATUS)"]
+	},
+	"SL 交易对方锁定状态":{
+		"prefix":"slgetmetavalue",
+		"description":"交易对方锁定状态",
+		"body":["SL:GetMetaValue(TRADE_TARGET_LOCK_STATUS)"]
+	},
+	"SL 根据页签index获取排行榜数据":{
+		"prefix":"slgetmetavalue",
+		"description":"根据页签index获取排行榜数据",
+		"body":["SL:GetMetaValue(RANK_DATA_BY_TYPE,index)"]
+	},
+	"SL 根据任务类型/ID获取任务排序值":{
+		"prefix":"slgetmetavalue",
+		"description":"根据任务类型/ID获取任务排序值",
+		"body":["SL:GetMetaValue(MISSION_ITEM_ORDER,type)"]
+	},
+	"SL 筛选技能数据":{
+		"prefix":"slgetmetavalue",
+		"description":"筛选技能数据",
+		"body":["SL:GetMetaValue(SKILL_INFO_FILTER, param1, param2, param3, param4)"]
+	},
+	"SL 获取技能名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取技能名字",
+		"body":["SL:GetMetaValue(SKILL_NAME,skillID)"]
+	},
+	"SL 获取技能图标":{
+		"prefix":"slgetmetavalue",
+		"description":"获取技能图标",
+		"body":["SL:GetMetaValue(SKILL_ICON_PATH,skillID)"]
+	},
+	"SL 获取矩形技能图标":{
+		"prefix":"slgetmetavalue",
+		"description":"获取矩形技能图标",
+		"body":["SL:GetMetaValue(SKILL_RECT_ICON_PATH, skillID)"]
+	},
+	"SL 是否是开关型技能":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是开关型技能",
+		"body":["SL:GetMetaValue(SKILL_IS_ONOFF_SKILL, skillID)"]
+	},
+	"SL 技能是否开启":{
+		"prefix":"slgetmetavalue",
+		"description":"技能是否开启",
+		"body":["SL:GetMetaValue(SKILL_IS_ON_SKILL, skillID)"]
+	},
+	"SL 获取已学技能":{
+		"prefix":"slgetmetavalue",
+		"description":"获取已学技能",
+		"body":["SL:GetMetaValue(LEARNED_SKILLS, param1,param2)"]
+	},
+	"SL 是否是主动技能":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是主动技能",
+		"body":["SL:GetMetaValue(SKILL_IS_ACTIVE, skillID)"]
+	},
+	"SL 获取技能配置":{
+		"prefix":"slgetmetavalue",
+		"description":"获取技能配置",
+		"body":["SL:GetMetaValue(SKILL_CONFIG, skillID)"]
+	},
+	"SL 获取技能等级":{
+		"prefix":"slgetmetavalue",
+		"description":"获取技能等级",
+		"body":["SL:GetMetaValue(SKILL_LEVEL, skillID)"]
+	},
+	"SL 背包最大格子数量":{
+		"prefix":"slgetmetavalue",
+		"description":"背包最大格子数量",
+		"body":["SL:GetMetaValue(MAX_BAG)"]
+	},
+	"SL 英雄背包最大格子数量":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄背包最大格子数量",
+		"body":["SL:GetMetaValue(HERO_MAX_BAG)"]
+	},
+	"SL 仓库最大格子数量":{
+		"prefix":"slgetmetavalue",
+		"description":"仓库最大格子数量",
+		"body":["SL:GetMetaValue(N_MAX_BAG)"]
+	},
+	"SL 当前选中的背包页签":{
+		"prefix":"slgetmetavalue",
+		"description":"当前选中的背包页签",
+		"body":["SL:GetMetaValue(BAG_CUR_PAGE)"]
+	},
+	"SL 背包是否满":{
+		"prefix":"slgetmetavalue",
+		"description":"背包是否满",
+		"body":["SL:GetMetaValue(BAG_IS_FULL,isPrompt)"]
+	},
+	"SL 背包剩余格子数":{
+		"prefix":"slgetmetavalue",
+		"description":"背包剩余格子数",
+		"body":["SL:GetMetaValue(BAG_REMAIN_COUNT)"]
+	},
+	"SL 背包已使用格子数":{
+		"prefix":"slgetmetavalue",
+		"description":"背包已使用格子数",
+		"body":["SL:GetMetaValue(BAG_USED_COUNT)"]
+	},
+	"SL 检测物品背包是否有富余格子数存放":{
+		"prefix":"slgetmetavalue",
+		"description":"检测物品背包是否有富余格子数存放",
+		"body":["SL:GetMetaValue(BAG_CHECK_NEED_SPACE,param1,param2,param3)"]
+	},
+	"SL 设置是否生效":{
+		"prefix":"slgetmetavalue",
+		"description":"设置是否生效",
+		"body":["SL:GetMetaValue(SETTING_ENABLED,param1)"]
+	},
+	"SL 获取设置的数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取设置的数据",
+		"body":["SL:GetMetaValue(SETTING_VALUE,param1)"]
+	},
+	"SL 获取设置的配置":{
+		"prefix":"slgetmetavalue",
+		"description":"获取设置的配置",
+		"body":["SL:GetMetaValue(SETTING_CONFIG,param1)"]
+	},
+	"SL 获取物品拾取设置":{
+		"prefix":"slgetmetavalue",
+		"description":"获取物品拾取设置",
+		"body":["SL:GetMetaValue(SETTING_PICK_VALUE,param1)"]
+	},
+	"SL 可以拣的物品配置":{
+		"prefix":"slgetmetavalue",
+		"description":"可以拣的物品配置",
+		"body":["SL:GetMetaValue(SETTING_PICK_CONFIG,param1)"]
+	},
+	"SL 物品是否可以设置":{
+		"prefix":"slgetmetavalue",
+		"description":"物品是否可以设置",
+		"body":["SL:GetMetaValue(SETTING_IS_ITEM_PICK_CAN_SET)"]
+	},
+	"SL 拾取组的数据":{
+		"prefix":"slgetmetavalue",
+		"description":"拾取组的数据",
+		"body":["SL:GetMetaValue(SETTING_PICK_GROUP_VALUE,param1)"]
+	},
+	"SL 通过值获取地图缩放对应百分比":{
+		"prefix":"slgetmetavalue",
+		"description":"通过值获取地图缩放对应百分比",
+		"body":["SL:GetMetaValue(SETTING_MAPSCALE_PER,param1)"]
+	},
+	"SL 通过百分比获取地图缩放值":{
+		"prefix":"slgetmetavalue",
+		"description":"通过百分比获取地图缩放值",
+		"body":["SL:GetMetaValue(SETTING_MAPSCALE_VALUE,param1)"]
+	},
+	"SL 装备Map":{
+		"prefix":"slgetmetavalue",
+		"description":"装备Map",
+		"body":["SL:GetMetaValue(EQUIPMAP_BY_STDMODE)"]
+	},
+	"SL 除装备Map 显示持久的stdmode":{
+		"prefix":"slgetmetavalue",
+		"description":"除装备Map 显示持久的stdmode",
+		"body":["SL:GetMetaValue(EX_SHOWLAST_MAP)"]
+	},
+	"SL 通过stdmode获取TIPS装备位列表":{
+		"prefix":"slgetmetavalue",
+		"description":"通过stdmode获取TIPS装备位列表",
+		"body":["SL:GetMetaValue(TIP_POSLIST_BY_STDMODE,param1,param2)"]
+	},
+	"SL 是否是该玩家性别装备":{
+		"prefix":"slgetmetavalue",
+		"description":"是否是该玩家性别装备",
+		"body":["SL:GetMetaValue(IS_SAMESEX_EQUIP, param1,param2)"]
+	},
+	"SL 对cfg_custpro_caption操作 根据key获取描述":{
+		"prefix":"slgetmetavalue",
+		"description":"对cfg_custpro_caption操作 根据key获取描述",
+		"body":["SL:GetMetaValue(CUSTOM_DESC,param1)"]
+	},
+	"SL 对cfg_custpro_caption操作 根据key获取图片id":{
+		"prefix":"slgetmetavalue",
+		"description":"对cfg_custpro_caption操作 根据key获取图片id",
+		"body":["SL:GetMetaValue(CUSTOM_ICON,param1)"]
+	},
+	"SL 对cfg_att_score表操作 获取属性配置":{
+		"prefix":"slgetmetavalue",
+		"description":"对cfg_att_score表操作 获取属性配置",
+		"body":["SL:GetMetaValue(ATTR_CONFIG,param1)"]
+	},
+	"SL 对cfg_suit表操作 获取对应套装id配置":{
+		"prefix":"slgetmetavalue",
+		"description":"对cfg_suit表操作 获取对应套装id配置",
+		"body":["SL:GetMetaValue(SUIT_CONFIG,param1)"]
+	},
+	"SL 对cfg_suitex表操作 获取对应套装id配置":{
+		"prefix":"slgetmetavalue",
+		"description":"对cfg_suitex表操作 获取对应套装id配置",
+		"body":["SL:GetMetaValue(SUITEX_CONFIG,param1)"]
+	},
+	"SL 物品类型":{
+		"prefix":"slgetmetavalue",
+		"description":"物品类型",
+		"body":["SL:GetMetaValue(ITEMTYPE_ENUM)"]
+	},
+	"SL 根据道具数据获取物品类型":{
+		"prefix":"slgetmetavalue",
+		"description":"根据道具数据获取物品类型",
+		"body":["SL:GetMetaValue(ITEMTYPE, itemData)"]
+	},
+	"SL 自定义属性ID映射Map":{
+		"prefix":"slgetmetavalue",
+		"description":"自定义属性ID映射Map",
+		"body":["SL:GetMetaValue(CUST_ABIL_MAP)"]
+	},
+	"SL 充值商品信息列表":{
+		"prefix":"slgetmetavalue",
+		"description":"充值商品信息列表",
+		"body":["SL:GetMetaValue(RECHARGE_PRODUCTS)"]
+	},
+	"SL 通过商品Id获取商品信息":{
+		"prefix":"slgetmetavalue",
+		"description":"通过商品Id获取商品信息",
+		"body":["SL:GetMetaValue(RECHARGE_PRODUCT_BY_ID,id)"]
+	},
+	"SL 是否接入第三方SDK":{
+		"prefix":"slgetmetavalue",
+		"description":"是否接入第三方SDK",
+		"body":["SL:GetMetaValue(IS_SDK_PAY)"]
+	},
+	"SL 获取购买摊位名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取购买摊位名字",
+		"body":["SL:GetMetaValue(STALL_SELL_SHOW_NAME)"]
+	},
+	"SL 获取购买摊位物品信息":{
+		"prefix":"slgetmetavalue",
+		"description":"获取购买摊位物品信息",
+		"body":["SL:GetMetaValue(STALL_ONSELL_DATA)"]
+	},
+	"SL 获取我的摊位物品信息":{
+		"prefix":"slgetmetavalue",
+		"description":"获取我的摊位物品信息",
+		"body":["SL:GetMetaValue(STALL_MYSELL_DATA)"]
+	},
+	"SL 是否还有重摇/开启次数":{
+		"prefix":"slgetmetavalue",
+		"description":"是否还有重摇/开启次数",
+		"body":["SL:GetMetaValue(HAVE_GOLDBOX_OPENTIME)"]
+	},
+	"SL 是否启用新版属性加点":{
+		"prefix":"slgetmetavalue",
+		"description":"是否启用新版属性加点",
+		"body":["SL:GetMetaValue(IS_NEW_BOUNS)"]
+	},
+	"SL 获取新版属性加点配置数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取新版属性加点配置数据",
+		"body":["SL:GetMetaValue(NEW_BOUNS_CONFIG)"]
+	},
+	"SL 获取新版属性已加点数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取新版属性已加点数据",
+		"body":["SL:GetMetaValue(NEW_BOUNS_ADD_DATA)"]
+	},
+	"SL 世界求购菜单列表":{
+		"prefix":"slgetmetavalue",
+		"description":"世界求购菜单列表",
+		"body":["SL:GetMetaValue(PURCHASE_FILTER_LIST)"]
+	},
+	"SL 求购货币列表":{
+		"prefix":"slgetmetavalue",
+		"description":"求购货币列表",
+		"body":["SL:GetMetaValue(PURCHASE_CURRENCIES)"]
+	},
+	"SL 对应ID 菜单栏配置":{
+		"prefix":"slgetmetavalue",
+		"description":"对应ID 菜单栏配置",
+		"body":["SL:GetMetaValue(PURCHASE_MENU_CONFIG_BY_ID,param)"]
+	},
+	"SL 分类物品列表":{
+		"prefix":"slgetmetavalue",
+		"description":"分类物品列表",
+		"body":["SL:GetMetaValue(PURCHASE_ITEM_LIST_BY_TYPE,param1,param2)"]
+	},
+	"SL 玩家ID":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家ID",
+		"body":["SL:GetMetaValue(USER_ID)"]
+	},
+	"SL 玩家名字":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家名字",
+		"body":["SL:GetMetaValue(USER_NAME)"]
+	},
+	"SL 玩家职业":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家职业",
+		"body":["SL:GetMetaValue(JOB)"]
+	},
+	"SL 玩家等级":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家等级",
+		"body":["SL:GetMetaValue(LEVEL)"]
+	},
+	"SL 玩家转生等级":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家转生等级",
+		"body":["SL:GetMetaValue(RELEVEL)"]
+	},
+	"SL 职业名字":{
+		"prefix":"slgetmetavalue",
+		"description":"职业名字",
+		"body":["SL:GetMetaValue(JOB_NAME)"]
+	},
+	"SL 玩家性别":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家性别",
+		"body":["SL:GetMetaValue(SEX)"]
+	},
+	"SL 玩家真实姓名":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家真实姓名",
+		"body":["SL:GetMetaValue(REAL_USER_NAME)"]
+	},
+	"SL 玩家名字颜色值":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家名字颜色值",
+		"body":["SL:GetMetaValue(USER_NAME_COLOR)"]
+	},
+	"SL 人物方向":{
+		"prefix":"slgetmetavalue",
+		"description":"人物方向",
+		"body":["SL:GetMetaValue(DIR)"]
+	},
+	"SL 角色是否死亡":{
+		"prefix":"slgetmetavalue",
+		"description":"角色是否死亡",
+		"body":["SL:GetMetaValue(USER_IS_DIE)"]
+	},
+	"SL 角色是否能复活":{
+		"prefix":"slgetmetavalue",
+		"description":"角色是否能复活",
+		"body":["SL:GetMetaValue(USER_IS_CANREVIVE)"]
+	},
+	"SL 当前血量":{
+		"prefix":"slgetmetavalue",
+		"description":"当前血量",
+		"body":["SL:GetMetaValue(HP)"]
+	},
+	"SL 最大血量":{
+		"prefix":"slgetmetavalue",
+		"description":"最大血量",
+		"body":["SL:GetMetaValue(MAXHP)"]
+	},
+	"SL 当前蓝量":{
+		"prefix":"slgetmetavalue",
+		"description":"当前蓝量",
+		"body":["SL:GetMetaValue(MP)"]
+	},
+	"SL 最大蓝量":{
+		"prefix":"slgetmetavalue",
+		"description":"最大蓝量",
+		"body":["SL:GetMetaValue(MAXMP)"]
+	},
+	"SL 最小物防":{
+		"prefix":"slgetmetavalue",
+		"description":"最小物防",
+		"body":["SL:GetMetaValue(AC)"]
+	},
+	"SL 最大物防":{
+		"prefix":"slgetmetavalue",
+		"description":"最大物防",
+		"body":["SL:GetMetaValue(MAXAC)"]
+	},
+	"SL 最小魔防":{
+		"prefix":"slgetmetavalue",
+		"description":"最小魔防",
+		"body":["SL:GetMetaValue(MAC)"]
+	},
+	"SL 最大魔防":{
+		"prefix":"slgetmetavalue",
+		"description":"最大魔防",
+		"body":["SL:GetMetaValue(MAXMAC)"]
+	},
+	"SL 最小物理":{
+		"prefix":"slgetmetavalue",
+		"description":"最小物理",
+		"body":["SL:GetMetaValue(DC)"]
+	},
+	"SL 最大物理":{
+		"prefix":"slgetmetavalue",
+		"description":"最大物理",
+		"body":["SL:GetMetaValue(MAXDC)"]
+	},
+	"SL 最小魔法":{
+		"prefix":"slgetmetavalue",
+		"description":"最小魔法",
+		"body":["SL:GetMetaValue(MC)"]
+	},
+	"SL 最大魔法":{
+		"prefix":"slgetmetavalue",
+		"description":"最大魔法",
+		"body":["SL:GetMetaValue(MAXMC)"]
+	},
+	"SL 最小道术":{
+		"prefix":"slgetmetavalue",
+		"description":"最小道术",
+		"body":["SL:GetMetaValue(SC)"]
+	},
+	"SL 最大道术":{
+		"prefix":"slgetmetavalue",
+		"description":"最大道术",
+		"body":["SL:GetMetaValue(MAXSC)"]
+	},
+	"SL 准确":{
+		"prefix":"slgetmetavalue",
+		"description":"准确",
+		"body":["SL:GetMetaValue(HIT)"]
+	},
+	"SL 敏捷":{
+		"prefix":"slgetmetavalue",
+		"description":"敏捷",
+		"body":["SL:GetMetaValue(SPD)"]
+	},
+	"SL 攻速":{
+		"prefix":"slgetmetavalue",
+		"description":"攻速",
+		"body":["SL:GetMetaValue(HITSPD)"]
+	},
+	"SL 最大可穿戴腕力":{
+		"prefix":"slgetmetavalue",
+		"description":"最大可穿戴腕力",
+		"body":["SL:GetMetaValue(MAXHW)"]
+	},
+	"SL 重量":{
+		"prefix":"slgetmetavalue",
+		"description":"重量",
+		"body":["SL:GetMetaValue(BW)"]
+	},
+	"SL 玩家最大负重":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家最大负重",
+		"body":["SL:GetMetaValue(MAXBW)"]
+	},
+	"SL 体力恢复":{
+		"prefix":"slgetmetavalue",
+		"description":"体力恢复",
+		"body":["SL:GetMetaValue(HUNGER)"]
+	},
+	"SL 获取玩家身上衣服的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上衣服的名字",
+		"body":["SL:GetMetaValue(DRESS)"]
+	},
+	"SL 获取玩家身上武器的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上武器的名字",
+		"body":["SL:GetMetaValue(WEAPON)"]
+	},
+	"SL 获取玩家身上勋章的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上勋章的名字",
+		"body":["SL:GetMetaValue(RIGHTHAND)"]
+	},
+	"SL 获取玩家身上头盔的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上头盔的名字",
+		"body":["SL:GetMetaValue(HELMET)"]
+	},
+	"SL 获取玩家身上项链的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上项链的名字",
+		"body":["SL:GetMetaValue(NECKLACE)"]
+	},
+	"SL 获取玩家身上右戒指的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上右戒指的名字",
+		"body":["SL:GetMetaValue(RINGR)"]
+	},
+	"SL 获取玩家身上左戒指的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上左戒指的名字",
+		"body":["SL:GetMetaValue(RINGL)"]
+	},
+	"SL 获取玩家身上右手镯的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上右手镯的名字",
+		"body":["SL:GetMetaValue(ARMRINGR)"]
+	},
+	"SL 获取玩家身上左手镯的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上左手镯的名字",
+		"body":["SL:GetMetaValue(ARMRINGL)"]
+	},
+	"SL 获取玩家身上护符、玉佩、宝珠的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上护符、玉佩、宝珠的名字",
+		"body":["SL:GetMetaValue(BUJUK)"]
+	},
+	"SL 获取玩家身上腰带的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上腰带的名字",
+		"body":["SL:GetMetaValue(BELT)"]
+	},
+	"SL 获取玩家身上鞋子的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上鞋子的名字",
+		"body":["SL:GetMetaValue(BOOTS)"]
+	},
+	"SL 获取玩家身上宝石的名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家身上宝石的名字",
+		"body":["SL:GetMetaValue(CHARM)"]
+	},
+	"SL 获取玩家某一装备位的装备名":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家某一装备位的装备名",
+		"body":["SL:GetMetaValue(EQUIPBYPOS,equipID)"]
+	},
+	"SL 根据类型id获取属性值":{
+		"prefix":"slgetmetavalue",
+		"description":"根据类型id获取属性值",
+		"body":["SL:GetMetaValue(CUR_ABIL_BY_ID,typeID)"]
+	},
+	"SL 获取玩家某一装备数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家某一装备数据",
+		"body":["SL:GetMetaValue(EQUIP_DATA,param1,param2)"]
+	},
+	"SL 获取玩家对应装备位数据列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家对应装备位数据列表",
+		"body":["SL:GetMetaValue(EQUIP_DATA_LIST,param1)"]
+	},
+	"SL 获取玩家法阵数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家法阵数据",
+		"body":["SL:GetMetaValue(EQUIP_EMBATTLE)"]
+	},
+	"SL 玩家外观数据":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家外观数据",
+		"body":["SL:GetMetaValue(FEATURE)"]
+	},
+	"SL 玩家的称号数据":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家的称号数据",
+		"body":["SL:GetMetaValue(TITLES)"]
+	},
+	"SL 获取玩家对应ID的称号数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取玩家对应ID的称号数据",
+		"body":["SL:GetMetaValue(TITLE_DATA_BY_ID,id)"]
+	},
+	"SL 玩家激活的称号id":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家激活的称号id",
+		"body":["SL:GetMetaValue(TITLE_ACTIVATE_ID)"]
+	},
+	"SL 人物内功最大内力值":{
+		"prefix":"slgetmetavalue",
+		"description":"人物内功最大内力值",
+		"body":["SL:GetMetaValue(MAX_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_EXP)"]
+	},
+	"SL 人物内功当前内力值":{
+		"prefix":"slgetmetavalue",
+		"description":"人物内功当前内力值",
+		"body":["SL:GetMetaValue(CUR_ABIL_BY_ID,id)"]
+	},
+	"SL 人物内功等级":{
+		"prefix":"slgetmetavalue",
+		"description":"人物内功等级",
+		"body":["SL:GetMetaValue(CUR_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_LEVEL)"]
+	},
+	"SL 人物内功当前斗转星移值":{
+		"prefix":"slgetmetavalue",
+		"description":"人物内功当前斗转星移值",
+		"body":["SL:GetMetaValue(MAX_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_DZValue)"]
+	},
+	"SL 人物内功当前经验值":{
+		"prefix":"slgetmetavalue",
+		"description":"人物内功当前经验值",
+		"body":["SL:GetMetaValue(CUR_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_EXP)"]
+	},
+	"SL 获取人物拥有内功技能列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物拥有内功技能列表",
+		"body":["SL:GetMetaValue(INTERNAL_SKILLS)"]
+	},
+	"SL 获取人物内功技能数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功技能数据",
+		"body":["SL:GetMetaValue(INTERNAL_SKILL_DATA, skillID, skillType)"]
+	},
+	"SL 获取人物内功技能等级熟练度数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功技能等级熟练度数据",
+		"body":["SL:GetMetaValue(INTERNAL_SKILL_TRAIN_DATA, skillID, skillType)"]
+	},
+	"SL 获取人物内功技能开关":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功技能开关",
+		"body":["SL:GetMetaValue(INTERNAL_SKILL_ONOFF, skillID, skillType)"]
+	},
+	"SL 获取人物内功技能矩形图标路径":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功技能矩形图标路径",
+		"body":["SL:GetMetaValue(INTERNAL_SKILL_RECT_ICON_PATH, skillID, skillType)"]
+	},
+	"SL 获取人物内功技能名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功技能名字",
+		"body":["SL:GetMetaValue(INTERNAL_SKILL_NAME, skillID, skillType)"]
+	},
+	"SL 获取人物内功技能描述":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功技能描述",
+		"body":["SL:GetMetaValue(INTERNAL_SKILL_DESC, skillID, skillType)"]
+	},
+	"SL 获取人物内功经络的穴位描述":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功经络的穴位描述",
+		"body":["SL:GetMetaValue(MERIDIAN_DESC)"]
+	},
+	"SL 获取人物内功对应经络的穴位是否激活列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功对应经络的穴位是否激活列表",
+		"body":["SL:GetMetaValue(MERIDIAN_AUCPOINT_STATE,param1)"]
+	},
+	"SL 获取人物内功经络的开关列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功经络的开关列表",
+		"body":["SL:GetMetaValue(MERIDIAN_OPEN_LIST)"]
+	},
+	"SL 获取人物内功对应经络等级":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物内功对应经络等级",
+		"body":["SL:GetMetaValue(MERIDIAN_LV,param1)"]
+	},
+	"SL 获取人物所有拥有的连击技能":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物所有拥有的连击技能",
+		"body":["SL:GetMetaValue(HAVE_COMBO_SKILLS)"]
+	},
+	"SL 获取人物对应连击技能":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物对应连击技能",
+		"body":["SL:GetMetaValue(COMBO_SKILL_DATA,skillID)"]
+	},
+	"SL 获取人物连击技能等级熟练度数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物连击技能等级熟练度数据",
+		"body":["SL:GetMetaValue(COMBO_SKILL_TRAIN_DATA,skillID)"]
+	},
+	"SL 获取人物设置为连击的数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取人物设置为连击的数据",
+		"body":["SL:GetMetaValue(SET_COMBO_SKILLS)"]
+	},
+	"SL 人物开启的连击个数":{
+		"prefix":"slgetmetavalue",
+		"description":"人物开启的连击个数",
+		"body":["SL:GetMetaValue(OPEN_COMBO_NUM)"]
+	},
+	"SL 人物是否学习内功":{
+		"prefix":"slgetmetavalue",
+		"description":"人物是否学习内功",
+		"body":["SL:GetMetaValue(IS_LEARNED_INTERNAL)"]
+	},
+	"SL 获取对应连击格子额外加暴击几率":{
+		"prefix":"slgetmetavalue",
+		"description":"获取对应连击格子额外加暴击几率",
+		"body":["SL:GetMetaValue(EXTRA_COMBO_BJRATE,param1)"]
+	},
+	"SL 跑步移动格子数":{
+		"prefix":"slgetmetavalue",
+		"description":"跑步移动格子数",
+		"body":["SL:GetMetaValue(RUN_STEP)"]
+	},
+	"SL 能否跑":{
+		"prefix":"slgetmetavalue",
+		"description":"能否跑",
+		"body":["SL:GetMetaValue(CAN_RUN_ABLE)"]
+	},
+	"SL 当前查看他人角色ID":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看他人角色ID",
+		"body":["SL:GetMetaValue(LOOK_TARGET_ID)"]
+	},
+	"SL 当前查看他人角色名字":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看他人角色名字",
+		"body":["SL:GetMetaValue(LOOK_TARGET_NAME)"]
+	},
+	"SL 当前查看他人角色名字颜色ID":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看他人角色名字颜色ID",
+		"body":["SL:GetMetaValue(LOOK_TARGET_NAME_COLOR)"]
+	},
+	"SL 玩家属性初始化完成":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家属性初始化完成",
+		"body":["SL:GetMetaValue(PLAYER_INITED)"]
+	},
+	"SL 当前查看玩家职业":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家职业",
+		"body":["SL:GetMetaValue(L.M.JOB)"]
+	},
+	"SL 当前查看玩家发型":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家发型",
+		"body":["SL:GetMetaValue(L.M.HAIR)"]
+	},
+	"SL 当前查看玩家等级":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家等级",
+		"body":["SL:GetMetaValue(L.M.LEVEL)"]
+	},
+	"SL 当前查看玩家性别":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家性别",
+		"body":["SL:GetMetaValue(L.M.SEX)"]
+	},
+	"SL 当前查看玩家数据":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家数据",
+		"body":["SL:GetMetaValue(L.M.PLAYER_DATA)"]
+	},
+	"SL 当前查看玩家某个装备位数据":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家某个装备位数据",
+		"body":["SL:GetMetaValue(L.M.EQUIP_DATA,param1)"]
+	},
+	"SL 当前查看玩家的所有装备位数据":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家的所有装备位数据",
+		"body":["SL:GetMetaValue(L.M.EQUIP_POS_DATAS)"]
+	},
+	"SL 当前查看玩家的行会信息":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家的行会信息",
+		"body":["SL:GetMetaValue(L.M.GUILD_INFO)"]
+	},
+	"SL 当前查看玩家的称号数据":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家的称号数据",
+		"body":["SL:GetMetaValue(L.M.TITLES)"]
+	},
+	"SL 当前查看玩家激活的称号id":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家激活的称号id",
+		"body":["SL:GetMetaValue(L.M.TITLE_ACTIVATE_ID)"]
+	},
+	"SL 当前查看玩家法阵数据":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看玩家法阵数据",
+		"body":["SL:GetMetaValue(L.M.EMBATTLE)"]
+	},
+	"SL 职业名称":{
+		"prefix":"slgetmetavalue",
+		"description":"职业名称",
+		"body":["SL:GetMetaValue(H.JOBNAME)"]
+	},
+	"SL 当前血量百分比":{
+		"prefix":"slgetmetavalue",
+		"description":"当前血量百分比",
+		"body":["SL:GetMetaValue(H.HPPercent)"]
+	},
+	"SL 当前蓝量百分比":{
+		"prefix":"slgetmetavalue",
+		"description":"当前蓝量百分比",
+		"body":["SL:GetMetaValue(H.MPPercent)"]
+	},
+	"SL 当前经验百分比":{
+		"prefix":"slgetmetavalue",
+		"description":"当前经验百分比",
+		"body":["SL:GetMetaValue(H.EXPPercent)"]
+	},
+	"SL 攻击下限":{
+		"prefix":"slgetmetavalue",
+		"description":"攻击下限",
+		"body":["SL:GetMetaValue(H.MIN_ATK)"]
+	},
+	"SL 攻击上限":{
+		"prefix":"slgetmetavalue",
+		"description":"攻击上限",
+		"body":["SL:GetMetaValue(H.MAX_ATK)"]
+	},
+	"SL 物理穿透":{
+		"prefix":"slgetmetavalue",
+		"description":"物理穿透",
+		"body":["SL:GetMetaValue(H.IGN_DEF)"]
+	},
+	"SL 当前愤怒":{
+		"prefix":"slgetmetavalue",
+		"description":"当前愤怒",
+		"body":["SL:GetMetaValue(H.ANGER)"]
+	},
+	"SL 最大愤怒":{
+		"prefix":"slgetmetavalue",
+		"description":"最大愤怒",
+		"body":["SL:GetMetaValue(H.MAXANGER)"]
+	},
+	"SL 英雄怒气值是否满":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄怒气值是否满",
+		"body":["SL:GetMetaValue(H.SHAN)"]
+	},
+	"SL 单次怒气增加值":{
+		"prefix":"slgetmetavalue",
+		"description":"单次怒气增加值",
+		"body":["SL:GetMetaValue(H.SPEED)"]
+	},
+	"SL 怒气增加间隔时间":{
+		"prefix":"slgetmetavalue",
+		"description":"怒气增加间隔时间",
+		"body":["SL:GetMetaValue(H.DELAYT)"]
+	},
+	"SL 获取英雄某一装备数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄某一装备数据",
+		"body":["SL:GetMetaValue(H.EQUIP_DATA,param1,param2)"]
+	},
+	"SL 获取英雄对应装备位数据列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄对应装备位数据列表",
+		"body":["SL:GetMetaValue(H.EQUIP_DATA_LIST,param1)"]
+	},
+	"SL 获取英雄法阵数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄法阵数据",
+		"body":["SL:GetMetaValue(H.EMBATTLE)"]
+	},
+	"SL 获取装备位对应MakeIndex数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取装备位对应MakeIndex数据",
+		"body":["SL:GetMetaValue(H.EQUIP_POS_DATAS)"]
+	},
+	"SL 英雄激活的称号id":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄激活的称号id",
+		"body":["SL:GetMetaValue(H.TITLE_ACTIVATE_ID)"]
+	},
+	"SL 获取技能名":{
+		"prefix":"slgetmetavalue",
+		"description":"获取技能名",
+		"body":["SL:GetMetaValue(H.SKILL_NAME,skillID)"]
+	},
+	"SL 获取技能快捷键":{
+		"prefix":"slgetmetavalue",
+		"description":"获取技能快捷键",
+		"body":["SL:GetMetaValue(H.SKILL_KEY,skillID)"]
+	},
+	"SL 英雄内功当前内力值":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄内功当前内力值",
+		"body":["SL:GetMetaValue(H.CUR_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_Value)"]
+	},
+	"SL 英雄内功最大内力值":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄内功最大内力值",
+		"body":["SL:GetMetaValue(H.MAX_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_Value)"]
+	},
+	"SL 英雄内功最大经验值":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄内功最大经验值",
+		"body":["SL:GetMetaValue(H.MAX_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_EXP)"]
+	},
+	"SL 英雄内功当前经验值":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄内功当前经验值",
+		"body":["SL:GetMetaValue(H.CUR_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_EXP)"]
+	},
+	"SL 英雄内功等级":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄内功等级",
+		"body":["SL:GetMetaValue(H.CUR_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_LEVEL)"]
+	},
+	"SL 英雄内功当前斗转星移值":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄内功当前斗转星移值",
+		"body":["SL:GetMetaValue(H.CUR_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_DZValue)"]
+	},
+	"SL 英雄内功最大斗转星移值":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄内功最大斗转星移值",
+		"body":["SL:GetMetaValue(H.MAX_ABIL_BY_ID,GUIDefine.AttTypeTable.Internal_DZValue)"]
+	},
+	"SL 获取英雄拥有内功技能列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄拥有内功技能列表",
+		"body":["SL:GetMetaValue(H.INTERNAL_SKILLS)"]
+	},
+	"SL 获取英雄内功技能数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功技能数据",
+		"body":["SL:GetMetaValue(H.INTERNAL_SKILL_DATA,skillID,skillType)"]
+	},
+	"SL 获取英雄内功技能等级熟练度数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功技能等级熟练度数据",
+		"body":["SL:GetMetaValue(H.INTERNAL_SKILL_TRAIN_DATA,skillID,skillType)"]
+	},
+	"SL 获取英雄内功技能开关":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功技能开关",
+		"body":["SL:GetMetaValue(H.INTERNAL_SKILL_ONOFF,skillID,skillType)"]
+	},
+	"SL 获取英雄内功技能矩形图标路径":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功技能矩形图标路径",
+		"body":["SL:GetMetaValue(H.INTERNAL_SKILL_RECT_ICON_PATH,skillID,skillType)"]
+	},
+	"SL 获取英雄内功技能名字":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功技能名字",
+		"body":["SL:GetMetaValue(H.INTERNAL_SKILL_NAME,skillID,skillType)"]
+	},
+	"SL 获取英雄内功技能描述":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功技能描述",
+		"body":["SL:GetMetaValue(H.INTERNAL_SKILL_DESC,skillID,skillType)"]
+	},
+	"SL 获取英雄内功对应经络的穴位是否激活列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功对应经络的穴位是否激活列表",
+		"body":["SL:GetMetaValue(H.MERIDIAN_AUCPOINT_STATE,param1)"]
+	},
+	"SL 获取英雄内功经络的开关列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功经络的开关列表",
+		"body":["SL:GetMetaValue(H.MERIDIAN_OPEN_LIST)"]
+	},
+	"SL 获取英雄内功对应经络等级":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄内功对应经络等级",
+		"body":["SL:GetMetaValue(H.MERIDIAN_LV,param1)"]
+	},
+	"SL 获取英雄所有拥有的连击技能":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄所有拥有的连击技能",
+		"body":["SL:GetMetaValue(H.HAVE_COMBO_SKILLS)"]
+	},
+	"SL 获取英雄对应连击技能":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄对应连击技能",
+		"body":["SL:GetMetaValue(H.COMBO_SKILL_DATA,skillID)"]
+	},
+	"SL 获取英雄连击技能等级熟练度数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄连击技能等级熟练度数据",
+		"body":["SL:GetMetaValue(H.COMBO_SKILL_TRAIN_DATA, skillID)"]
+	},
+	"SL 获取英雄设置为连击的数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄设置为连击的数据",
+		"body":["SL:GetMetaValue(H.SET_COMBO_SKILLS)"]
+	},
+	"SL 英雄开启的连击个数":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄开启的连击个数",
+		"body":["SL:GetMetaValue(H.OPEN_COMBO_NUM)"]
+	},
+	"SL 英雄是否学习内功":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄是否学习内功",
+		"body":["SL:GetMetaValue(H.IS_LEARNED_INTERNAL)"]
+	},
+	"SL 获取英雄技能图标":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄技能图标",
+		"body":["SL:GetMetaValue(H.SKILL_ICON_PATH,skillID)"]
+	},
+	"SL 获取英雄矩形技能图标":{
+		"prefix":"slgetmetavalue",
+		"description":"获取英雄矩形技能图标",
+		"body":["SL:GetMetaValue(H.SKILL_RECT_ICON_PATH,skillID)"]
+	},
+	"SL 英雄属性初始化完成":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄属性初始化完成",
+		"body":["SL:GetMetaValue(HERO_INITED)"]
+	},
+	"SL 英雄锁定ActorID":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄锁定ActorID",
+		"body":["SL:GetMetaValue(H.LOCK_TARGET_ID)"]
+	},
+	"SL 玩家名字*":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家名字*",
+		"body":["SL:GetMetaValue(T.M.USERNAME)"]
+	},
+	"SL 玩家等级*":{
+		"prefix":"slgetmetavalue",
+		"description":"玩家等级*",
+		"body":["SL:GetMetaValue(T.M.LEVEL)"]
+	},
+	"SL 转生等级*":{
+		"prefix":"slgetmetavalue",
+		"description":"转生等级*",
+		"body":["SL:GetMetaValue(T.M.RELEVEL)"]
+	},
+	"SL 当前经验*":{
+		"prefix":"slgetmetavalue",
+		"description":"当前经验*",
+		"body":["SL:GetMetaValue(T.M.EXP)"]
+	},
+	"SL 最大经验*":{
+		"prefix":"slgetmetavalue",
+		"description":"最大经验*",
+		"body":["SL:GetMetaValue(T.M.MAXEXP)"]
+	},
+	"SL 职业*":{
+		"prefix":"slgetmetavalue",
+		"description":"职业*",
+		"body":["SL:GetMetaValue(T.M.JOB)"]
+	},
+	"SL 性别*":{
+		"prefix":"slgetmetavalue",
+		"description":"性别*",
+		"body":["SL:GetMetaValue(T.M.SEX)"]
+	},
+	"SL 发型ID*":{
+		"prefix":"slgetmetavalue",
+		"description":"发型ID*",
+		"body":["SL:GetMetaValue(T.M.HAIR)"]
+	},
+	"SL 最大生命值*":{
+		"prefix":"slgetmetavalue",
+		"description":"最大生命值*",
+		"body":["SL:GetMetaValue(T.M.MAXHP)"]
+	},
+	"SL 最大魔法值*":{
+		"prefix":"slgetmetavalue",
+		"description":"最大魔法值*",
+		"body":["SL:GetMetaValue(T.M.MAXMP)"]
+	},
+	"SL 当前生命值*":{
+		"prefix":"slgetmetavalue",
+		"description":"当前生命值*",
+		"body":["SL:GetMetaValue(T.M.HP)"]
+	},
+	"SL 当前魔法值*":{
+		"prefix":"slgetmetavalue",
+		"description":"当前魔法值*",
+		"body":["SL:GetMetaValue(T.M.MP)"]
+	},
+	"SL 魔攻下限*":{
+		"prefix":"slgetmetavalue",
+		"description":"魔攻下限*",
+		"body":["SL:GetMetaValue(T.M.MIN_MAT)"]
+	},
+	"SL 魔攻上限*":{
+		"prefix":"slgetmetavalue",
+		"description":"魔攻上限*",
+		"body":["SL:GetMetaValue(T.M.MAX_MAT)"]
+	},
+	"SL 道术下限*":{
+		"prefix":"slgetmetavalue",
+		"description":"道术下限*",
+		"body":["SL:GetMetaValue(T.M.MIN_DAO)"]
+	},
+	"SL 获取当前查看玩家对应装备位的装备数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前查看玩家对应装备位的装备数据",
+		"body":["SL:GetMetaValue(T.M.EQUIP_DATA)"]
+	},
+	"SL 获取当前查看玩家对应装备位的装备数据列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前查看玩家对应装备位的装备数据列表",
+		"body":["SL:GetMetaValue(T.M.EQUIP_DATA_LIST)"]
+	},
+	"SL 通过MakeIndex获取查看交易行他人装备数据":{
+		"prefix":"slgetmetavalue",
+		"description":"通过MakeIndex获取查看交易行他人装备数据",
+		"body":["SL:GetMetaValue(T.M.EQUIP_DATA_BY_MAKEINDEX)"]
+	},
+	"SL 英雄名字":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄名字",
+		"body":["SL:GetMetaValue(T.H.USERNAME)"]
+	},
+	"SL 英雄等级":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄等级",
+		"body":["SL:GetMetaValue(T.H.LEVEL)"]
+	},
+	"SL 转生等级":{
+		"prefix":"slgetmetavalue",
+		"description":"转生等级",
+		"body":["SL:GetMetaValue(T.H.RELEVEL)"]
+	},
+	"SL 当前经验":{
+		"prefix":"slgetmetavalue",
+		"description":"当前经验",
+		"body":["SL:GetMetaValue(T.H.EXP)"]
+	},
+	"SL 最大经验":{
+		"prefix":"slgetmetavalue",
+		"description":"最大经验",
+		"body":["SL:GetMetaValue(T.H.MAXEXP)"]
+	},
+	"SL 职业":{
+		"prefix":"slgetmetavalue",
+		"description":"职业",
+		"body":["SL:GetMetaValue(T.H.JOB)"]
+	},
+	"SL 性别":{
+		"prefix":"slgetmetavalue",
+		"description":"性别",
+		"body":["SL:GetMetaValue(T.H.SEX)"]
+	},
+	"SL 发型ID":{
+		"prefix":"slgetmetavalue",
+		"description":"发型ID",
+		"body":["SL:GetMetaValue(T.H.HAIR)"]
+	},
+	"SL 最大生命值":{
+		"prefix":"slgetmetavalue",
+		"description":"最大生命值",
+		"body":["SL:GetMetaValue(T.H.MAXHP)"]
+	},
+	"SL 最大魔法值":{
+		"prefix":"slgetmetavalue",
+		"description":"最大魔法值",
+		"body":["SL:GetMetaValue(T.H.MAXMP)"]
+	},
+	"SL 当前生命值":{
+		"prefix":"slgetmetavalue",
+		"description":"当前生命值",
+		"body":["SL:GetMetaValue(T.H.HP)"]
+	},
+	"SL 当前魔法值":{
+		"prefix":"slgetmetavalue",
+		"description":"当前魔法值",
+		"body":["SL:GetMetaValue(T.H.MP)"]
+	},
+	"SL 魔攻下限":{
+		"prefix":"slgetmetavalue",
+		"description":"魔攻下限",
+		"body":["SL:GetMetaValue(T.H.MIN_MAT)"]
+	},
+	"SL 魔攻上限":{
+		"prefix":"slgetmetavalue",
+		"description":"魔攻上限",
+		"body":["SL:GetMetaValue(T.H.MAX_MAT)"]
+	},
+	"SL 道术下限":{
+		"prefix":"slgetmetavalue",
+		"description":"道术下限",
+		"body":["SL:GetMetaValue(T.H.MIN_DAO)"]
+	},
+	"SL 道术上限":{
+		"prefix":"slgetmetavalue",
+		"description":"道术上限",
+		"body":["SL:GetMetaValue(T.H.MAX_DAO)"]
+	},
+	"SL 物防下限":{
+		"prefix":"slgetmetavalue",
+		"description":"物防下限",
+		"body":["SL:GetMetaValue(T.H.MIN_DEF)"]
+	},
+	"SL 物防上限":{
+		"prefix":"slgetmetavalue",
+		"description":"物防上限",
+		"body":["SL:GetMetaValue(T.H.MAX_DEF)"]
+	},
+	"SL 魔防下限":{
+		"prefix":"slgetmetavalue",
+		"description":"魔防下限",
+		"body":["SL:GetMetaValue(T.H.MIN_MDF)"]
+	},
+	"SL 魔防上限":{
+		"prefix":"slgetmetavalue",
+		"description":"魔防上限",
+		"body":["SL:GetMetaValue(T.H.MAX_MDF)"]
+	},
+	"SL 命中":{
+		"prefix":"slgetmetavalue",
+		"description":"命中",
+		"body":["SL:GetMetaValue(T.H.HIT)"]
+	},
+	"SL 攻击速度":{
+		"prefix":"slgetmetavalue",
+		"description":"攻击速度",
+		"body":["SL:GetMetaValue(T.H.HITSPD)"]
+	},
+	"SL 暴击几率":{
+		"prefix":"slgetmetavalue",
+		"description":"暴击几率",
+		"body":["SL:GetMetaValue(T.H.BURST)"]
+	},
+	"SL 暴击伤害":{
+		"prefix":"slgetmetavalue",
+		"description":"暴击伤害",
+		"body":["SL:GetMetaValue(T.H.BURST_DAM)"]
+	},
+	"SL 物伤减免":{
+		"prefix":"slgetmetavalue",
+		"description":"物伤减免",
+		"body":["SL:GetMetaValue(T.H.IMM_ATT)"]
+	},
+	"SL 魔伤减免":{
+		"prefix":"slgetmetavalue",
+		"description":"魔伤减免",
+		"body":["SL:GetMetaValue(T.H.IMM_MAG)"]
+	},
+	"SL 吸血":{
+		"prefix":"slgetmetavalue",
+		"description":"吸血",
+		"body":["SL:GetMetaValue(T.H.SUCK_HP)"]
+	},
+	"SL 幸运":{
+		"prefix":"slgetmetavalue",
+		"description":"幸运",
+		"body":["SL:GetMetaValue(T.H.LUCK)"]
+	},
+	"SL 怪物爆率":{
+		"prefix":"slgetmetavalue",
+		"description":"怪物爆率",
+		"body":["SL:GetMetaValue(T.H.DROP)"]
+	},
+	"SL 当前重量":{
+		"prefix":"slgetmetavalue",
+		"description":"当前重量",
+		"body":["SL:GetMetaValue(T.H.BW)"]
+	},
+	"SL 英雄最大负重":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄最大负重",
+		"body":["SL:GetMetaValue(T.H.MAXBW)"]
+	},
+	"SL 穿戴负重":{
+		"prefix":"slgetmetavalue",
+		"description":"穿戴负重",
+		"body":["SL:GetMetaValue(T.H.WW)"]
+	},
+	"SL 最大穿戴负重":{
+		"prefix":"slgetmetavalue",
+		"description":"最大穿戴负重",
+		"body":["SL:GetMetaValue(T.H.MAXWW)"]
+	},
+	"SL 腕力":{
+		"prefix":"slgetmetavalue",
+		"description":"腕力",
+		"body":["SL:GetMetaValue(T.H.HW)"]
+	},
+	"SL 当前最大可穿戴腕力":{
+		"prefix":"slgetmetavalue",
+		"description":"当前最大可穿戴腕力",
+		"body":["SL:GetMetaValue(T.H.MAXHW)"]
+	},
+	"SL 英雄的称号数据":{
+		"prefix":"slgetmetavalue",
+		"description":"英雄的称号数据",
+		"body":["SL:GetMetaValue(T.H.TITLES)"]
+	},
+	"SL 当前查看英雄激活的称号id":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看英雄激活的称号id",
+		"body":["SL:GetMetaValue(T.H.ACTIVATE_TITLE)"]
+	},
+	"SL 获取技能的等级熟练度数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取技能的等级熟练度数据",
+		"body":["SL:GetMetaValue(T.H.SKILL_TRAIN_DATA,skillID)"]
+	},
+	"SL 获取技能数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取技能数据",
+		"body":["SL:GetMetaValue(T.H.SKILL_DATASKILL_DATA,skillID)"]
+	},
+	"SL 获取已有技能数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取已有技能数据",
+		"body":["SL:GetMetaValue(T.H.LEARNED_SKILLS,param1,param2)"]
+	},
+	"SL 根据类型ID获取属性值":{
+		"prefix":"slgetmetavalue",
+		"description":"根据类型ID获取属性值",
+		"body":["SL:GetMetaValue(T.H.ATT_BY_TYPE,typeID)"]
+	},
+	"SL 当前查看英雄的所有装备位数据":{
+		"prefix":"slgetmetavalue",
+		"description":"当前查看英雄的所有装备位数据",
+		"body":["SL:GetMetaValue(T.H.EQUIP_POS_DATAS)"]
+	},
+	"SL 获取当前查看英雄对应装备位的装备数据":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前查看英雄对应装备位的装备数据",
+		"body":["SL:GetMetaValue(T.H.EQUIP_DATA)"]
+	},
+	"SL 获取当前查看英雄对应装备位的装备数据列表":{
+		"prefix":"slgetmetavalue",
+		"description":"获取当前查看英雄对应装备位的装备数据列表",
+		"body":["SL:GetMetaValue(T.H.EQUIP_DATA_LIST)"]
+	},
+	"SL 通过MakeIndex获取查看交易行他人英雄装备数据":{
+		"prefix":"slgetmetavalue",
+		"description":"通过MakeIndex获取查看交易行他人英雄装备数据",
+		"body":["SL:GetMetaValue(T.H.EQUIP_DATA_BY_MAKEINDEX)"]
+	},
+	"SL 日志打印":{
+		"prefix":"slrelease_print",
+		"description":"日志打印",
+		"body":["SL:release_print(...)"]
+	},
+	"SL DEBUG下日志打印(Print)":{
+		"prefix":"slprint",
+		"description":"DEBUG下日志打印(Print)",
+		"body":["SL:Print(...)"]
+	},
+	"SL DEBUG下日志打印(PrintEx)":{
+		"prefix":"slprintex",
+		"description":"DEBUG下日志打印(PrintEx)",
+		"body":["SL:PrintEx(...)"]
+	},
+	"SL DEBUG下日志打印(PrintTraceback)":{
+		"prefix":"slprinttraceback",
+		"description":"DEBUG下日志打印(PrintTraceback)",
+		"body":["SL:PrintTraceback(...)"]
+	},
+	"SL DEBUG下日志打印(dump)":{
+		"prefix":"sldump",
+		"description":"DEBUG下日志打印(dump)",
+		"body":["SL:dump(data, desciption, nesting)"]
+	},
+	"SL json字符串解密":{
+		"prefix":"sljsondecode",
+		"description":"json字符串解密",
+		"body":["SL:JsonDecode(jsonStr, isfilter)"]
+	},
+	"SL json字符串加密":{
+		"prefix":"sljsonencode",
+		"description":"json字符串加密",
+		"body":["SL:JsonEncode(jsonData, isfilter)"]
+	},
+	"SL 颜色转换函数":{
+		"prefix":"slconvertcolorfromhexstring",
+		"description":"颜色转换函数",
+		"body":["SL:ConvertColorFromHexString(hexStr)"]
+	},
+	"SL 文件路径是否存在":{
+		"prefix":"slisfileexist",
+		"description":"文件路径是否存在",
+		"body":["SL:IsFileExist(path)"]
+	},
+	"SL 深拷贝":{
+		"prefix":"slcopydata",
+		"description":"深拷贝",
+		"body":["SL:CopyData(data)"]
+	},
+	"SL 字符串分割":{
+		"prefix":"slsplit",
+		"description":"字符串分割",
+		"body":["SL:Split(str, delimiter)"]
+	},
+	"SL 文本提示":{
+		"prefix":"slshowsystemtips",
+		"description":"文本提示",
+		"body":["SL:ShowSystemTips(str)"]
+	},
+	"SL 哈希表转成按数组":{
+		"prefix":"slhashtosortarray",
+		"description":"哈希表转成按数组",
+		"body":["SL:HashToSortArray(hashTab, sortFunc)"]
+	},
+	"SL 显示提示文本框":{
+		"prefix":"slshow_desctip",
+		"description":"显示提示文本框",
+		"body":["SL:SHOW_DESCTIP(str, width, pos, anchorPoint)"]
+	},
+	"SL 加载文件":{
+		"prefix":"slrequirefile",
+		"description":"加载文件",
+		"body":["SL:RequireFile(file)"]
+	},
+	"SL 拆解文件":{
+		"prefix":"slloadtxtfile",
+		"description":"拆解文件",
+		"body":["SL:LoadTxtFile(path, delimiter, callBack)"]
+	},
+	"SL 数字转换成万、亿单位":{
+		"prefix":"slgetsimplenumber",
+		"description":"数字转换成万、亿单位",
+		"body":["SL:GetSimpleNumber(num, places)"]
+	},
+	"SL 血量单位显示":{
+		"prefix":"slhpunit",
+		"description":"血量单位显示",
+		"body":["SL:HPUnit(hp, pointBit)"]
+	},
+	"SL 中文转换成竖着显示":{
+		"prefix":"slchinesetovertical",
+		"description":"中文转换成竖着显示",
+		"body":["SL:ChineseToVertical(str)"]
+	},
+	"SL 阿拉伯数字转中文大写":{
+		"prefix":"slnumbertochinese",
+		"description":"阿拉伯数字转中文大写",
+		"body":["SL:NumberToChinese(num)"]
+	},
+	"SL 获取字符串的byte长度":{
+		"prefix":"slgetutf8bytelen",
+		"description":"获取字符串的byte长度",
+		"body":["SL:GetUTF8ByteLen(str)"]
+	},
+	"SL 时间格式化成字符串显示":{
+		"prefix":"slsecondtohms",
+		"description":"时间格式化成字符串显示",
+		"body":["SL:SecondToHMS(sec, isToStr, isSimple)"]
+	},
+	"SL 数字转化为千分位字符串":{
+		"prefix":"slgetthousandsepstring",
+		"description":"数字转化为千分位字符串",
+		"body":["SL:GetThousandSepString(num)"]
+	},
+	"SL lua table转成config配置表":{
+		"prefix":"slsavetabletoconfig",
+		"description":"lua table转成config配置表",
+		"body":["SL:SaveTableToConfig(tab, name, destPath, sortFunc)"]
+	},
+	"SL 十六进制转十进制":{
+		"prefix":"slhextoint",
+		"description":"十六进制转十进制",
+		"body":["SL:HexToInt(hexStr)"]
+	},
+	"SL MD5加密":{
+		"prefix":"slgetstrmd5",
+		"description":"MD5加密",
+		"body":["SL:GetStrMD5(str)"]
+	},
+	"SL UTF8转GBK编码":{
+		"prefix":"slutf8togbk",
+		"description":"UTF8转GBK编码",
+		"body":["SL:UTF8ToGBK(str)"]
+	},
+	"SL GBK转UTF8编码":{
+		"prefix":"slgbktoutf8",
+		"description":"GBK转UTF8编码",
+		"body":["SL:GBKToUTF8(str)"]
+	},
+	"SL 计算两坐标间的平方距离":{
+		"prefix":"slgetpointdistancesq",
+		"description":"计算两坐标间的平方距离",
+		"body":["SL:GetPointDistanceSQ(pt1, pt2)"]
+	},
+	"SL 计算两坐标间的距离 ":{
+		"prefix":"slgetpointdistance",
+		"description":"计算两坐标间的距离 ",
+		"body":["SL:GetPointDistance(pt1, pt2)"]
+	},
+	"SL 计算向量长度":{
+		"prefix":"slgetpointlength",
+		"description":"计算向量长度",
+		"body":["SL:GetPointLength(pt)"]
+	},
+	"SL 计算向量长度平方":{
+		"prefix":"slgetpointlengthsq",
+		"description":"计算向量长度平方",
+		"body":["SL:GetPointLengthSQ(pt)"]
+	},
+	"SL 计算两点中心点坐标":{
+		"prefix":"slgetmidpoint",
+		"description":"计算两点中心点坐标",
+		"body":["SL:GetMidPoint(pt1, pt2)"]
+	},
+	"SL 计算两点相加坐标":{
+		"prefix":"slgetaddpoint",
+		"description":"计算两点相加坐标",
+		"body":["SL:GetAddPoint(pt1, pt2)"]
+	},
+	"SL 计算两点相减坐标":{
+		"prefix":"slgetsubpoint",
+		"description":"计算两点相减坐标",
+		"body":["SL:GetSubPoint(pt1, pt2)"]
+	},
+	"SL 标准向量化坐标":{
+		"prefix":"slgetnormalizepoint",
+		"description":"标准向量化坐标",
+		"body":["SL:GetNormalizePoint(pt)"]
+	},
+	"SL 计算两向量夹角弧度值":{
+		"prefix":"slgetpointangle",
+		"description":"计算两向量夹角弧度值",
+		"body":["SL:GetPointAngle(pt1, pt2)"]
+	},
+	"SL 计算两向量夹角角度值":{
+		"prefix":"slgetpointrotate",
+		"description":"计算两向量夹角角度值",
+		"body":["SL:GetPointRotate(pt1, pt2)"]
+	},
+	"SL 计算自身弧度值":{
+		"prefix":"slgetpointangleself",
+		"description":"计算自身弧度值",
+		"body":["SL:GetPointAngleSelf(pt)"]
+	},
+	"SL 计算自身角度值":{
+		"prefix":"slgetpointrotateself",
+		"description":"计算自身角度值",
+		"body":["SL:GetPointRotateSelf(pt)"]
+	},
+	"SL 获取高16位值":{
+		"prefix":"slgeth16bit",
+		"description":"获取高16位值",
+		"body":["SL:GetH16Bit(value)"]
+	},
+	"SL 获取低16位值":{
+		"prefix":"slgetl16bit",
+		"description":"获取低16位值",
+		"body":["SL:GetL16Bit(value)"]
+	},
+	"SL 跳转到某个超链":{
+		"prefix":"sljumpto",
+		"description":"跳转到某个超链",
+		"body":["SL:JumpTo(id)"]
+	},
+	"SL 退出到选角界面":{
+		"prefix":"slexittoroleui",
+		"description":"退出到选角界面",
+		"body":["SL:ExitToRoleUI()"]
+	},
+	"SL 退出到选角界面(强制小退)":{
+		"prefix":"slforceexittoroleui",
+		"description":"退出到选角界面(强制小退)",
+		"body":["SL:ForceExitToRoleUI()"]
+	},
+	"SL 退出到登录界面":{
+		"prefix":"slexittologinui",
+		"description":"退出到登录界面",
+		"body":["SL:ExitToLoginUI()"]
+	},
+	"SL 退出游戏":{
+		"prefix":"slexitgame",
+		"description":"退出游戏",
+		"body":["SL:ExitGame()"]
+	},
+	"SL 发送GM命令到聊天":{
+		"prefix":"slrequestdchatgmmsg",
+		"description":"发送GM命令到聊天",
+		"body":["SL:RequestSendChatGMMsg(msg)"]
+	},
+	"SL 创建一个红点到节点":{
+		"prefix":"slcreateredpoint",
+		"description":"创建一个红点到节点",
+		"body":["SL:CreateRedPoint(targetNode, offset)"]
+	},
+	"SL 设置文本样式(按钮、文本)":{
+		"prefix":"slsetcolorstyle",
+		"description":"设置文本样式(按钮、文本)",
+		"body":["SL:SetColorStyle(widget, colorID)"]
+	},
+	"SL 获取对应色值ID的配置":{
+		"prefix":"slgetcolorcfg",
+		"description":"获取对应色值ID的配置",
+		"body":["SL:GetColorCfg(colorID)"]
+	},
+	"SL 检查是否满足条件":{
+		"prefix":"slcheckcondition",
+		"description":"检查是否满足条件",
+		"body":["SL:CheckCondition(conditionStr)"]
+	},
+	"SL 显示气泡提醒":{
+		"prefix":"sladdbubbletips",
+		"description":"显示气泡提醒",
+		"body":["SL:AddBubbleTips(id, path, callback)"]
+	},
+	"SL 删除气泡提醒":{
+		"prefix":"sldelbubbletips",
+		"description":"删除气泡提醒",
+		"body":["SL:DelBubbleTips(ID)"]
+	},
+	"SL 重新加载地图":{
+		"prefix":"slreloadmap",
+		"description":"重新加载地图",
+		"body":["SL:ReloadMap()"]
+	},
+	"SL 请求HTTP Get方式":{
+		"prefix":"slhttprequestget",
+		"description":"请求HTTP Get方式",
+		"body":["SL:HTTPRequestGet(url, httpCB)"]
+	},
+	"SL 请求HTTP Post方式":{
+		"prefix":"slhttprequestpost",
+		"description":"请求HTTP Post方式",
+		"body":["SL:HTTPRequestPost(url, httpCB, suffix, head)"]
+	},
+	"SL 本地公告展示":{
+		"prefix":"slshowlocalnoticebytype",
+		"description":"本地公告展示",
+		"body":["SL:ShowLocalNoticeByType(data)"]
+	},
+	"SL 震屏":{
+		"prefix":"slshakescene",
+		"description":"震屏",
+		"body":["SL:ShakeScene(time, distance)"]
+	},
+	"SL 注册控件事件":{
+		"prefix":"slregisterwndevent",
+		"description":"注册控件事件",
+		"body":["SL:RegisterWndEvent(widget, desc, msgtype, callback)"]
+	},
+	"SL 注销控件事件":{
+		"prefix":"slunregisterwndevent",
+		"description":"注销控件事件",
+		"body":["SL:UnRegisterWndEvent(widget, desc, msgtype)"]
+	},
+	"SL 添加窗体控件自定义属性":{
+		"prefix":"sladdwndproperty",
+		"description":"添加窗体控件自定义属性",
+		"body":["SL:AddWndProperty(widget, desc, key, value)"]
+	},
+	"SL 删除窗体控件自定义属性":{
+		"prefix":"sldelwndproperty",
+		"description":"删除窗体控件自定义属性",
+		"body":["SL:DelWndProperty(widget, desc, key )"]
+	},
+	"SL 获取窗体控件自定义属性":{
+		"prefix":"slgetwndproperty",
+		"description":"获取窗体控件自定义属性",
+		"body":["SL:GetWndProperty(widget, desc, key )"]
+	},
+	"SL 开启一个定时器":{
+		"prefix":"slschedule",
+		"description":"开启一个定时器",
+		"body":["SL:Schedule(callback, time)"]
+	},
+	"SL 停止一个定时器":{
+		"prefix":"slunschedule",
+		"description":"停止一个定时器",
+		"body":["SL:UnSchedule(scheduleID)"]
+	},
+	"SL 开启一个单次定时器":{
+		"prefix":"slscheduleonce",
+		"description":"开启一个单次定时器",
+		"body":["SL:ScheduleOnce(callback, time)"]
+	},
+	"SL 开启一个定时器, 绑定node节点":{
+		"prefix":"slschedule",
+		"description":"开启一个定时器, 绑定node节点",
+		"body":["SL:schedule(node, callback, time)"]
+	},
+	"SL 开启一个单次定时器, 绑定node节点":{
+		"prefix":"slscheduleonce",
+		"description":"开启一个单次定时器, 绑定node节点",
+		"body":["SL:scheduleOnce(node, callback, time)"]
+	},
+	"SL 打开引导":{
+		"prefix":"slstartguide",
+		"description":"打开引导",
+		"body":["SL:StartGuide(data)"]
+	},
+	"SL 关闭引导":{
+		"prefix":"slcloseuide",
+		"description":"关闭引导",
+		"body":["SL:CloseGuide(guide)"]
+	},
+	"SL 存储字符到本地":{
+		"prefix":"slsetlocalstring",
+		"description":"存储字符到本地",
+		"body":["SL:SetLocalString(key, data)"]
+	},
+	"SL 从本地读取字符":{
+		"prefix":"slgetlocalstring",
+		"description":"从本地读取字符",
+		"body":["SL:GetLocalString(key)"]
+	},
+	"SL 背包刷新":{
+		"prefix":"slrequestreshbagpos",
+		"description":"背包刷新",
+		"body":["SL:RequestRefreshBagPos()"]
+	},
+	"SL 使用物品":{
+		"prefix":"slrequestitembyindex",
+		"description":"使用物品",
+		"body":["SL:RequestUseItemByIndex(Index)"]
+	},
+	"SL 批量勾选背包物品":{
+		"prefix":"slrequestbagitemchoose",
+		"description":"批量勾选背包物品",
+		"body":["SL:RequestSetBagItemChoose(data)"]
+	},
+	"SL 丢弃物品":{
+		"prefix":"slrequestodropbagitem",
+		"description":"丢弃物品",
+		"body":["SL:RequestIntoDropBagItem(itemData)"]
+	},
+	"SL 检测人物是否可穿戴":{
+		"prefix":"slcheckitemuseneed",
+		"description":"检测人物是否可穿戴",
+		"body":["SL:CheckItemUseNeed(itemData)"]
+	},
+	"SL 检测英雄是否可穿戴":{
+		"prefix":"slcheckitemuseneed_hero",
+		"description":"检测英雄是否可穿戴",
+		"body":["SL:CheckItemUseNeed_Hero(itemData)"]
+	},
+	"GUI 对比传入装备和自身穿戴的装备":{
+		"prefix":"guifuncompareequiponbody",
+		"description":"对比传入装备和自身穿戴的装备",
+		"body":["GUIFunction:CompareEquipOnBody(itemData, from)"]
+	},
+	"SL 人物装备穿戴":{
+		"prefix":"slrequestyertakeonequip",
+		"description":"人物装备穿戴",
+		"body":["SL:RequestPlayerTakeOnEquip(itemData, pos, isFromHero)"]
+	},
+	"SL 人物装备脱下":{
+		"prefix":"slrequestyertakeoffequip",
+		"description":"人物装备脱下",
+		"body":["SL:RequestPlayerTakeOffEquip(itemData, isToHero)"]
+	},
+	"SL 英雄装备穿戴":{
+		"prefix":"slrequestotakeonequip",
+		"description":"英雄装备穿戴",
+		"body":["SL:RequestHeroTakeOnEquip(itemData, pos, isFromPlayer)"]
+	},
+	"SL 英雄装备脱下":{
+		"prefix":"slrequestotakeoffequip",
+		"description":"英雄装备脱下",
+		"body":["SL:RequestHeroTakeOffEquip(itemData, isToPlayer)"]
+	},
+	"GUI 打开设置界面":{
+		"prefix":"uiopopensettingui",
+		"description":"打开设置界面",
+		"body":["UIOperator:OpenSettingUI(pageID)"]
+	},
+	"GUI 关闭设置界面":{
+		"prefix":"uiopclosesettingui",
+		"description":"关闭设置界面",
+		"body":["UIOperator:CloseSettingUI()"]
+	},
+	"GUI 打开行会界面":{
+		"prefix":"uiopopenguildmainui",
+		"description":"打开行会界面",
+		"body":["UIOperator:OpenGuildMainUI(pageID)"]
+	},
+	"GUI 关闭行会界面":{
+		"prefix":"uiopcloseguildmainui",
+		"description":"关闭行会界面",
+		"body":["UIOperator:CloseGuildMainUI()"]
+	},
+	"GUI 打开行会申请界面":{
+		"prefix":"uiopopenguildapplylistui",
+		"description":"打开行会申请界面",
+		"body":["UIOperator:OpenGuildApplyListUI()"]
+	},
+	"GUI 关闭行会申请界面":{
+		"prefix":"uiopcloseguildapplylistui",
+		"description":"关闭行会申请界面",
+		"body":["UIOperator:CloseGuildApplyListUI()"]
+	},
+	"GUI 打开行会创建界面":{
+		"prefix":"uiopopenguildcreateui",
+		"description":"打开行会创建界面",
+		"body":["UIOperator:OpenGuildCreateUI()"]
+	},
+	"GUI 关闭行会创建界面":{
+		"prefix":"uiopcloseguildcreateui",
+		"description":"关闭行会创建界面",
+		"body":["UIOperator:CloseGuildCreateUI()"]
+	},
+	"GUI 打开行会结盟申请界面":{
+		"prefix":"uiopopenguildallyapplyui",
+		"description":"打开行会结盟申请界面",
+		"body":["UIOperator:OpenGuildAllyApplyUI()"]
+	},
+	"GUI 关闭行会结盟申请界面":{
+		"prefix":"uiopcloseguildallyapplyui",
+		"description":"关闭行会结盟申请界面",
+		"body":["UIOperator:CloseGuildAllyApplyUI()"]
+	},
+	"GUI 关闭行会宣战/结盟界面":{
+		"prefix":"uiopcloseguildwarsponsorui",
+		"description":"关闭行会宣战/结盟界面",
+		"body":["UIOperator:CloseGuildWarSponsorUI()"]
+	},
+	"SL 打开人物背包":{
+		"prefix":"uiopopenbagui",
+		"description":"打开人物背包",
+		"body":["UIOperator:OpenBagUI(data)"]
+	},
+	"SL 关闭人物背包":{
+		"prefix":"uiopclosebagui",
+		"description":"关闭人物背包",
+		"body":["UIOperator:CloseBagUI()"]
+	},
+	"SL 打开英雄背包":{
+		"prefix":"uiopopenherobagui",
+		"description":"打开英雄背包",
+		"body":["UIOperator:OpenHeroBagUI()"]
+	},
+	"SL 关闭英雄背包":{
+		"prefix":"uiopcloseherobagui",
+		"description":"关闭英雄背包",
+		"body":["UIOperator:CloseHeroBagUI()"]
+	},
+	"SL 打开拍卖行":{
+		"prefix":"uiopopenauctionui",
+		"description":"打开拍卖行",
+		"body":["UIOperator:OpenAuctionUI()"]
+	},
+	"SL 关闭拍卖行":{
+		"prefix":"uiopcloseauctionui",
+		"description":"关闭拍卖行",
+		"body":["UIOperator:CloseAuctionUI()"]
+	},
+	"GUI 打开摆摊界面":{
+		"prefix":"uiopopenstalllayerui",
+		"description":"打开摆摊界面",
+		"body":["UIOperator:OpenStallLayerUI()"]
+	},
+	"GUI 关闭摆摊界面":{
+		"prefix":"uiopclosestalllayerui",
+		"description":"关闭摆摊界面",
+		"body":["UIOperator:CloseStallLayerUI()"]
+	},
+	"GUI 打开玩家交易界面":{
+		"prefix":"uiopopentradeui",
+		"description":"打开玩家交易界面",
+		"body":["UIOperator:OpenTradeUI()"]
+	},
+	"GUI 关闭玩家交易界面":{
+		"prefix":"uiopclosetradeui",
+		"description":"关闭玩家交易界面",
+		"body":["UIOperator:CloseTradeUI()"]
+	},
+	"SL 打开排行榜":{
+		"prefix":"uiopopenrankui",
+		"description":"打开排行榜",
+		"body":["UIOperator:OpenRankUI(type)"]
+	},
+	"SL 关闭排行榜":{
+		"prefix":"uiopcloserankui",
+		"description":"关闭排行榜",
+		"body":["UIOperator:CloseRankUI()"]
+	},
+	"GUI 打开聊天界面(手机端)":{
+		"prefix":"uiopopenchatui",
+		"description":"打开聊天界面(手机端)",
+		"body":["UIOperator:OpenChatUI()"]
+	},
+	"GUI 关闭聊天界面(手机端)":{
+		"prefix":"uiopclosechatui",
+		"description":"关闭聊天界面(手机端)",
+		"body":["UIOperator:CloseChatUI()"]
+	},
+	"SL 打开聊天扩展框":{
+		"prefix":"uiopopenchatextendui",
+		"description":"打开聊天扩展框",
+		"body":["UIOperator:OpenChatExtendUI(index)"]
+	},
+	"SL 关闭聊天扩展框":{
+		"prefix":"uiopclosechatextendui",
+		"description":"关闭聊天扩展框",
+		"body":["UIOperator:CloseChatExtendUI()"]
+	},
+	"SL 打开社区帖子":{
+		"prefix":"uiopopencommunityui",
+		"description":"打开社区帖子",
+		"body":["UIOperator:OpenCommunityUI()"]
+	},
+	"SL 关闭社区帖子":{
+		"prefix":"uiopclosecommunityui",
+		"description":"关闭社区帖子",
+		"body":["UIOperator:CloseCommunityUI()"]
+	},
+	"SL 打开交易行":{
+		"prefix":"uiopopentradingbankui",
+		"description":"打开交易行",
+		"body":["UIOperator:OpenTradingBankUI()"]
+	},
+	"SL 关闭交易行":{
+		"prefix":"uiopclosetradingbankui",
+		"description":"关闭交易行",
+		"body":["UIOperator:CloseTradingBankUI()"]
+	},
+	"SL 打开商城":{
+		"prefix":"uiopopenstoreframeui",
+		"description":"打开商城",
+		"body":["UIOperator:OpenStoreFrameUI(page)"]
+	},
+	"SL 关闭商城":{
+		"prefix":"uiopclosestoreframeui",
+		"description":"关闭商城",
+		"body":["UIOperator:CloseStoreFrameUI()"]
+	},
+	"SL 打开商城商品购买框":{
+		"prefix":"uiopopenstoredetailui",
+		"description":"打开商城商品购买框",
+		"body":["UIOperator:OpenStoreDetailUI(storeIndex, limitStr)"]
+	},
+	"SL 关闭商城商品购买框":{
+		"prefix":"uiopclosestoredetailui",
+		"description":"关闭商城商品购买框",
+		"body":["UIOperator:CloseStoreDetailUI()"]
+	},
+	"GUI 打开技能配置界面":{
+		"prefix":"uiopopenskillsettingui",
+		"description":"打开技能配置界面",
+		"body":["UIOperator:OpenSkillSettingUI(data)"]
+	},
+	"GUI 关闭技能配置界面":{
+		"prefix":"uiopcloseskillsettingui",
+		"description":"关闭技能配置界面",
+		"body":["UIOperator:CloseSkillSettingUI()"]
+	},
+	"GUI 打开社交界面":{
+		"prefix":"uiopopensocialui",
+		"description":"打开社交界面",
+		"body":["UIOperator:OpenSocialUI(page)"]
+	},
+	"GUI 关闭社交界面":{
+		"prefix":"uiopclosesocialui",
+		"description":"关闭社交界面",
+		"body":["UIOperator:CloseSocialUI()"]
+	},
+	"GUI 打开分辨率修改界面(PC端)":{
+		"prefix":"uiopopenresolutionsetui",
+		"description":"打开分辨率修改界面(PC端)",
+		"body":["UIOperator:OpenResolutionSetUI()"]
+	},
+	"GUI 关闭分辨率修改界面(PC端)":{
+		"prefix":"uiopcloseresolutionsetui",
+		"description":"关闭分辨率修改界面(PC端)",
+		"body":["UIOperator:CloseResolutionSetUI()"]
+	},
+	"GUI 打开玩家角色界面":{
+		"prefix":"uiopopenmyplayerui",
+		"description":"打开玩家角色界面",
+		"body":["UIOperator:OpenMyPlayerUI(data)"]
+	},
+	"GUI 关闭玩家角色界面":{
+		"prefix":"uiopclosemyplayerui",
+		"description":"关闭玩家角色界面",
+		"body":["UIOperator:CloseMyPlayerUI()"]
+	},
+	"SL 查看他人角色界面":{
+		"prefix":"slopentherplayerui",
+		"description":"查看他人角色界面",
+		"body":["SL:OpenOtherPlayerUI(data)"]
+	},
+	"SL 关闭他人角色界面":{
+		"prefix":"slclosetherplayerui",
+		"description":"关闭他人角色界面",
+		"body":["SL:CloseOtherPlayerUI()"]
+	},
+	"GUI 打开英雄角色界面":{
+		"prefix":"uiopopenmyheroui",
+		"description":"打开英雄角色界面",
+		"body":["UIOperator:OpenMyHeroUI(data)"]
+	},
+	"GUI 关闭英雄角色界面":{
+		"prefix":"uiopclosemyheroui",
+		"description":"关闭英雄角色界面",
+		"body":["UIOperator:CloseMyHeroUI()"]
+	},
+	"SL 移除英雄角色界面对应子页id内容":{
+		"prefix":"slcloseyplayerheropageui",
+		"description":"移除英雄角色界面对应子页id内容",
+		"body":["SL:CloseMyPlayerHeroPageUI(data)"]
+	},
+	"SL 查看他人英雄界面":{
+		"prefix":"slopentherplayerheroui",
+		"description":"查看他人英雄界面",
+		"body":["SL:OpenOtherPlayerHeroUI(data)"]
+	},
+	"SL 关闭他人英雄界面":{
+		"prefix":"slclosetherplayerheroui",
+		"description":"关闭他人英雄界面",
+		"body":["SL:CloseOtherPlayerHeroUI()"]
+	},
+	"SL 交易行查看他人界面":{
+		"prefix":"slcloseradingbankheropageui",
+		"description":"交易行查看他人界面",
+		"body":["SL:CloseTradingBankHeroPageUI(data)"]
+	},
+	"GUI 打开首饰盒界面":{
+		"prefix":"uiopopenbestringboxui",
+		"description":"打开首饰盒界面",
+		"body":["UIOperator:OpenBestRingBoxUI(param)"]
+	},
+	"GUI 关闭首饰盒界面":{
+		"prefix":"uiopclosebestringboxui",
+		"description":"关闭首饰盒界面",
+		"body":["UIOperator:CloseBestRingBoxUI(param)"]
+	},
+	"SL 打开装备面板":{
+		"prefix":"slopenlayerequipui",
+		"description":"打开装备面板",
+		"body":["SL:OpenPlayerEquipUI(param)"]
+	},
+	"SL 打开状态面板":{
+		"prefix":"slopenlayerbaseattrui",
+		"description":"打开状态面板",
+		"body":["SL:OpenPlayerBaseAttrUI(param)"]
+	},
+	"SL 打开属性面板":{
+		"prefix":"slopenlayerextraattrui",
+		"description":"打开属性面板",
+		"body":["SL:OpenPlayerExtraAttrUI(param)"]
+	},
+	"SL 打开技能面板":{
+		"prefix":"slopenlayerskillui",
+		"description":"打开技能面板",
+		"body":["SL:OpenPlayerSkillUI(param)"]
+	},
+	"SL 打开称号面板":{
+		"prefix":"slopenlayertitleui",
+		"description":"打开称号面板",
+		"body":["SL:OpenPlayerTitleUI(param)"]
+	},
+	"SL 打开时装面板":{
+		"prefix":"slopenlayersuperequipui",
+		"description":"打开时装面板",
+		"body":["SL:OpenPlayerSuperEquipUI(param)"]
+	},
+	"SL 打开人物BUFF面板":{
+		"prefix":"uiopopenrolebuffui",
+		"description":"打开人物BUFF面板",
+		"body":["UIOperator:OpenRoleBuffUI(type, data)"]
+	},
+	"GUI 打开称号提示界面":{
+		"prefix":"uiopopentitletipsui",
+		"description":"打开称号提示界面",
+		"body":["UIOperator:OpenTitleTipsUI(data)"]
+	},
+	"GUI 关闭称号提示界面":{
+		"prefix":"uiopclosetitletipsui",
+		"description":"关闭称号提示界面",
+		"body":["UIOperator:CloseTitleTipsUI()"]
+	},
+	"GUI 打开他人称号提示界面":{
+		"prefix":"uiopopentitletipsui",
+		"description":"打开他人称号提示界面",
+		"body":["UIOperator:OpenTitleTipsUI(data)"]
+	},
+	"GUI 关闭他人称号提示界面":{
+		"prefix":"uiopclosetitletipsui",
+		"description":"关闭他人称号提示界面",
+		"body":["UIOperator:CloseTitleTipsUI()"]
+	},
+	"SL 关闭交易行查看他人容器":{
+		"prefix":"slcloseradingbanklookpanelui",
+		"description":"关闭交易行查看他人容器",
+		"body":["SL:CloseTradingBankLookPanelUI()"]
+	},
+	"SL 关闭交易行查看他人界面":{
+		"prefix":"slcloseradingbanklookinfoui",
+		"description":"关闭交易行查看他人界面",
+		"body":["SL:CloseTradingBankLookInfoUI()"]
+	},
+	"GUI 打开邀请组队界面":{
+		"prefix":"uiopopenteaminvite",
+		"description":"打开邀请组队界面",
+		"body":["UIOperator:OpenTeamInvite()"]
+	},
+	"GUI 关闭邀请组队界面":{
+		"prefix":"uiopcloseteaminvite",
+		"description":"关闭邀请组队界面",
+		"body":["UIOperator:CloseTeamInvite()"]
+	},
+	"SL 打开入队申请列表":{
+		"prefix":"uiopopenteamapply",
+		"description":"打开入队申请列表",
+		"body":["UIOperator:OpenTeamApply()"]
+	},
+	"SL 关闭入队申请列表":{
+		"prefix":"uiopcloseteamapply",
+		"description":"关闭入队申请列表",
+		"body":["UIOperator:CloseTeamApply()"]
+	},
+	"GUI 打开小地图界面":{
+		"prefix":"uiopopenminimap",
+		"description":"打开小地图界面",
+		"body":["UIOperator:OpenMiniMap()"]
+	},
+	"GUI 关闭小地图界面":{
+		"prefix":"uiopcloseminimap",
+		"description":"关闭小地图界面",
+		"body":["UIOperator:CloseMiniMap()"]
+	},
+	"SL 打开主界面技能按钮区域":{
+		"prefix":"slopenuideenter",
+		"description":"打开主界面技能按钮区域",
+		"body":["SL:OpenGuideEnter(param)"]
+	},
+	"SL 关闭主界面技能按钮区域":{
+		"prefix":"slcloseuideenter",
+		"description":"关闭主界面技能按钮区域",
+		"body":["SL:CloseGuideEnter()"]
+	},
+	"GUI 打开转生点分配界面":{
+		"prefix":"uiopopenreinattrui",
+		"description":"打开转生点分配界面",
+		"body":["UIOperator:OpenReinAttrUI()"]
+	},
+	"GUI 关闭转生点分配界面":{
+		"prefix":"uiopclosereinattrui",
+		"description":"关闭转生点分配界面",
+		"body":["UIOperator:CloseReinAttrUI()"]
+	},
+	"SL 打开任务栏":{
+		"prefix":"slopenssistui",
+		"description":"打开任务栏",
+		"body":["SL:OpenAssistUI()"]
+	},
+	"SL 关闭任务栏":{
+		"prefix":"slclosessistui",
+		"description":"关闭任务栏",
+		"body":["SL:CloseAssistUI()"]
+	},
+	"SL 打开主界面小地图收缩(手机端)":{
+		"prefix":"slopeninimapchangeui",
+		"description":"打开主界面小地图收缩(手机端)",
+		"body":["SL:OpenMiniMapChangeUI()"]
+	},
+	"SL 关闭主界面小地图收缩(手机端)":{
+		"prefix":"slcloseinimapchangeui",
+		"description":"关闭主界面小地图收缩(手机端)",
+		"body":["SL:CloseMiniMapChangeUI()"]
+	},
+	"SL 打开附近展示页":{
+		"prefix":"uiopopenmainnearui",
+		"description":"打开附近展示页",
+		"body":["UIOperator:OpenMainNearUI()"]
+	},
+	"SL 关闭附近展示页":{
+		"prefix":"uiopclosemainnearui",
+		"description":"关闭附近展示页",
+		"body":["UIOperator:CloseMainNearUI()"]
+	},
+	"SL 直接调用支付":{
+		"prefix":"slopenallpayui",
+		"description":"直接调用支付",
+		"body":["SL:OpenCallPayUI()"]
+	},
+	"SL 打开客服UI":{
+		"prefix":"uiopopenkefuui",
+		"description":"打开客服UI",
+		"body":["UIOperator:OpenKefuUI()"]
+	},
+	"GUI 打开PC端私聊界面":{
+		"prefix":"uiopopenpcprivateui",
+		"description":"打开PC端私聊界面",
+		"body":["UIOperator:OpenPCPrivateUI()"]
+	},
+	"GUI 关闭PC端私聊界面":{
+		"prefix":"uiopclosepcprivateui",
+		"description":"关闭PC端私聊界面",
+		"body":["UIOperator:ClosePCPrivateUI()"]
+	},
+	"GUI 打开添加好友界面":{
+		"prefix":"uiopertor:openaddfriendui",
+		"description":"打开添加好友界面",
+		"body":["UIOpertor:OpenAddFriendUI()"]
+	},
+	"GUI 关闭添加好友界面":{
+		"prefix":"uiopcloseaddfriendui",
+		"description":"关闭添加好友界面",
+		"body":["UIOperator:CloseAddFriendUI()"]
+	},
+	"GUI 打开添加黑名单界面":{
+		"prefix":"uiopopenaddblacklistui",
+		"description":"打开添加黑名单界面",
+		"body":["UIOperator:OpenAddBlackListUI()"]
+	},
+	"GUI 关闭添加黑名单界面":{
+		"prefix":"uiopcloseaddblacklistui",
+		"description":"关闭添加黑名单界面",
+		"body":["UIOperator:CloseAddBlackListUI()"]
+	},
+	"SL 打开好友添加申请页":{
+		"prefix":"uiopopenfriendapplyui",
+		"description":"打开好友添加申请页",
+		"body":["UIOperator:OpenFriendApplyUI()"]
+	},
+	"SL 关闭好友添加申请页":{
+		"prefix":"uiopclosefriendapplyui",
+		"description":"关闭好友添加申请页",
+		"body":["UIOperator:CloseFriendApplyUI()"]
+	},
+	"SL 打开拍卖行-世界拍卖/行会拍卖":{
+		"prefix":"uiopopenauctionui",
+		"description":"打开拍卖行-世界拍卖/行会拍卖",
+		"body":["UIOperator:OpenAuctionUI(param)"]
+	},
+	"SL 关闭拍卖行-世界拍卖/行会拍卖":{
+		"prefix":"uiopcloseauctionui",
+		"description":"关闭拍卖行-世界拍卖/行会拍卖",
+		"body":["UIOperator:CloseAuctionUI()"]
+	},
+	"GUI 打开拍卖行上架界面":{
+		"prefix":"uiopopenauctionputinui",
+		"description":"打开拍卖行上架界面",
+		"body":["UIOperator:OpenAuctionPutinUI(itemData)"]
+	},
+	"GUI 关闭拍卖行上架界面":{
+		"prefix":"uiopcloseauctionputinui",
+		"description":"关闭拍卖行上架界面",
+		"body":["UIOperator:CloseAuctionPutinUI()"]
+	},
+	"GUI 打开拍卖行下架界面":{
+		"prefix":"uiopopenauctionputoutui",
+		"description":"打开拍卖行下架界面",
+		"body":["UIOperator:OpenAuctionPutoutUI(item)"]
+	},
+	"GUI 关闭拍卖行下架界面":{
+		"prefix":"uiopcloseauctionputoutui",
+		"description":"关闭拍卖行下架界面",
+		"body":["UIOperator:CloseAuctionPutoutUI()"]
+	},
+	"GUI 打开拍卖行竞拍界面":{
+		"prefix":"uiopopenauctionbidui",
+		"description":"打开拍卖行竞拍界面",
+		"body":["UIOperator:OpenAuctionBidUI(item)"]
+	},
+	"GUI 关闭拍卖行一口价界面":{
+		"prefix":"uiopcloseauctionbuyui",
+		"description":"关闭拍卖行一口价界面",
+		"body":["UIOperator:CloseAuctionBuyUI()"]
+	},
+	"GUI 打开拍卖行超时界面":{
+		"prefix":"uiopopenauctiontimeoutui",
+		"description":"打开拍卖行超时界面",
+		"body":["UIOperator:OpenAuctionTimeoutUI(item)"]
+	},
+	"GUI 关闭拍卖行超时界面":{
+		"prefix":"uiopcloseauctiontimeoutui",
+		"description":"关闭拍卖行超时界面",
+		"body":["UIOperator:CloseAuctionTimeoutUI()"]
+	},
+	"GUI 打开合成界面":{
+		"prefix":"uiopopencompounditemui",
+		"description":"打开合成界面",
+		"body":["UIOperator:OpenCompoundItemUI()"]
+	},
+	"GUI 关闭合成界面":{
+		"prefix":"uiopclosecompounditemui",
+		"description":"关闭合成界面",
+		"body":["UIOperator:CloseCompoundItemUI()"]
+	},
+	"GUI 打开怪物提示列表-设置界面":{
+		"prefix":"uiopopenbosstipsui",
+		"description":"打开怪物提示列表-设置界面",
+		"body":["UIOperator:OpenBossTipsUI()"]
+	},
+	"GUI 关闭怪物提示列表-设置界面":{
+		"prefix":"uiopclosebosstipsui",
+		"description":"关闭怪物提示列表-设置界面",
+		"body":["UIOperator:CloseBossTipsUI()"]
+	},
+	"GUI 打开拾取列表-设置界面":{
+		"prefix":"uiopopenpicksettingui",
+		"description":"打开拾取列表-设置界面",
+		"body":["UIOperator:OpenPickSettingUI()"]
+	},
+	"GUI 关闭拾取列表-设置界面":{
+		"prefix":"uiopclosepicksettingui",
+		"description":"关闭拾取列表-设置界面",
+		"body":["UIOperator:ClosePickSettingUI()"]
+	},
+	"GUI 打开保护配置-设置界面":{
+		"prefix":"uiopopenprotectsettingui",
+		"description":"打开保护配置-设置界面",
+		"body":["UIOperator:OpenProtectSettingUI(data)"]
+	},
+	"GUI 关闭保护配置-设置界面":{
+		"prefix":"uiopcloseprotectsettingui",
+		"description":"关闭保护配置-设置界面",
+		"body":["UIOperator:CloseProtectSettingUI()"]
+	},
+	"SL 增加怪物名字-设置界面":{
+		"prefix":"slopenddmonsternameui",
+		"description":"增加怪物名字-设置界面",
+		"body":["SL:OpenAddMonsterNameUI(data)"]
+	},
+	"SL 关闭增加怪物名字-设置界面":{
+		"prefix":"slcloseddmonsternameui",
+		"description":"关闭增加怪物名字-设置界面",
+		"body":["SL:CloseAddMonsterNameUI()"]
+	},
+	"SL 打开增加BOSS类型-设置界面":{
+		"prefix":"slopenddmonstertypeui",
+		"description":"打开增加BOSS类型-设置界面",
+		"body":["SL:OpenAddMonsterTypeUI()"]
+	},
+	"SL 关闭增加BOSS类型-设置界面":{
+		"prefix":"slcloseddmonstertypeui",
+		"description":"关闭增加BOSS类型-设置界面",
+		"body":["SL:CloseAddMonsterTypeUI()"]
+	},
+	"GUI 打开技能排行-设置界面":{
+		"prefix":"uiopopenskillrankpanelui",
+		"description":"打开技能排行-设置界面",
+		"body":["UIOperator:OpenSkillRankPanelUI(data)"]
+	},
+	"GUI 关闭技能排行-设置界面":{
+		"prefix":"uiopcloseskillrankpanelui",
+		"description":"关闭技能排行-设置界面",
+		"body":["UIOperator:CloseSkillRankPanelUI()"]
+	},
+	"GUI 打开新增技能-设置界面":{
+		"prefix":"uiopopenskillpanelui",
+		"description":"打开新增技能-设置界面",
+		"body":["UIOperator:OpenSkillPanelUI()"]
+	},
+	"GUI 关闭新增技能-设置界面":{
+		"prefix":"uiopcloseskillpanelui",
+		"description":"关闭新增技能-设置界面",
+		"body":["UIOperator:CloseSkillPanelUI()"]
+	},
+	"SL 打开选择下拉框":{
+		"prefix":"uiopopencommonselectlistui",
+		"description":"打开选择下拉框",
+		"body":["UIOperator:OpenCommonSelectListUI(list, position, cellwidth, cellheight, func, extraData)"]
+	},
+	"SL 关闭选择下拉框":{
+		"prefix":"uiopclosecommonselectlistui",
+		"description":"关闭选择下拉框",
+		"body":["UIOperator:CloseCommonSelectListUI()"]
+	},
+	"GUI 打开996盒子界面":{
+		"prefix":"uiopopenbox996ui",
+		"description":"打开996盒子界面",
+		"body":["UIOperator:OpenBox996UI(index)"]
+	},
+	"GUI 关闭996盒子界面":{
+		"prefix":"uiopclosebox996ui",
+		"description":"关闭996盒子界面",
+		"body":["UIOperator:CloseBox996UI()"]
+	},
+	"GUI 打开英雄状态选择界面":{
+		"prefix":"uiopopenherostateselectui",
+		"description":"打开英雄状态选择界面",
+		"body":["UIOperator:OpenHeroStateSelectUI(data)"]
+	},
+	"GUI 关闭英雄状态选择界面":{
+		"prefix":"uiopcloseherostateselectui",
+		"description":"关闭英雄状态选择界面",
+		"body":["UIOperator:CloseHeroStateSelectUI()"]
+	},
+	"SL 打开快捷使用框":{
+		"prefix":"slopenutousepopui",
+		"description":"打开快捷使用框",
+		"body":["SL:OpenAutoUsePopUI(itemData, equipPos, isBook, isHero)"]
+	},
+	"SL 关闭快捷使用框":{
+		"prefix":"slcloseutousepopui",
+		"description":"关闭快捷使用框",
+		"body":["SL:CloseAutoUsePopUI(makeIndex, isHero)"]
+	},
+	"SL 打开开宝箱动画页":{
+		"prefix":"slopenreasure",
+		"description":"打开开宝箱动画页",
+		"body":["SL:OpenTreasure(itemData)"]
+	},
+	"SL 关闭开宝箱动画页":{
+		"prefix":"slclosereasure",
+		"description":"关闭开宝箱动画页",
+		"body":["SL:CloseTreasure()"]
+	},
+	"SL 打开宝箱奖励界面":{
+		"prefix":"slopenoldbox",
+		"description":"打开宝箱奖励界面",
+		"body":["SL:OpenGoldBox(itemData)"]
+	},
+	"SL 关闭宝箱奖励界面":{
+		"prefix":"slclosegoldbox",
+		"description":"关闭宝箱奖励界面",
+		"body":["SL:CLoseGoldBox()"]
+	},
+	"GUI 打开摇骰子界面":{
+		"prefix":"uiopopenplaydiceui",
+		"description":"打开摇骰子界面",
+		"body":["UIOperator:OpenPlayDiceUI(data)"]
+	},
+	"GUI 关闭要骰子界面":{
+		"prefix":"uiopcloseplaydiceui",
+		"description":"关闭要骰子界面",
+		"body":["UIOperator:ClosePlayDiceUI()"]
+	},
+	"GUI 打开求购界面":{
+		"prefix":"uiopopenpurchaseui",
+		"description":"打开求购界面",
+		"body":["UIOperator:OpenPurchaseUI()"]
+	},
+	"GUI 关闭求购界面":{
+		"prefix":"uiopclosepurchaseui",
+		"description":"关闭求购界面",
+		"body":["UIOperator:ClosePurchaseUI()"]
+	},
+	"SL 打开求购出售页":{
+		"prefix":"uiopopenpurchasesellui",
+		"description":"打开求购出售页",
+		"body":["UIOperator:OpenPurchaseSellUI(data)"]
+	},
+	"SL 关闭求购出售页":{
+		"prefix":"uiopclosepurchasesellui",
+		"description":"关闭求购出售页",
+		"body":["UIOperator:ClosePurchaseSellUI()"]
+	},
+	"SL 打开求购上架页":{
+		"prefix":"uiopopenpurchaseputinui",
+		"description":"打开求购上架页",
+		"body":["UIOperator:OpenPurchasePutInUI()"]
+	},
+	"SL 关闭求购上架页":{
+		"prefix":"uiopclosepurchaseputinui",
+		"description":"关闭求购上架页",
+		"body":["UIOperator:ClosePurchasePutInUI()"]
+	},
+	"SL 打开通用描述Tips":{
+		"prefix":"slopenommondesctipsui",
+		"description":"打开通用描述Tips",
+		"body":["SL:OpenCommonDescTipsUI(data)"]
+	},
+	"SL 关闭通用描述Tips":{
+		"prefix":"slcloseommondesctipsui",
+		"description":"关闭通用描述Tips",
+		"body":["SL:CloseCommonDescTipsUI()"]
+	},
+	"SL 打开通用弹窗":{
+		"prefix":"slopenommontipsui",
+		"description":"打开通用弹窗",
+		"body":["SL:OpenCommonTipsUI(data)"]
+	},
+	"SL 关闭通用弹窗":{
+		"prefix":"slcloseommontipsui",
+		"description":"关闭通用弹窗",
+		"body":["SL:CloseCommonTipsUI()"]
+	},
+	"GUI 道具装备Tips":{
+		"prefix":"uiopopenitemtips",
+		"description":"道具装备Tips",
+		"body":["UIOperator:OpenItemTips(data)"]
+	},
+	"SL 关闭道具装备Tips":{
+		"prefix":"uiopcloseitemtips",
+		"description":"关闭道具装备Tips",
+		"body":["UIOperator:CloseItemTips()"]
+	},
+	"SL 打开道具拆分弹窗":{
+		"prefix":"slopentemsplitpop",
+		"description":"打开道具拆分弹窗",
+		"body":["SL:OpenItemSplitPop(itemData)"]
+	},
+	"SL 关闭道具拆分弹窗":{
+		"prefix":"slclosetemsplitpop",
+		"description":"关闭道具拆分弹窗",
+		"body":["SL:CloseItemSplitPop()"]
+	},
+	"SL 打开通用功能选择提示":{
+		"prefix":"uiopopenfuncdocktips",
+		"description":"打开通用功能选择提示",
+		"body":["UIOperator:OpenFuncDockTips(data)"]
+	},
+	"SL 关闭通用功能选择提示":{
+		"prefix":"uiopclosefuncdocktips",
+		"description":"关闭通用功能选择提示",
+		"body":["UIOperator:CloseFuncDockTips()"]
+	},
+	"SL 打开NPC进度条提示":{
+		"prefix":"uiopopenprogressbarui",
+		"description":"打开NPC进度条提示",
+		"body":["UIOperator:OpenProgressBarUI(data)"]
+	},
+	"SL 关闭NPC进度条提示":{
+		"prefix":"uiopcloseprogressbarui",
+		"description":"关闭NPC进度条提示",
+		"body":["UIOperator:CloseProgressBarUI()"]
+	},
+	"SL 打开多条选项弹窗提示":{
+		"prefix":"uiopopencommonbubbleinfo",
+		"description":"打开多条选项弹窗提示",
+		"body":["UIOperator:OpenCommonBubbleInfo(data)"]
+	},
+	"SL 关闭多条选项弹窗提示":{
+		"prefix":"uiopclosecommonbubbleinfo",
+		"description":"关闭多条选项弹窗提示",
+		"body":["UIOperator:CloseCommonBubbleInfo()"]
+	},
+	"SL 打开好评有礼":{
+		"prefix":"uiopopenreviewgift",
+		"description":"打开好评有礼",
+		"body":["UIOperator:OpenReviewGift()"]
+	},
+	"SL 打开网址/链接":{
+		"prefix":"slopenrl",
+		"description":"打开网址/链接",
+		"body":["SL:OpenURL(url)"]
+	},
+	"SL 表中的对应 id 的颜色转换成 RGB 格式":{
+		"prefix":"slgetcolorbystyleid",
+		"description":"表中的对应 id 的颜色转换成 RGB 格式",
+		"body":["SL:GetColorByStyleId(id)"]
+	},
+	"SL 表中的对应 id 的颜色转换成 16进制 格式":{
+		"prefix":"slgethexcolorbystyleid",
+		"description":"表中的对应 id 的颜色转换成 16进制 格式",
+		"body":["SL:GetHexColorByStyleId(id)"]
+	},
+	"SL 表中的对应 id 的颜色大小":{
+		"prefix":"slgetsizebystyleid",
+		"description":"表中的对应 id 的颜色大小",
+		"body":["SL:GetSizeByStyleId(id)"]
+	},
+	"SL Color3B颜色转化为hex 16进制":{
+		"prefix":"slgetcolorhexfromrgb",
+		"description":"Color3B颜色转化为hex 16进制",
+		"body":["SL:GetColorHexFromRGB(color3B)"]
+	},
+	"SL 播放按钮点击音效":{
+		"prefix":"slplaybtnclickaudio",
+		"description":"播放按钮点击音效",
+		"body":["SL:PlayBtnClickAudio()"]
+	},
+	"SL 播放音效":{
+		"prefix":"slplaysound",
+		"description":"播放音效",
+		"body":["SL:PlaySound(id, isLoop)"]
+	},
+	"SL 播放登陆-选角音效":{
+		"prefix":"slplayselectroleaudio",
+		"description":"播放登陆-选角音效",
+		"body":["SL:PlaySelectRoleAudio()"]
+	},
+	"SL 播放开宝箱音效":{
+		"prefix":"slplayopenboxaudio",
+		"description":"播放开宝箱音效",
+		"body":["SL:PlayOpenBoxAudio()"]
+	},
+	"SL 播放宝箱内选中音效":{
+		"prefix":"slplayflashboxaudio",
+		"description":"播放宝箱内选中音效",
+		"body":["SL:PlayFlashBoxAudio()"]
+	},
+	"SL 停止音效":{
+		"prefix":"slstopsound",
+		"description":"停止音效",
+		"body":["SL:StopSound(id)"]
+	},
+	"SL 停止所有音效":{
+		"prefix":"slstopallaudio",
+		"description":"停止所有音效",
+		"body":["SL:StopAllAudio()"]
+	},
+	"SL 发送文本显示到聊天页输入框":{
+		"prefix":"slonluaevent",
+		"description":"发送文本显示到聊天页输入框",
+		"body":["SL:onLUAEvent(LUA_EVENT_CHAT_REPLACE_INPUT, str)"]
+	},
+	"SL 发送[普通消息]到聊天":{
+		"prefix":"slrequestdchatnormalmsg",
+		"description":"发送[普通消息]到聊天",
+		"body":["SL:RequestSendChatNormalMsg(msg, channel)"]
+	},
+	"SL 发送[系统提示]到聊天框":{
+		"prefix":"slshowsystemchat",
+		"description":"发送[系统提示]到聊天框",
+		"body":["SL:ShowSystemChat(msg, fcolor, bcolor)"]
+	},
+	"SL 发送[装备]到聊天":{
+		"prefix":"slrequestdchatequipmsg",
+		"description":"发送[装备]到聊天",
+		"body":["SL:RequestSendChatEquipMsg(channel)"]
+	},
+	"SL 填充表情到聊天输入":{
+		"prefix":"slonluaevent",
+		"description":"填充表情到聊天输入",
+		"body":["SL:onLUAEvent(LUA_EVENT_CHAT_PUSH_INPUT, data)"]
+	},
+	"SL 私聊目标":{
+		"prefix":"slonluaevent",
+		"description":"私聊目标",
+		"body":["SL:onLUAEvent(LUA_EVENT_CHAT_PRIVATE_TARGET, data)"]
+	},
+	"SL 新增本地掉落消息到聊天":{
+		"prefix":"sladddropchatmsgshow",
+		"description":"新增本地掉落消息到聊天",
+		"body":["SL:AddDropChatMsgShow(data)"]
+	},
+	"SL 资源下载":{
+		"prefix":"sldownloadres",
+		"description":"资源下载",
+		"body":["SL:DownLoadRes(path, url, downloadCB)"]
+	},
+	"SL 小地图资源下载":{
+		"prefix":"sldownloadminimapres",
+		"description":"小地图资源下载",
+		"body":["SL:DownloadMiniMapRes(mapId, callback)"]
+	},
+	"SL 删除GM缓存资源":{
+		"prefix":"slremovegmresfile",
+		"description":"删除GM缓存资源",
+		"body":["SL:RemoveGMResFile(filePath)"]
+	},
+	"SL 快速选择目标":{
+		"prefix":"slquickselecttarget",
+		"description":"快速选择目标",
+		"body":["SL:QuickSelectTarget(data)"]
+	},
+	"SL 控件加入到元变量自动刷新的组件":{
+		"prefix":"slcustomattrwidgetadd",
+		"description":"控件加入到元变量自动刷新的组件",
+		"body":["SL:CustomAttrWidgetAdd(metaValue, widget)"]
+	},
+	"SL 检测控件是否可视":{
+		"prefix":"slchecknodecancallback",
+		"description":"检测控件是否可视",
+		"body":["SL:CheckNodeCanCallBack(node, touchPos)"]
+	},
+	"SL 添加提升按钮":{
+		"prefix":"sladdupgradebtn",
+		"description":"添加提升按钮",
+		"body":["SL:AddUpgradeBtn(id, name, func)"]
+	},
+	"SL 删除提升按钮":{
+		"prefix":"slremoveupgradebtn",
+		"description":"删除提升按钮",
+		"body":["SL:RemoveUpgradeBtn(id)"]
+	},
+	"SL 模拟左键点击事件":{
+		"prefix":"slwinclick",
+		"description":"模拟左键点击事件",
+		"body":["SL:WinClick(widget)"]
+	},
+	"SL 世界坐标转化为地图坐标":{
+		"prefix":"slconvertworldpos2mappos",
+		"description":"世界坐标转化为地图坐标",
+		"body":["SL:ConvertWorldPos2MapPos(worldX, worldY)"]
+	},
+	"SL 地图坐标转化为世界坐标":{
+		"prefix":"slconvertmappos2worldpos",
+		"description":"地图坐标转化为世界坐标",
+		"body":["SL:ConvertMapPos2WorldPos(mapX, mapY, centerOfGrid)"]
+	},
+	"SL 世界坐标转化为屏幕坐标":{
+		"prefix":"slconvertworldpos2screen",
+		"description":"世界坐标转化为屏幕坐标",
+		"body":["SL:ConvertWorldPos2Screen(worldX, worldY)"]
+	},
+	"SL 屏幕坐标转化为世界坐标":{
+		"prefix":"slconvertscreen2worldpos",
+		"description":"屏幕坐标转化为世界坐标",
+		"body":["SL:ConvertScreen2WorldPos(screenX, screenY)"]
+	},
+	"SL 打开QQ":{
+		"prefix":"slrequestnqq",
+		"description":"打开QQ",
+		"body":["SL:RequestOpenQQ()"]
+	},
+	"SL 加QQ":{
+		"prefix":"slrequestnqq",
+		"description":"加QQ",
+		"body":["SL:RequestJoinQQ(id)"]
+	},
+	"SL 加QQ群":{
+		"prefix":"slrequestnqqgroup",
+		"description":"加QQ群",
+		"body":["SL:RequestJoinQQGroup(key)"]
+	},
+	"SL 打开微信":{
+		"prefix":"slrequestnwx",
+		"description":"打开微信",
+		"body":["SL:RequestOpenWX()"]
+	},
+	"SL 添加地图特效":{
+		"prefix":"sladdmapspecialeffect",
+		"description":"添加地图特效",
+		"body":["SL:AddMapSpecialEffect(ID, mapID, sfxId, x, y, loop,showType)"]
+	},
+	"SL 删除地图特效":{
+		"prefix":"slrmvmapspecialeffect",
+		"description":"删除地图特效",
+		"body":["SL:RmvMapSpecialEffect(ID, mapID)"]
+	},
+	"SL 添加Actor特效":{
+		"prefix":"sladdactoreffect",
+		"description":"添加Actor特效",
+		"body":["SL:AddActorEffect(actorID, sfxID, isFront, offX, offY)"]
+	},
+	"SL 删除Actor特效":{
+		"prefix":"slrmvactoreffect",
+		"description":"删除Actor特效",
+		"body":["SL:RmvActorEffect(actorID, sfxID)"]
+	},
+	"SL 强攻":{
+		"prefix":"slrequestceattack",
+		"description":"强攻",
+		"body":["SL:RequestForceAttack()"]
+	},
+	"SL 拉起充值":{
+		"prefix":"slrequest",
+		"description":"拉起充值",
+		"body":["SL:RequestPay(payWay, currencyID, price, productIndex)"]
+	},
+	"SL 兑换激活码":{
+		"prefix":"slrequest",
+		"description":"兑换激活码",
+		"body":["SL:RequestCDK(cdk)"]
+	},
+	"SL 请求改变PK模式":{
+		"prefix":"slrequestngepkmode",
+		"description":"请求改变PK模式",
+		"body":["SL:RequestChangePKMode(pkmode)"]
+	},
+	"SL 请求改变宠物战斗模式":{
+		"prefix":"slrequestngepetpkmode",
+		"description":"请求改变宠物战斗模式",
+		"body":["SL:RequestChangePetPKMode(pkmode)"]
+	},
+	"SL 请求从仓库取出道具":{
+		"prefix":"slrequestoutstoragedata",
+		"description":"请求从仓库取出道具",
+		"body":["SL:RequestPutOutStorageData(data)"]
+	},
+	"SL 请求道具放入仓库":{
+		"prefix":"slrequesteitemtonpcstorage",
+		"description":"请求道具放入仓库",
+		"body":["SL:RequestSaveItemToNpcStorage(data)"]
+	},
+	"SL 请求使用道具":{
+		"prefix":"slrequestitem",
+		"description":"请求使用道具",
+		"body":["SL:RequestUseItem(itemData)"]
+	},
+	"SL 请求使用英雄道具":{
+		"prefix":"slrequestheroitem",
+		"description":"请求使用英雄道具",
+		"body":["SL:RequestUseHeroItem(itemData)"]
+	},
+	"SL 拆分道具":{
+		"prefix":"slrequestititem",
+		"description":"拆分道具",
+		"body":["SL:RequestSplitItem(data, num)"]
+	},
+	"SL 拆分道具(英雄)":{
+		"prefix":"slrequestitheroitem",
+		"description":"拆分道具(英雄)",
+		"body":["SL:RequestSplitHeroItem(data, num)"]
+	},
+	"SL 请求购买商品":{
+		"prefix":"slrequestrebuy",
+		"description":"请求购买商品",
+		"body":["SL:RequestStoreBuy(index, count)"]
+	},
+	"SL 召唤英雄或收回":{
+		"prefix":"slrequestlorouthero",
+		"description":"召唤英雄或收回",
+		"body":["SL:RequestCallOrOutHero()"]
+	},
+	"SL 请求玩家首饰盒状态":{
+		"prefix":"slrequestnplayerbestrings",
+		"description":"请求玩家首饰盒状态",
+		"body":["SL:RequestOpenPlayerBestRings()"]
+	},
+	"SL 请求英雄首饰盒状态":{
+		"prefix":"slrequestnherobestrings",
+		"description":"请求英雄首饰盒状态",
+		"body":["SL:RequestOpenHeroBestRings()"]
+	},
+	"SL 请求宠物锁定":{
+		"prefix":"slrequestkpetid",
+		"description":"请求宠物锁定",
+		"body":["SL:RequestLockPetID(targetID)"]
+	},
+	"SL 请求取消宠物锁定":{
+		"prefix":"slrequestockpetid",
+		"description":"请求取消宠物锁定",
+		"body":["SL:RequestUnLockPetID(targetID)"]
+	},
+	"SL 释放技能":{
+		"prefix":"slrequestnchskill",
+		"description":"释放技能",
+		"body":["SL:RequestLaunchSkill(skillID)"]
+	},
+	"SL 请求施法合击":{
+		"prefix":"slrequesticjointattack",
+		"description":"请求施法合击",
+		"body":["SL:RequestMagicJointAttack()"]
+	},
+	"SL 查看目标玩家信息":{
+		"prefix":"slrequestkplayer",
+		"description":"查看目标玩家信息",
+		"body":["SL:RequestLookPlayer(targetId, notForbid)"]
+	},
+	"SL 请求开关开关型技能":{
+		"prefix":"slrequestffskill",
+		"description":"请求开关开关型技能",
+		"body":["SL:RequestOnOffSkill(skillID)"]
+	},
+	"SL 请求行会申请列表":{
+		"prefix":"slrequestldallyapplylist",
+		"description":"请求行会申请列表",
+		"body":["SL:RequestGuildAllyApplyList()"]
+	},
+	"SL 拒绝行会结盟申请":{
+		"prefix":"slrequestldrejectallyapply",
+		"description":"拒绝行会结盟申请",
+		"body":["SL:RequestGuildRejectAllyApply(guildID)"]
+	},
+	"SL 请求行会成员列表":{
+		"prefix":"slrequestldmemberlist",
+		"description":"请求行会成员列表",
+		"body":["SL:RequestGuildMemberList()"]
+	},
+	"SL 请求世界行会列表":{
+		"prefix":"slrequestldguildlist",
+		"description":"请求世界行会列表",
+		"body":["SL:RequestWorldGuildList(page)"]
+	},
+	"SL 邀请玩家入会":{
+		"prefix":"slrequestldinvitemember",
+		"description":"邀请玩家入会",
+		"body":["SL:RequestGuildInviteMember(uid)"]
+	},
+	"SL 踢出行会":{
+		"prefix":"slrequestguildmember",
+		"description":"踢出行会",
+		"body":["SL:RequestSubGuildMember(uid)"]
+	},
+	"SL 任命行会职位":{
+		"prefix":"slrequestldappointrank",
+		"description":"任命行会职位",
+		"body":["SL:RequestGuildAppointRank(uid, rank)"]
+	},
+	"SL 请求创建队伍":{
+		"prefix":"slrequestateteam",
+		"description":"请求创建队伍",
+		"body":["SL:RequestCreateTeam()"]
+	},
+	"SL 邀请玩家入队":{
+		"prefix":"slrequestitejointeam",
+		"description":"邀请玩家入队",
+		"body":["SL:RequestInviteJoinTeam(uid, name)"]
+	},
+	"SL 拒绝组队邀请":{
+		"prefix":"slrequestuseteaminvite",
+		"description":"拒绝组队邀请",
+		"body":["SL:RequestRefuseTeamInvite(uid)"]
+	},
+	"SL 同意组队邀请":{
+		"prefix":"slrequesteeteaminvite",
+		"description":"同意组队邀请",
+		"body":["SL:RequestAgreeTeamInvite(uid)"]
+	},
+	"SL 同意申请入队":{
+		"prefix":"slrequestlyagree",
+		"description":"同意申请入队",
+		"body":["SL:RequestApplyAgree(uid)"]
+	},
+	"SL 请求入队申请列表":{
+		"prefix":"slrequestlydata",
+		"description":"请求入队申请列表",
+		"body":["SL:RequestApplyData()"]
+	},
+	"SL 请求附近队伍":{
+		"prefix":"slrequestrteam",
+		"description":"请求附近队伍",
+		"body":["SL:RequestNearTeam()"]
+	},
+	"SL 请求加入队伍":{
+		"prefix":"slrequestlyjointeam",
+		"description":"请求加入队伍",
+		"body":["SL:RequestApplyJoinTeam(uid)"]
+	},
+	"SL 离开队伍":{
+		"prefix":"slrequestveteam",
+		"description":"离开队伍",
+		"body":["SL:RequestLeaveTeam()"]
+	},
+	"SL 保存允许组队状态":{
+		"prefix":"slsetvalue",
+		"description":"保存允许组队状态",
+		"body":["SL:SetValue(TEAM_STATUS_PERMIT, status)"]
+	},
+	"SL 踢出队伍":{
+		"prefix":"slrequestteammember",
+		"description":"踢出队伍",
+		"body":["SL:RequestSubTeamMember(uid)"]
+	},
+	"SL 移交队长":{
+		"prefix":"slrequestnsferteamleader",
+		"description":"移交队长",
+		"body":["SL:RequestTransferTeamLeader(uid)"]
+	},
+	"SL 请求进行交易":{
+		"prefix":"slrequestde",
+		"description":"请求进行交易",
+		"body":["SL:RequestTrade(uid)"]
+	},
+	"SL 请求好友列表":{
+		"prefix":"slrequestendlist",
+		"description":"请求好友列表",
+		"body":["SL:RequestFriendList()"]
+	},
+	"SL 请求添加好友":{
+		"prefix":"slrequestfriend",
+		"description":"请求添加好友",
+		"body":["SL:RequestAddFriend(uname)"]
+	},
+	"SL 删除好友":{
+		"prefix":"slrequestfriend",
+		"description":"删除好友",
+		"body":["SL:RequestDelFriend(uid)"]
+	},
+	"SL 好友加到黑名单":{
+		"prefix":"slrequestblacklistbyname",
+		"description":"好友加到黑名单",
+		"body":["SL:RequestAddBlacklistByName(uname)"]
+	},
+	"SL 移出黑名单":{
+		"prefix":"slrequestblacklist",
+		"description":"移出黑名单",
+		"body":["SL:RequestOutBlacklist(uid)"]
+	},
+	"SL 同意好友申请":{
+		"prefix":"slrequesteefriendapply",
+		"description":"同意好友申请",
+		"body":["SL:RequestAgreeFriendApply(uname)"]
+	},
+	"SL 清空好友申请列表":{
+		"prefix":"slrequestarfriendapplylist",
+		"description":"清空好友申请列表",
+		"body":["SL:RequestClearFriendApplyList()"]
+	},
+	"SL 请求获取邮件列表 一次十条":{
+		"prefix":"slrequestllist",
+		"description":"请求获取邮件列表 一次十条",
+		"body":["SL:RequestMailList()"]
+	},
+	"SL 删除已读邮件":{
+		"prefix":"slrequestreadmail",
+		"description":"删除已读邮件",
+		"body":["SL:RequestDelReadMail()"]
+	},
+	"SL 读邮件":{
+		"prefix":"slrequestdmail",
+		"description":"读邮件",
+		"body":["SL:RequestReadMail(mailId)"]
+	},
+	"SL 删除邮件":{
+		"prefix":"slrequestmail",
+		"description":"删除邮件",
+		"body":["SL:RequestDelMail(mailId)"]
+	},
+	"SL 邮件全部提取":{
+		"prefix":"slrequestallmailitems",
+		"description":"邮件全部提取",
+		"body":["SL:RequestGetAllMailItems()"]
+	},
+	"SL 邮件提取":{
+		"prefix":"slrequestmailitems",
+		"description":"邮件提取",
+		"body":["SL:RequestGetMailItems(mailId)"]
+	},
+	"SL 请求拍卖行上架列表":{
+		"prefix":"slrequesttionputlist",
+		"description":"请求拍卖行上架列表",
+		"body":["SL:RequestAuctionPutList(listType)"]
+	},
+	"SL 拍卖行请求上架":{
+		"prefix":"slrequesttionputin",
+		"description":"拍卖行请求上架",
+		"body":["SL:RequestAuctionPutin(makeindex, count, bidPrice, buyPrice, currencyID, rebate)"]
+	},
+	"SL 拍卖行请求下架":{
+		"prefix":"slrequesttionputout",
+		"description":"拍卖行请求下架",
+		"body":["SL:RequestAuctionPutout(makeindex)"]
+	},
+	"SL 拍卖行请求重新上架":{
+		"prefix":"slrequesttionreputin",
+		"description":"拍卖行请求重新上架",
+		"body":["SL:RequestAuctionRePutin(makeindex, count, bidPrice, buyPrice, currencyID, rebate)"]
+	},
+	"SL 拍卖行请求竞价":{
+		"prefix":"slrequesttionbid",
+		"description":"拍卖行请求竞价",
+		"body":["SL:RequestAuctionBid(makeindex, price)"]
+	},
+	"SL 拍卖行请求领取竞拍成功物品":{
+		"prefix":"slrequestuirebiditem",
+		"description":"拍卖行请求领取竞拍成功物品",
+		"body":["SL:RequestAcquireBidItem(makeindex)"]
+	},
+	"SL 请求排行榜数据":{
+		"prefix":"slrequestkdata",
+		"description":"请求排行榜数据",
+		"body":["SL:RequestRankData(type,selectType)"]
+	},
+	"SL 请求玩家排行榜数据":{
+		"prefix":"slrequestyerrankdata",
+		"description":"请求玩家排行榜数据",
+		"body":["SL:RequestPlayerRankData(userID, type)"]
+	},
+	"SL 提交任务":{
+		"prefix":"slrequestmitmission",
+		"description":"提交任务",
+		"body":["SL:RequestSubmitMission(missionID)"]
+	},
+	"SL 请求玩家称号数据":{
+		"prefix":"slrequestlelist",
+		"description":"请求玩家称号数据",
+		"body":["SL:RequestTitleList()"]
+	},
+	"SL 请求取下称号":{
+		"prefix":"slrequestboardtitle",
+		"description":"请求取下称号",
+		"body":["SL:RequestDisboardTitle()"]
+	},
+	"SL 请求激活称号":{
+		"prefix":"slrequestivatetitle",
+		"description":"请求激活称号",
+		"body":["SL:RequestActivateTitle(titleId)"]
+	},
+	"SL 切换英雄状态":{
+		"prefix":"slrequestngeheromode",
+		"description":"切换英雄状态",
+		"body":["SL:RequestChangeHeroMode(type)"]
+	},
+	"SL 请求英雄称号数据":{
+		"prefix":"slrequestlelist_hero",
+		"description":"请求英雄称号数据",
+		"body":["SL:RequestTitleList_Hero()"]
+	},
+	"SL 英雄请求取下称号":{
+		"prefix":"slrequestboardtitle_hero",
+		"description":"英雄请求取下称号",
+		"body":["SL:RequestDisboardTitle_Hero()"]
+	},
+	"SL 英雄请求激活称号":{
+		"prefix":"slrequestivatetitle_hero",
+		"description":"英雄请求激活称号",
+		"body":["SL:RequestActivateTitle_Hero(titleId)"]
+	},
+	"SL 通知服务端 英雄时装显示开关":{
+		"prefix":"slsendsuperequipsetting_hero",
+		"description":"通知服务端 英雄时装显示开关",
+		"body":["SL:SendSuperEquipSetting_Hero(type)"]
+	},
+	"SL 英雄请求锁定目标":{
+		"prefix":"slrequestktargetbyhero",
+		"description":"英雄请求锁定目标",
+		"body":["SL:RequestLockTargetByHero(actorID, isPlayer)"]
+	},
+	"SL 英雄取消锁定":{
+		"prefix":"slrequestcellockbyhero",
+		"description":"英雄取消锁定",
+		"body":["SL:RequestCancelLockByHero()"]
+	},
+	"SL 请求合成":{
+		"prefix":"slresquestcompounditem",
+		"description":"请求合成",
+		"body":["SL:ResquestCompoundItem(compoundID)"]
+	},
+	"SL 请求敏感词检测":{
+		"prefix":"slrequestcksensitiveword",
+		"description":"请求敏感词检测",
+		"body":["SL:RequestCheckSensitiveWord(str, type, callback)"]
+	},
+	"SL 邀请上马":{
+		"prefix":"slrequestiteplayerinhorse",
+		"description":"邀请上马",
+		"body":["SL:RequestInvitePlayerInHorse(uid)"]
+	},
+	"SL 请求地图组队成员数据":{
+		"prefix":"slrequestimapteam",
+		"description":"请求地图组队成员数据",
+		"body":["SL:RequestMiniMapTeam()"]
+	},
+	"SL 请求地图怪物数据":{
+		"prefix":"slrequestimapmonsters",
+		"description":"请求地图怪物数据",
+		"body":["SL:RequestMiniMapMonsters()"]
+	},
+	"SL 请求内功技能数据":{
+		"prefix":"slrequesternalskilldata",
+		"description":"请求内功技能数据",
+		"body":["SL:RequestInternalSkillData(isHero)"]
+	},
+	"SL 请求经络穴位激活":{
+		"prefix":"slrequestpointopen",
+		"description":"请求经络穴位激活",
+		"body":["SL:RequestAucPointOpen(typeID, aucPointID, isHero)"]
+	},
+	"SL 修炼经络":{
+		"prefix":"slrequestidianlevelup",
+		"description":"修炼经络",
+		"body":["SL:RequestMeridianLevelUp(typeID, isHero)"]
+	},
+	"SL 设置连击技能":{
+		"prefix":"slrequestcomboskill",
+		"description":"设置连击技能",
+		"body":["SL:RequestSetComboSkill(key, skillID, isHero)"]
+	},
+	"SL 请求设置内功条前置开关 并刷新显示":{
+		"prefix":"slrequestudshow",
+		"description":"请求设置内功条前置开关 并刷新显示",
+		"body":["SL:RequestNGHudShow(show)"]
+	},
+	"SL 请求获取宝箱物品奖励":{
+		"prefix":"slrequestgoldboxreward",
+		"description":"请求获取宝箱物品奖励",
+		"body":["SL:RequestGetGoldBoxReward()"]
+	},
+	"SL 请求再开启宝箱":{
+		"prefix":"slrequestngoldbox",
+		"description":"请求再开启宝箱",
+		"body":["SL:RequestOpenGoldBox()"]
+	},
+	"SL 请求确认加属性点":{
+		"prefix":"slrequestreinattr_n",
+		"description":"请求确认加属性点",
+		"body":["SL:RequestAddReinAttr_N(data, m_nBonusPoint)"]
+	},
+	"SL 请求求购数据":{
+		"prefix":"slrequestchaseitemlist",
+		"description":"请求求购数据",
+		"body":["SL:RequestPurchaseItemList(data)"]
+	},
+	"SL 请求求购出售物品":{
+		"prefix":"slrequestchasesell",
+		"description":"请求求购出售物品",
+		"body":["SL:RequestPurchaseSell(data)"]
+	},
+	"SL 请求上架求购物品":{
+		"prefix":"slrequestchaseputin",
+		"description":"请求上架求购物品",
+		"body":["SL:RequestPurchasePutIn(data)"]
+	},
+	"SL 请求下架求购物品":{
+		"prefix":"slrequestchaseputout",
+		"description":"请求下架求购物品",
+		"body":["SL:RequestPurchasePutOut(guid)"]
+	},
+	"SL 请求取出求购已收物品":{
+		"prefix":"slrequestchasetakeout",
+		"description":"请求取出求购已收物品",
+		"body":["SL:RequestPurchaseTakeOut(guid)"]
+	},
+	"SL 请求点击NPC":{
+		"prefix":"slrequesttalk",
+		"description":"请求点击NPC",
+		"body":["SL:RequestNPCTalk(npcID)"]
+	}
+}

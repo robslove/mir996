@@ -1,0 +1,134 @@
+{
+  "name": "mir996",
+  "displayName": "Mir996",
+  "description": "传奇图灵学院 996专用插件",
+  "version": "0.0.10",
+  "publisher": "996lua",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/robslove/mir996"
+  },
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Other"
+  ],
+  "icon": "logo/logox128.png",
+  "activationEvents": [
+    "onLanguage:lua"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "lua",
+        "extensions": [
+          ".lua"
+        ],
+        "aliases": [
+          "Lua",
+          "lua"
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "MirTuring.toggleLanguage",
+        "title": "Toggle Language / 切换语言"
+      },
+      {
+        "command": "MirTuring.openWebview",
+        "title": "Open Webview / 打开内嵌网页"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "lua",
+        "path": "./996lua/MirServer_64lua.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/Client.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/global.SUIManager.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/global.playerManager.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/global.sceneManager.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/global.MMO.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/global.BuffManager.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/global.DropItemManager.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/global.FrameAnimManager.code-snippets"
+      },
+      {
+        "language": "lua",
+        "path": "./996lua/global.ActorEffectManager.code-snippets"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "wiki",
+          "title": "996Wiki",
+          "icon": "resources/wiki.svg"
+        }
+      ]
+    },
+    "views": {
+      "wiki": [
+        {
+          "id": "wiki1",
+          "name": "知识图谱"
+        },
+        {
+          "id": "wiki2",
+          "name": "Readme"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/iconv-lite": "^0.0.1",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@types/vscode": "^1.108.1",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2",
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.52.0"
+  },
+  "dependencies": {
+    "iconv-lite": "^0.7.2",
+    "vsce": "^1.97.0",
+    "vscode-languageclient": "^9.0.0"
+  }
+}

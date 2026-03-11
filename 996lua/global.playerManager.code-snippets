@@ -1,0 +1,51 @@
+{
+  "playerManager 查找当前视野中的玩家ID列表": {
+    "prefix": "pmfindplayerid",
+    "body": [
+      "global.playerManager:FindPlayerIDInCurrViewField(${1:noMainPlayer})"
+    ],
+    "description": "查找当前视野中的玩家ID列表"
+  },
+  "playerManager 查找当前视野中的玩家对象列表": {
+    "prefix": "pmfindplayer",
+    "body": [
+      "global.playerManager:FindPlayerInCurrViewField(${1:noMainPlayer})"
+    ],
+    "description": "查找当前视野中的玩家对象列表"
+  },
+  "playerManager 查找当前视野中的英雄对象列表": {
+    "prefix": "pmfindhero",
+    "body": [
+      "global.playerManager:FindHeroInCurrViewField()"
+    ],
+    "description": "查找当前视野中的英雄对象列表"
+  },
+  "playerManager 根据ID查找当前视野中的玩家对象": {
+    "prefix": "pmfindplayerbyid",
+    "body": [
+      "global.playerManager:FindOnePlayerInCurrViewFieldById(${1:playerID})"
+    ],
+    "description": "根据ID查找当前视野中的玩家对象"
+  },
+  "playerManager 获取当前视野中的玩家数量": {
+    "prefix": "pmplayercount",
+    "body": [
+      "global.playerManager:PlayerCountInView()"
+    ],
+    "description": "获取当前视野中的玩家数量"
+  },
+  "playerManager 获取当前视野中的玩家对象列表": {
+    "prefix": "pmgetplayers",
+    "body": [
+      "global.playerManager:GetPlayersInCurrViewField()"
+    ],
+    "description": "获取当前视野中的玩家对象列表"
+  },
+  "playerManager 获取主玩家ID": {
+    "prefix": "pmgetmainplayerid",
+    "body": [
+      "global.playerManager:GetMainPlayerID()"
+    ],
+    "description": "获取主玩家ID"
+  }
+}

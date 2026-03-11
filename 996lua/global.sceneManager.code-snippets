@@ -1,0 +1,82 @@
+{
+  "sceneManager 获取地图数据": {
+    "prefix": "smgetmapdata",
+    "body": [
+      "local mapData = global.sceneManager:GetMapData2DPtr()",
+      "if mapData then",
+      "    ${0:-- 代码}",
+      "end"
+    ],
+    "description": "获取地图数据"
+  },
+  "sceneManager 地图坐标转世界坐标": {
+    "prefix": "smmap2world",
+    "body": [
+      "global.sceneManager:MapPos2WorldPos(${1:x}, ${2:y}, ${3:isCenter})"
+    ],
+    "description": "地图坐标转世界坐标"
+  },
+  "sceneManager 世界坐标转地图坐标": {
+    "prefix": "smworld2map",
+    "body": [
+      "global.sceneManager:WorldPos2MapPos(${1:worldPos})"
+    ],
+    "description": "世界坐标转地图坐标"
+  },
+  "sceneManager 获取地图宽度(像素)": {
+    "prefix": "smgetwidth",
+    "body": [
+      "global.sceneManager:GetMapWidthInPixel()"
+    ],
+    "description": "获取地图宽度(像素)"
+  },
+  "sceneManager 获取地图高度(像素)": {
+    "prefix": "smgetheight",
+    "body": [
+      "global.sceneManager:GetMapHeightInPixel()"
+    ],
+    "description": "获取地图高度(像素)"
+  },
+  "sceneManager 跟随玩家": {
+    "prefix": "smfollowplayer",
+    "body": [
+      "global.sceneManager:followPlayer(${1:pos})"
+    ],
+    "description": "跟随玩家"
+  },
+  "sceneManager 是否可行走": {
+    "prefix": "smcanwalk",
+    "body": [
+      "global.sceneManager:MarkCanWalk(${1:mapX}, ${2:mapY}, ${3:isDead})"
+    ],
+    "description": "是否可行走"
+  },
+  "sceneManager 检查是否可以开门": {
+    "prefix": "smcanopendoor",
+    "body": [
+      "global.sceneManager:canOpenDoor(${1:mapX}, ${2:mapY})"
+    ],
+    "description": "检查是否可以开门"
+  },
+  "sceneManager 打开门": {
+    "prefix": "smopendoor",
+    "body": [
+      "global.sceneManager:openDoor(${1:mapX}, ${2:mapY})"
+    ],
+    "description": "打开门"
+  },
+  "sceneManager 关闭门": {
+    "prefix": "smclosedoor",
+    "body": [
+      "global.sceneManager:closeDoor(${1:mapX}, ${2:mapY})"
+    ],
+    "description": "关闭门"
+  },
+  "sceneManager 改变门状态": {
+    "prefix": "smchangegatestate",
+    "body": [
+      "global.sceneManager:changeGateState(${1:mapX}, ${2:mapY}, ${3:isOpen})"
+    ],
+    "description": "改变门状态"
+  }
+}

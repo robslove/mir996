@@ -1,0 +1,12 @@
+!.gitignore
+__debug_bin/
+/vendor/*
+/log/*
+!vendor/vendor.json
+*.bin
+*.exe
+*.exe~
+*.test
+debug
+luaLspServer/
+global/
